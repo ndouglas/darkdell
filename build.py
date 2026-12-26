@@ -12,6 +12,8 @@ from string import Template
 import markdown
 import yaml
 
+import days
+
 MD_EXTENSIONS = ["fenced_code", "codehilite", "tables", "footnotes"]
 SITE_URL = "https://darkdell.net"
 
@@ -514,6 +516,11 @@ def build_site(site_dir: Path) -> None:
         homepage_snippets.append(
             _build_monthly_section(site_dir, public, template_str, last_post_date, section, title)
         )
+
+    days.build_days_section(
+        site_dir, public,
+        lambda title, html: _render_template(template_str, title, html, last_post_date),
+    )
 
     # Render pages
     pages_dir = site_dir / "content" / "pages"

@@ -180,3 +180,10 @@ main::after {
 .footnote-backref { text-decoration: none; margin-left: 0.25em; }
 
 #ants-canvas { display: none; }
+
+/* Days section */
+:root {
+  --days-mark: #8000ff; --days-mark-ink: #fff; --days-soft: rgba(0, 255, 255, 0.55);
+  --days-ink: #000; --days-line: #00ffff; --days-border: dashed; --days-radius: 12px;
+}
+.cal td.on { border-style: solid; }

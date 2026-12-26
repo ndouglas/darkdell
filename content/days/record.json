@@ -1,0 +1,10242 @@
+{
+ "days": {
+  "2025-08-14": {
+   "cards": {},
+   "notebooks": [],
+   "questions": 0,
+   "reading": [],
+   "system_design": 0,
+   "tasks": [
+    [
+     "Diagnostic",
+     "Mathematical Foundations I: Placement Exam",
+     52
+    ],
+    [
+     "Diagnostic",
+     "Mathematical Foundations II: Placement Exam",
+     17
+    ]
+   ],
+   "xp": 69
+  },
+  "2025-08-15": {
+   "cards": {},
+   "notebooks": [],
+   "questions": 0,
+   "reading": [],
+   "system_design": 0,
+   "tasks": [
+    [
+     "Lesson",
+     "Sets",
+     9
+    ],
+    [
+     "Lesson",
+     "Compound Events in Probability From Experimental Data",
+     10
+    ]
+   ],
+   "xp": 19
+  },
+  "2025-08-18": {
+   "cards": {},
+   "notebooks": [],
+   "questions": 0,
+   "reading": [],
+   "system_design": 0,
+   "tasks": [
+    [
+     "Lesson",
+     "Solving Radical Equations",
+     13
+    ],
+    [
+     "Lesson",
+     "The Average Rate of Change of a Function",
+     19
+    ]
+   ],
+   "xp": 32
+  },
+  "2025-08-19": {
+   "cards": {},
+   "notebooks": [],
+   "questions": 0,
+   "reading": [],
+   "system_design": 0,
+   "tasks": [
+    [
+     "Lesson",
+     "Converting From Exponential to Logarithmic Form",
+     9
+    ],
+    [
+     "Lesson",
+     "Factoring Cubic Expressions by Grouping",
+     14
+    ],
+    [
+     "Lesson",
+     "The Complement of an Event",
+     11
+    ],
+    [
+     "Lesson",
+     "The Union of Sets",
+     9
+    ],
+    [
+     "Lesson",
+     "The Intersection of Sets",
+     9
+    ]
+   ],
+   "xp": 52
+  },
+  "2025-08-20": {
+   "cards": {},
+   "notebooks": [],
+   "questions": 0,
+   "reading": [],
+   "system_design": 0,
+   "tasks": [
+    [
+     "Lesson",
+     "Venn Diagrams in Probability",
+     9
+    ],
+    [
+     "Review",
+     "Solving Rational Equations Using the Flip Method",
+     6
+    ],
+    [
+     "Lesson",
+     "Computing Probabilities for Compound Events Using Venn Diagrams",
+     9
+    ],
+    [
+     "Review",
+     "Midpoints in the Coordinate Plane",
+     6
+    ],
+    [
+     "Lesson",
+     "Computing Probabilities of Events Containing Complements Using Venn Diagrams",
+     13
+    ],
+    [
+     "Review",
+     "Adding Rational Expressions With No Common Factors in the Denominator",
+     6
+    ],
+    [
+     "Review",
+     "Constructing Functions Using Transformations",
+     4
+    ]
+   ],
+   "xp": 53
+  },
+  "2025-08-22": {
+   "cards": {},
+   "notebooks": [],
+   "questions": 0,
+   "reading": [],
+   "system_design": 0,
+   "tasks": [
+    [
+     "Multistep",
+     "Graphs of Linear Equations, Parallel and Perpendicular Lines",
+     9
+    ],
+    [
+     "Lesson",
+     "Roots of Rational Functions",
+     10
+    ],
+    [
+     "Assessment",
+     "Quiz 1",
+     13
+    ]
+   ],
+   "xp": 32
+  },
+  "2025-08-23": {
+   "cards": {},
+   "notebooks": [],
+   "questions": 0,
+   "reading": [],
+   "system_design": 0,
+   "tasks": [
+    [
+     "Lesson",
+     "Solving Quadratic Equations Using a Difference of Squares",
+     9
+    ],
+    [
+     "Review",
+     "Splitting Rational Expressions Into Separate Terms",
+     6
+    ],
+    [
+     "Review",
+     "The Rules of Sum and Product",
+     6
+    ],
+    [
+     "Review",
+     "Fibonacci Sequences",
+     6
+    ],
+    [
+     "Review",
+     "Constructing Functions Using Transformations",
+     2
+    ],
+    [
+     "Lesson",
+     "Solving Quadratic Equations by Completing the Square",
+     18
+    ],
+    [
+     "Lesson",
+     "Factoring Sums and Differences of Cubes",
+     14
+    ]
+   ],
+   "xp": 61
+  },
+  "2025-08-25": {
+   "cards": {},
+   "notebooks": [],
+   "questions": 0,
+   "reading": [],
+   "system_design": 0,
+   "tasks": [
+    [
+     "Lesson",
+     "The Discriminant of a Quadratic Equation",
+     14
+    ],
+    [
+     "Lesson",
+     "Converting From Logarithmic to Exponential Form",
+     9
+    ],
+    [
+     "Multistep",
+     "Exploring Function Arithmetic Using Graphs",
+     7
+    ]
+   ],
+   "xp": 30
+  },
+  "2025-08-26": {
+   "cards": {},
+   "notebooks": [],
+   "questions": 0,
+   "reading": [],
+   "system_design": 0,
+   "tasks": [
+    [
+     "Lesson",
+     "Solving Systems of Nonlinear Equations",
+     5
+    ],
+    [
+     "Lesson",
+     "Evaluating Logarithms",
+     7
+    ],
+    [
+     "Review",
+     "The Distance Formula in Three Dimensions",
+     6
+    ],
+    [
+     "Lesson",
+     "Determining the Roots of Polynomials",
+     10
+    ]
+   ],
+   "xp": 28
+  },
+  "2025-08-27": {
+   "cards": {},
+   "notebooks": [],
+   "questions": 0,
+   "reading": [],
+   "system_design": 0,
+   "tasks": [
+    [
+     "Lesson",
+     "Finding the Existence of a Limit Using One-Sided Limits",
+     9
+    ],
+    [
+     "Lesson",
+     "Solving Polynomial Equations Using the GCF",
+     16
+    ],
+    [
+     "Review",
+     "Finding Equations of Perpendicular Lines",
+     0
+    ],
+    [
+     "Review",
+     "Finding Equations of Parallel Lines",
+     6
+    ]
+   ],
+   "xp": 31
+  },
+  "2025-09-01": {
+   "cards": {},
+   "notebooks": [],
+   "questions": 0,
+   "reading": [],
+   "system_design": 0,
+   "tasks": [
+    [
+     "Assessment",
+     "Quiz 2",
+     11
+    ],
+    [
+     "Review",
+     "Adding Rational Expressions With No Common Factors in the Denominator",
+     6
+    ],
+    [
+     "Review",
+     "Constructing Functions Using Transformations",
+     4
+    ],
+    [
+     "Review",
+     "Factoring Sums and Differences of Cubes",
+     6
+    ],
+    [
+     "Lesson",
+     "The Common Logarithm",
+     9
+    ],
+    [
+     "Lesson",
+     "Arithmetic Sequences",
+     9
+    ],
+    [
+     "Review",
+     "Stretches of Absolute Value Graphs",
+     6
+    ],
+    [
+     "Review",
+     "Finding Equations of Perpendicular Lines",
+     4
+    ],
+    [
+     "Review",
+     "Combining the Rules of Exponents With Algebraic Expressions",
+     4
+    ],
+    [
+     "Lesson",
+     "Solving Cubic Equations by Grouping",
+     12
+    ],
+    [
+     "Multistep",
+     "Graphs of Linear Equations, Parallel and Perpendicular Lines",
+     9
+    ],
+    [
+     "Review",
+     "Classifying Quadrilaterals",
+     6
+    ]
+   ],
+   "xp": 86
+  },
+  "2025-09-03": {
+   "cards": {},
+   "notebooks": [],
+   "questions": 0,
+   "reading": [],
+   "system_design": 0,
+   "tasks": [
+    [
+     "Review",
+     "Solving Polynomial Equations Using the GCF",
+     6
+    ],
+    [
+     "Review",
+     "Solving Equations With Even Exponents Using the Nth Root Method",
+     6
+    ],
+    [
+     "Lesson",
+     "Introduction to Geometric Sequences",
+     11
+    ],
+    [
+     "Review",
+     "Constructing Functions Using Transformations",
+     6
+    ],
+    [
+     "Review",
+     "Combining Radical Expressions Using the Product Rule",
+     6
+    ],
+    [
+     "Review",
+     "The Domain and Range of Transformed Functions",
+     6
+    ],
+    [
+     "Lesson",
+     "The Nth Term of an Arithmetic Sequence",
+     9
+    ]
+   ],
+   "xp": 50
+  },
+  "2025-09-04": {
+   "cards": {},
+   "notebooks": [],
+   "questions": 0,
+   "reading": [],
+   "system_design": 0,
+   "tasks": [
+    [
+     "Lesson",
+     "Dividing Polynomials Using Synthetic Division",
+     13
+    ],
+    [
+     "Lesson",
+     "Finding the Common Difference of an Arithmetic Sequence",
+     9
+    ]
+   ],
+   "xp": 22
+  },
+  "2025-09-05": {
+   "cards": {},
+   "notebooks": [],
+   "questions": 0,
+   "reading": [],
+   "system_design": 0,
+   "tasks": [
+    [
+     "Lesson",
+     "Introduction to Radians",
+     7
+    ],
+    [
+     "Assessment",
+     "Quiz 3",
+     18
+    ],
+    [
+     "Multistep",
+     "Exploring Function Arithmetic Using Graphs",
+     9
+    ],
+    [
+     "Lesson",
+     "Factorials",
+     9
+    ]
+   ],
+   "xp": 43
+  },
+  "2025-09-06": {
+   "cards": {},
+   "notebooks": [],
+   "questions": 0,
+   "reading": [],
+   "system_design": 0,
+   "tasks": [
+    [
+     "Review",
+     "Arcs, Segments, and Sectors of Circles",
+     6
+    ],
+    [
+     "Lesson",
+     "Ordering Objects",
+     9
+    ],
+    [
+     "Review",
+     "Complementary Angles",
+     4
+    ],
+    [
+     "Review",
+     "Volumes of Rectangular Solids",
+     6
+    ],
+    [
+     "Review",
+     "Systems of Linear Equations With Fractional Coefficients",
+     6
+    ],
+    [
+     "Lesson",
+     "Vertical Asymptotes of Rational Functions",
+     15
+    ],
+    [
+     "Lesson",
+     "Permutations",
+     7
+    ],
+    [
+     "Review",
+     "Multiplying Polynomials",
+     6
+    ]
+   ],
+   "xp": 59
+  },
+  "2025-09-09": {
+   "cards": {},
+   "notebooks": [],
+   "questions": 0,
+   "reading": [],
+   "system_design": 0,
+   "tasks": [
+    [
+     "Lesson",
+     "Combinations",
+     9
+    ],
+    [
+     "Lesson",
+     "Solving Quadratic Equations With Leading Coefficients by Completing the Square",
+     24
+    ],
+    [
+     "Review",
+     "Distance-Time Graphs",
+     6
+    ]
+   ],
+   "xp": 39
+  },
+  "2025-09-10": {
+   "cards": {},
+   "notebooks": [],
+   "questions": 0,
+   "reading": [],
+   "system_design": 0,
+   "tasks": [
+    [
+     "Review",
+     "Finding Equations of Perpendicular Lines",
+     0
+    ],
+    [
+     "Multistep",
+     "Graphs of Linear Equations, Parallel and Perpendicular Lines",
+     6
+    ],
+    [
+     "Lesson",
+     "Vertical Translations of Exponential Growth Functions",
+     11
+    ],
+    [
+     "Review",
+     "Simplifying Linear Expressions Containing Fractions",
+     6
+    ],
+    [
+     "Lesson",
+     "The Shortest Distance Between a Point and a Line",
+     14
+    ]
+   ],
+   "xp": 37
+  },
+  "2025-09-11": {
+   "cards": {},
+   "notebooks": [],
+   "questions": 0,
+   "reading": [],
+   "system_design": 0,
+   "tasks": [
+    [
+     "Assessment",
+     "Quiz 4",
+     11
+    ]
+   ],
+   "xp": 11
+  },
+  "2025-09-14": {
+   "cards": {},
+   "notebooks": [],
+   "questions": 0,
+   "reading": [],
+   "system_design": 0,
+   "tasks": [
+    [
+     "Review",
+     "Midpoints in the Coordinate Plane",
+     6
+    ],
+    [
+     "Review",
+     "Arcs, Segments, and Sectors of Circles",
+     6
+    ],
+    [
+     "Review",
+     "Vertical Asymptotes of Rational Functions",
+     4
+    ],
+    [
+     "Supplemental Diagnostic",
+     "Mathematical Foundations II: Supplemental Diagnostic Exam",
+     7
+    ],
+    [
+     "Lesson",
+     "Factoring Higher-Order Polynomials as a Difference of Squares",
+     11
+    ]
+   ],
+   "xp": 34
+  },
+  "2025-09-15": {
+   "cards": {},
+   "notebooks": [],
+   "questions": 0,
+   "reading": [],
+   "system_design": 0,
+   "tasks": [
+    [
+     "Lesson",
+     "The Natural Logarithm",
+     10
+    ],
+    [
+     "Review",
+     "The Shortest Distance Between a Point and a Line",
+     7
+    ],
+    [
+     "Review",
+     "Solving Many-Variable Equations",
+     6
+    ],
+    [
+     "Review",
+     "The Distance Formula in Three Dimensions",
+     6
+    ]
+   ],
+   "xp": 29
+  },
+  "2025-09-16": {
+   "cards": {},
+   "notebooks": [],
+   "questions": 0,
+   "reading": [],
+   "system_design": 0,
+   "tasks": [
+    [
+     "Lesson",
+     "The Change of Base Formula for Logarithms",
+     11
+    ],
+    [
+     "Review",
+     "Finding a Total Given a Part and a Percentage",
+     6
+    ],
+    [
+     "Review",
+     "Further Rationalizing Denominators of Algebraic Expressions",
+     6
+    ],
+    [
+     "Lesson",
+     "Computing Probabilities Using Combinatorics",
+     24
+    ]
+   ],
+   "xp": 47
+  },
+  "2025-09-17": {
+   "cards": {},
+   "notebooks": [],
+   "questions": 0,
+   "reading": [],
+   "system_design": 0,
+   "tasks": [
+    [
+     "Lesson",
+     "Closure Properties of Polynomials",
+     9
+    ],
+    [
+     "Review",
+     "Combining the Rules of Exponents With Algebraic Expressions",
+     6
+    ],
+    [
+     "Lesson",
+     "The Triangle Law for the Addition of Two Vectors",
+     10
+    ],
+    [
+     "Lesson",
+     "The Factor Theorem",
+     5
+    ],
+    [
+     "Review",
+     "Solving One-Step Linear Inequalities",
+     6
+    ],
+    [
+     "Lesson",
+     "Problem Solving Using Vector Diagrams",
+     10
+    ],
+    [
+     "Assessment",
+     "Quiz 5",
+     3
+    ]
+   ],
+   "xp": 49
+  },
+  "2025-09-21": {
+   "cards": {},
+   "notebooks": [],
+   "questions": 0,
+   "reading": [],
+   "system_design": 0,
+   "tasks": [
+    [
+     "Review",
+     "Vertical Translations of Exponential Growth Functions",
+     6
+    ],
+    [
+     "Review",
+     "The Shortest Distance Between a Point and a Line",
+     7
+    ],
+    [
+     "Review",
+     "Introduction to Geometric Sequences",
+     6
+    ],
+    [
+     "Review",
+     "Solving Quadratic Equations With Leading Coefficients by Completing the Square",
+     8
+    ],
+    [
+     "Review",
+     "Systems of Linear Equations With Fractional Coefficients",
+     6
+    ]
+   ],
+   "xp": 33
+  },
+  "2025-09-22": {
+   "cards": {},
+   "notebooks": [],
+   "questions": 0,
+   "reading": [],
+   "system_design": 0,
+   "tasks": [
+    [
+     "Assessment",
+     "Quiz 5 (Retake)",
+     18
+    ],
+    [
+     "Lesson",
+     "The Average Rate of Change of a Function over a Varying Interval",
+     20
+    ]
+   ],
+   "xp": 38
+  },
+  "2025-09-23": {
+   "cards": {},
+   "notebooks": [],
+   "questions": 0,
+   "reading": [],
+   "system_design": 0,
+   "tasks": [
+    [
+     "Lesson",
+     "Finding the Nth Term of an Arithmetic Sequence Given Two Terms",
+     16
+    ],
+    [
+     "Review",
+     "The Factor Theorem",
+     6
+    ]
+   ],
+   "xp": 22
+  },
+  "2025-09-28": {
+   "cards": {},
+   "notebooks": [],
+   "questions": 0,
+   "reading": [],
+   "system_design": 0,
+   "tasks": [
+    [
+     "Review",
+     "Vertical Asymptotes of Rational Functions",
+     6
+    ],
+    [
+     "Review",
+     "Constructing Functions Using Transformations",
+     6
+    ],
+    [
+     "Lesson",
+     "Vertical Translations of Exponential Decay Functions",
+     6
+    ],
+    [
+     "Lesson",
+     "Angles and Sides in Right Triangles",
+     9
+    ],
+    [
+     "Lesson",
+     "Modeling Downwards Vertical Motion",
+     16
+    ]
+   ],
+   "xp": 43
+  },
+  "2025-10-02": {
+   "cards": {},
+   "notebooks": [],
+   "questions": 0,
+   "reading": [],
+   "system_design": 0,
+   "tasks": [
+    [
+     "Lesson",
+     "Simplifying Logarithmic Expressions",
+     7
+    ],
+    [
+     "Lesson",
+     "The Trigonometric Ratios",
+     10
+    ],
+    [
+     "Assessment",
+     "Quiz 6",
+     18
+    ]
+   ],
+   "xp": 35
+  },
+  "2025-10-05": {
+   "cards": {},
+   "notebooks": [],
+   "questions": 0,
+   "reading": [],
+   "system_design": 0,
+   "tasks": [
+    [
+     "Review",
+     "Similarity Transformations",
+     4
+    ],
+    [
+     "Review",
+     "Sums and Products of Rational and Irrational Numbers",
+     6
+    ],
+    [
+     "Review",
+     "Computing Probabilities Using Combinatorics",
+     7
+    ],
+    [
+     "Lesson",
+     "Volumes of Spheres",
+     6
+    ],
+    [
+     "Review",
+     "Vertical Translations of Exponential Decay Functions",
+     6
+    ],
+    [
+     "Lesson",
+     "Calculating Angles in Right Triangles Using Trigonometry",
+     9
+    ],
+    [
+     "Lesson",
+     "The Mean of a Data Set",
+     9
+    ],
+    [
+     "Lesson",
+     "Calculating Side Lengths of Right Triangles Using Trigonometry",
+     11
+    ]
+   ],
+   "xp": 58
+  },
+  "2025-10-06": {
+   "cards": {},
+   "notebooks": [],
+   "questions": 0,
+   "reading": [],
+   "system_design": 0,
+   "tasks": [
+    [
+     "Lesson",
+     "Variance and Standard Deviation",
+     18
+    ]
+   ],
+   "xp": 18
+  },
+  "2025-10-07": {
+   "cards": {},
+   "notebooks": [],
+   "questions": 0,
+   "reading": [],
+   "system_design": 0,
+   "tasks": [
+    [
+     "Lesson",
+     "Calculating Trigonometric Ratios Using the Pythagorean Theorem",
+     16
+    ],
+    [
+     "Lesson",
+     "The Z-Score",
+     16
+    ],
+    [
+     "Lesson",
+     "The Reciprocal Trigonometric Ratios",
+     9
+    ],
+    [
+     "Lesson",
+     "Graphing Elementary Cubic Functions",
+     9
+    ],
+    [
+     "Lesson",
+     "Vertical Reflections of Exponential Functions",
+     9
+    ],
+    [
+     "Lesson",
+     "The Product Rule for Logarithms",
+     7
+    ],
+    [
+     "Lesson",
+     "Limits of Power Functions, and the Constant Rule for Limits",
+     7
+    ],
+    [
+     "Lesson",
+     "The Quotient Rule for Logarithms",
+     7
+    ],
+    [
+     "Assessment",
+     "Quiz 7",
+     18
+    ]
+   ],
+   "xp": 98
+  },
+  "2025-10-08": {
+   "cards": {},
+   "notebooks": [],
+   "questions": 0,
+   "reading": [],
+   "system_design": 0,
+   "tasks": [
+    [
+     "Lesson",
+     "The Recursive Formula for a Geometric Sequence",
+     11
+    ],
+    [
+     "Lesson",
+     "Limits at Infinity from Graphs",
+     9
+    ],
+    [
+     "Lesson",
+     "The Nth Term of a Geometric Sequence",
+     13
+    ],
+    [
+     "Lesson",
+     "Invertible Functions",
+     9
+    ],
+    [
+     "Lesson",
+     "The Sum Rule for Limits",
+     9
+    ],
+    [
+     "Lesson",
+     "Calculating the Inverse of a Function",
+     9
+    ],
+    [
+     "Lesson",
+     "The Product and Quotient Rules for Limits",
+     10
+    ]
+   ],
+   "xp": 70
+  },
+  "2025-10-10": {
+   "cards": {},
+   "notebooks": [],
+   "questions": 0,
+   "reading": [],
+   "system_design": 0,
+   "tasks": [
+    [
+     "Lesson",
+     "Dividing Polynomials by Linear Binomials Using Long Division",
+     11
+    ],
+    [
+     "Lesson",
+     "The Power and Root Rules for Limits",
+     11
+    ],
+    [
+     "Review",
+     "Variance and Standard Deviation",
+     4
+    ],
+    [
+     "Lesson",
+     "Angle Bisectors",
+     16
+    ],
+    [
+     "Lesson",
+     "Imaginary Numbers",
+     9
+    ],
+    [
+     "Review",
+     "Systems of Equations With No Solutions and Infinitely Many Solutions",
+     6
+    ],
+    [
+     "Lesson",
+     "Calculating Limits of Rational Functions by Factoring",
+     14
+    ],
+    [
+     "Lesson",
+     "The Cyclic Property of the Imaginary Unit",
+     9
+    ],
+    [
+     "Assessment",
+     "Quiz 8",
+     15
+    ],
+    [
+     "Review",
+     "Constructing Functions Using Transformations",
+     6
+    ]
+   ],
+   "xp": 101
+  },
+  "2025-10-13": {
+   "cards": {},
+   "notebooks": [],
+   "questions": 0,
+   "reading": [],
+   "system_design": 0,
+   "tasks": [
+    [
+     "Lesson",
+     "The Power Rule for Logarithms",
+     9
+    ],
+    [
+     "Review",
+     "Solving One-Step Linear Inequalities",
+     4
+    ],
+    [
+     "Lesson",
+     "Combining the Laws of Logarithms",
+     11
+    ],
+    [
+     "Review",
+     "Solving Exponential Growth Problems",
+     6
+    ],
+    [
+     "Lesson",
+     "Solving Exponential Equations Using Logarithms",
+     10
+    ],
+    [
+     "Review",
+     "Solving Equations With Even Exponents Using the Nth Root Method",
+     6
+    ],
+    [
+     "Lesson",
+     "Solving Equations Containing the Exponential Function",
+     10
+    ],
+    [
+     "Lesson",
+     "Graphing the Square Root Function",
+     9
+    ],
+    [
+     "Lesson",
+     "Solving Exponential Equations With Different Bases",
+     9
+    ],
+    [
+     "Lesson",
+     "Graphing the Cube Root Function",
+     9
+    ],
+    [
+     "Lesson",
+     "Unbounded Behavior of Functions Near a Point",
+     9
+    ],
+    [
+     "Lesson",
+     "Graph Transformations of Square Root Functions",
+     7
+    ],
+    [
+     "Lesson",
+     "Graphing Logarithmic Functions",
+     9
+    ],
+    [
+     "Lesson",
+     "Infinite Limits from Graphs",
+     9
+    ],
+    [
+     "Lesson",
+     "Combining Graph Transformations of Logarithmic Functions",
+     12
+    ],
+    [
+     "Lesson",
+     "Quadratic Equations with Purely Imaginary Solutions",
+     8
+    ],
+    [
+     "Lesson",
+     "Determining Continuity from Graphs",
+     9
+    ]
+   ],
+   "xp": 146
+  },
+  "2025-10-14": {
+   "cards": {},
+   "notebooks": [],
+   "questions": 0,
+   "reading": [],
+   "system_design": 0,
+   "tasks": [
+    [
+     "Assessment",
+     "Quiz 9",
+     14
+    ],
+    [
+     "Multistep",
+     "Limits and Continuity of Functions From Graphs",
+     7
+    ],
+    [
+     "Review",
+     "Roots of Rational Functions",
+     6
+    ],
+    [
+     "Review",
+     "The Power and Root Rules for Limits",
+     6
+    ],
+    [
+     "Lesson",
+     "Limits of Logarithmic Functions",
+     7
+    ],
+    [
+     "Review",
+     "Invertible Functions",
+     6
+    ],
+    [
+     "Lesson",
+     "Properties of Transformed Square Root Functions",
+     12
+    ],
+    [
+     "Lesson",
+     "Graphing Reciprocal Functions",
+     9
+    ],
+    [
+     "Lesson",
+     "The Domain of a Transformed Radical Function",
+     9
+    ],
+    [
+     "Lesson",
+     "Factoring Cubic Polynomials Using the Factor Theorem",
+     26
+    ]
+   ],
+   "xp": 102
+  },
+  "2025-10-15": {
+   "cards": {},
+   "notebooks": [],
+   "questions": 0,
+   "reading": [],
+   "system_design": 0,
+   "tasks": [
+    [
+     "Lesson",
+     "Periodic Functions",
+     9
+    ],
+    [
+     "Lesson",
+     "Multiplicities of the Roots of Polynomials",
+     15
+    ],
+    [
+     "Lesson",
+     "Graphing Cubic Curves Containing Three Distinct Real Roots",
+     16
+    ],
+    [
+     "Multistep",
+     "Graphs of Linear Equations, Parallel and Perpendicular Lines",
+     11
+    ],
+    [
+     "Lesson",
+     "Complex Numbers",
+     9
+    ],
+    [
+     "Lesson",
+     "The Rational Roots Theorem",
+     21
+    ],
+    [
+     "Assessment",
+     "Quiz 10",
+     18
+    ],
+    [
+     "Lesson",
+     "Dividing Polynomials Using Long Division",
+     23
+    ],
+    [
+     "Lesson",
+     "Graphing Cubic Curves Containing a Double Root",
+     15
+    ]
+   ],
+   "xp": 137
+  },
+  "2025-10-16": {
+   "cards": {},
+   "notebooks": [],
+   "questions": 0,
+   "reading": [],
+   "system_design": 0,
+   "tasks": [
+    [
+     "Lesson",
+     "Translating Between Explicit and Recursive Formulas for Geometric Sequences",
+     16
+    ],
+    [
+     "Lesson",
+     "The Instantaneous Rate of Change of a Function at a Point",
+     13
+    ],
+    [
+     "Lesson",
+     "Graphing Cubic Curves Containing One Distinct Real Root",
+     15
+    ],
+    [
+     "Lesson",
+     "Defining the Derivative Using Derivative Notation",
+     9
+    ],
+    [
+     "Lesson",
+     "End Behavior of Polynomials",
+     9
+    ],
+    [
+     "Multistep",
+     "Limits and Continuity of Functions From Graphs",
+     9
+    ],
+    [
+     "Lesson",
+     "Limits at Infinity of Polynomials",
+     7
+    ],
+    [
+     "Lesson",
+     "The Power Rule for Differentiation",
+     9
+    ],
+    [
+     "Lesson",
+     "Limits of Reciprocal Functions",
+     7
+    ]
+   ],
+   "xp": 94
+  },
+  "2025-10-17": {
+   "cards": {},
+   "notebooks": [],
+   "questions": 0,
+   "reading": [],
+   "system_design": 0,
+   "tasks": [
+    [
+     "Lesson",
+     "Graphing General Polynomials",
+     9
+    ],
+    [
+     "Lesson",
+     "The Sum and Constant Multiple Rules for Differentiation",
+     11
+    ],
+    [
+     "Assessment",
+     "Quiz 11",
+     9
+    ],
+    [
+     "Review",
+     "Computing Probabilities Using Combinatorics",
+     7
+    ],
+    [
+     "Review",
+     "The Nth Term of a Geometric Sequence",
+     4
+    ],
+    [
+     "Review",
+     "Variance and Standard Deviation",
+     6
+    ],
+    [
+     "Review",
+     "Combining Radical Expressions Using the Product Rule",
+     6
+    ],
+    [
+     "Assessment",
+     "Quiz 11 (Retake)",
+     16
+    ],
+    [
+     "Lesson",
+     "The Antiderivative",
+     9
+    ],
+    [
+     "Lesson",
+     "Interpreting the Meaning of the Derivative in Context",
+     16
+    ],
+    [
+     "Lesson",
+     "The Constant Multiple Rule for Indefinite Integrals",
+     9
+    ]
+   ],
+   "xp": 102
+  },
+  "2025-10-20": {
+   "cards": {},
+   "notebooks": [],
+   "questions": 0,
+   "reading": [],
+   "system_design": 0,
+   "tasks": [
+    [
+     "Lesson",
+     "Calculating the Slope of a Tangent Line Using Differentiation",
+     13
+    ],
+    [
+     "Lesson",
+     "Finding the Common Ratio of a Geometric Sequence Given Two Terms",
+     8
+    ],
+    [
+     "Lesson",
+     "Calculating the Equation of a Tangent Line Using Differentiation",
+     1
+    ],
+    [
+     "Lesson",
+     "Determining Indexes of Terms in Geometric Sequences",
+     15
+    ]
+   ],
+   "xp": 37
+  },
+  "2025-10-21": {
+   "cards": {},
+   "notebooks": [],
+   "questions": 0,
+   "reading": [],
+   "system_design": 0,
+   "tasks": [
+    [
+     "Lesson",
+     "Differentiating Exponential Functions",
+     9
+    ],
+    [
+     "Lesson",
+     "Trend Lines",
+     9
+    ],
+    [
+     "Lesson",
+     "Calculating the Equation of a Tangent Line Using Differentiation",
+     10
+    ],
+    [
+     "Lesson",
+     "Factoring Biquadratic Expressions",
+     11
+    ],
+    [
+     "Lesson",
+     "Calculating the Equation of a Normal Line Using Differentiation",
+     14
+    ]
+   ],
+   "xp": 53
+  },
+  "2025-10-22": {
+   "cards": {},
+   "notebooks": [],
+   "questions": 0,
+   "reading": [],
+   "system_design": 0,
+   "tasks": [
+    [
+     "Assessment",
+     "Quiz 12",
+     18
+    ],
+    [
+     "Lesson",
+     "Differentiating Logarithmic Functions",
+     11
+    ],
+    [
+     "Lesson",
+     "Adding and Subtracting Complex Numbers",
+     9
+    ],
+    [
+     "Lesson",
+     "Solving Exponential Equations Using the Zero-Product Property",
+     9
+    ],
+    [
+     "Lesson",
+     "Multiplying Complex Numbers",
+     9
+    ],
+    [
+     "Lesson",
+     "The Complex Plane",
+     9
+    ],
+    [
+     "Lesson",
+     "Solving Quadratic Equations With Complex Roots",
+     11
+    ],
+    [
+     "Lesson",
+     "The Magnitude of a Complex Number",
+     9
+    ],
+    [
+     "Lesson",
+     "Recursive Formulas for Arithmetic Sequences",
+     9
+    ],
+    [
+     "Multistep",
+     "Radical Functions and Polynomials in Geometrical Settings",
+     10
+    ]
+   ],
+   "xp": 104
+  },
+  "2025-10-23": {
+   "cards": {},
+   "notebooks": [],
+   "questions": 0,
+   "reading": [],
+   "system_design": 0,
+   "tasks": [
+    [
+     "Lesson",
+     "Translating Between Explicit and Recursive Formulas for Arithmetic Sequences",
+     12
+    ],
+    [
+     "Lesson",
+     "Factorials in Variable Expressions",
+     9
+    ],
+    [
+     "Review",
+     "Calculating the Equation of a Normal Line Using Differentiation",
+     7
+    ],
+    [
+     "Review",
+     "Determining Indexes of Terms in Geometric Sequences",
+     6
+    ],
+    [
+     "Lesson",
+     "Determining Indexes of Terms in Arithmetic Sequences",
+     19
+    ],
+    [
+     "Lesson",
+     "Covariance",
+     13
+    ],
+    [
+     "Assessment",
+     "Quiz 13",
+     15
+    ],
+    [
+     "Review",
+     "Further Rationalizing Denominators of Algebraic Expressions",
+     6
+    ]
+   ],
+   "xp": 87
+  },
+  "2025-10-24": {
+   "cards": {},
+   "notebooks": [],
+   "questions": 0,
+   "reading": [],
+   "system_design": 0,
+   "tasks": [
+    [
+     "Lesson",
+     "Solving Exponential Equations With Different Bases Using Logarithms",
+     16
+    ],
+    [
+     "Lesson",
+     "The Range of a Transformed Radical Function",
+     9
+    ],
+    [
+     "Review",
+     "Limits of Logarithmic Functions",
+     6
+    ],
+    [
+     "Multistep",
+     "Quadratic Profit Functions",
+     10
+    ],
+    [
+     "Lesson",
+     "The Chain Rule for Differentiation",
+     13
+    ]
+   ],
+   "xp": 54
+  },
+  "2025-10-26": {
+   "cards": {},
+   "notebooks": [],
+   "questions": 0,
+   "reading": [],
+   "system_design": 0,
+   "tasks": [
+    [
+     "Lesson",
+     "Solving Systems of Nonlinear Equations",
+     25
+    ],
+    [
+     "Lesson",
+     "Multiplying Rational Expressions",
+     10
+    ]
+   ],
+   "xp": 35
+  },
+  "2025-10-27": {
+   "cards": {},
+   "notebooks": [],
+   "questions": 0,
+   "reading": [],
+   "system_design": 0,
+   "tasks": [
+    [
+     "Lesson",
+     "The Chain Rule With Exponential Functions",
+     15
+    ],
+    [
+     "Lesson",
+     "Dividing Rational Expressions",
+     10
+    ],
+    [
+     "Lesson",
+     "The Chain Rule With Logarithmic Functions",
+     9
+    ],
+    [
+     "Lesson",
+     "Limits of Radical Functions",
+     9
+    ],
+    [
+     "Lesson",
+     "Making Predictions Using Trend Lines",
+     10
+    ],
+    [
+     "Lesson",
+     "The Sum Rule for Indefinite Integrals",
+     16
+    ],
+    [
+     "Assessment",
+     "Quiz 14",
+     15
+    ],
+    [
+     "Review",
+     "Determining Indexes of Terms in Arithmetic Sequences",
+     6
+    ],
+    [
+     "Multistep",
+     "Radical Functions and Polynomials in Geometrical Settings",
+     13
+    ]
+   ],
+   "xp": 103
+  },
+  "2025-10-28": {
+   "cards": {},
+   "notebooks": [],
+   "questions": 0,
+   "reading": [],
+   "system_design": 0,
+   "tasks": [
+    [
+     "Lesson",
+     "Sums of Squares",
+     15
+    ],
+    [
+     "Lesson",
+     "Combining Graph Transformations of Exponential Functions",
+     9
+    ],
+    [
+     "Lesson",
+     "30-60-90 Triangles",
+     9
+    ],
+    [
+     "Lesson",
+     "Solving Compound Inequalities",
+     10
+    ],
+    [
+     "Lesson",
+     "Properties of Transformed Exponential Functions",
+     13
+    ],
+    [
+     "Lesson",
+     "Limits of Exponential Functions",
+     9
+    ],
+    [
+     "Lesson",
+     "Isosceles Right Triangles",
+     13
+    ],
+    [
+     "Lesson",
+     "Finding Lowest Common Multiples Using Prime Factorization",
+     10
+    ],
+    [
+     "Lesson",
+     "Special Trigonometric Ratios",
+     18
+    ],
+    [
+     "Lesson",
+     "Corresponding Angles",
+     9
+    ],
+    [
+     "Review",
+     "Complementary Angles",
+     6
+    ],
+    [
+     "Lesson",
+     "Compound OR Inequalities",
+     15
+    ]
+   ],
+   "xp": 136
+  },
+  "2025-10-29": {
+   "cards": {},
+   "notebooks": [],
+   "questions": 0,
+   "reading": [],
+   "system_design": 0,
+   "tasks": [
+    [
+     "Lesson",
+     "Absolute Value Inequalities",
+     16
+    ],
+    [
+     "Review",
+     "Angle Bisectors",
+     6
+    ],
+    [
+     "Review",
+     "Compound OR Inequalities",
+     4
+    ],
+    [
+     "Review",
+     "Solving Compound Inequalities",
+     6
+    ],
+    [
+     "Lesson",
+     "Alternate Angles",
+     10
+    ],
+    [
+     "Lesson",
+     "Writing Repeating Decimals as Fractions",
+     11
+    ],
+    [
+     "Lesson",
+     "Consecutive Angles",
+     10
+    ],
+    [
+     "Lesson",
+     "Combining Transformations of Absolute Value Graphs",
+     9
+    ],
+    [
+     "Lesson",
+     "Intersections of Intervals",
+     9
+    ],
+    [
+     "Lesson",
+     "Understanding Proportional Relationships Using Tables",
+     10
+    ],
+    [
+     "Lesson",
+     "Compound AND Inequalities",
+     16
+    ],
+    [
+     "Assessment",
+     "Quiz 1",
+     17
+    ],
+    [
+     "Lesson",
+     "Understanding Proportional Relationships From Descriptions",
+     10
+    ],
+    [
+     "Lesson",
+     "Understanding Proportional Relationships Using Graphs",
+     9
+    ]
+   ],
+   "xp": 143
+  },
+  "2025-10-30": {
+   "cards": {},
+   "notebooks": [],
+   "questions": 0,
+   "reading": [],
+   "system_design": 0,
+   "tasks": [
+    [
+     "Lesson",
+     "Inverse Variation",
+     15
+    ],
+    [
+     "Multistep",
+     "Factoring Polynomials Using Various Techniques",
+     11
+    ],
+    [
+     "Review",
+     "Absolute Value Inequalities",
+     6
+    ],
+    [
+     "Lesson",
+     "Domain and Range of Absolute Value Functions",
+     9
+    ],
+    [
+     "Lesson",
+     "Modeling with Direct Variation",
+     13
+    ],
+    [
+     "Lesson",
+     "Modeling With Inverse Variation",
+     13
+    ],
+    [
+     "Lesson",
+     "The Triangle Inequality",
+     13
+    ],
+    [
+     "Lesson",
+     "Properties of Rectangles and Squares",
+     9
+    ],
+    [
+     "Review",
+     "Compound OR Inequalities",
+     6
+    ],
+    [
+     "Lesson",
+     "Areas of Rectangles and Squares",
+     9
+    ],
+    [
+     "Review",
+     "Compound AND Inequalities",
+     6
+    ],
+    [
+     "Assessment",
+     "Quiz 2",
+     15
+    ],
+    [
+     "Review",
+     "Classifying Quadrilaterals",
+     6
+    ]
+   ],
+   "xp": 131
+  },
+  "2025-10-31": {
+   "cards": {},
+   "notebooks": [],
+   "questions": 0,
+   "reading": [],
+   "system_design": 0,
+   "tasks": [
+    [
+     "Multistep",
+     "Tiling the Plane With Regular Polygons",
+     11
+    ],
+    [
+     "Lesson",
+     "Areas of Circles",
+     9
+    ],
+    [
+     "Lesson",
+     "Areas of Triangles",
+     9
+    ],
+    [
+     "Lesson",
+     "Areas of Trapezoids",
+     10
+    ],
+    [
+     "Lesson",
+     "Areas and Perimeters of Composite Shapes",
+     16
+    ],
+    [
+     "Lesson",
+     "Calculating Distance From a Speed-Time Graph",
+     16
+    ],
+    [
+     "Assessment",
+     "Quiz 15",
+     18
+    ],
+    [
+     "Multistep",
+     "Quadratic Profit Functions",
+     13
+    ],
+    [
+     "Review",
+     "Solving Exponential Equations Using the Zero-Product Property",
+     6
+    ],
+    [
+     "Lesson",
+     "Angles in the Coordinate Plane",
+     9
+    ],
+    [
+     "Lesson",
+     "The Least Common Multiple of Two Monomials",
+     7
+    ],
+    [
+     "Lesson",
+     "Negative Angles in the Coordinate Plane",
+     9
+    ]
+   ],
+   "xp": 133
+  },
+  "2025-11-03": {
+   "cards": {},
+   "notebooks": [],
+   "questions": 0,
+   "reading": [],
+   "system_design": 0,
+   "tasks": [
+    [
+     "Lesson",
+     "Rational Equations With Three Terms",
+     13
+    ],
+    [
+     "Lesson",
+     "Coterminal Angles",
+     11
+    ],
+    [
+     "Review",
+     "Sums of Squares",
+     6
+    ],
+    [
+     "Review",
+     "Even and Odd Functions",
+     6
+    ],
+    [
+     "Lesson",
+     "Calculating Reference Angles",
+     10
+    ],
+    [
+     "Review",
+     "The Five Platonic Solids",
+     4
+    ],
+    [
+     "Lesson",
+     "The Argument of a Complex Number",
+     16
+    ],
+    [
+     "Lesson",
+     "The Least Common Multiple of Two Polynomials",
+     9
+    ],
+    [
+     "Lesson",
+     "Dividing Polynomials by Manipulating Rational Expressions",
+     9
+    ],
+    [
+     "Lesson",
+     "Advanced Rational Equations",
+     15
+    ]
+   ],
+   "xp": 99
+  },
+  "2025-11-04": {
+   "cards": {},
+   "notebooks": [],
+   "questions": 0,
+   "reading": [],
+   "system_design": 0,
+   "tasks": [
+    [
+     "Lesson",
+     "Integrating the Reciprocal Function",
+     10
+    ],
+    [
+     "Assessment",
+     "Quiz 16",
+     18
+    ],
+    [
+     "Lesson",
+     "Volumes of Cylinders",
+     10
+    ],
+    [
+     "Lesson",
+     "Graph Transformations of Reciprocal Functions",
+     9
+    ],
+    [
+     "Lesson",
+     "Finding Surface Areas Using Nets",
+     9
+    ],
+    [
+     "Lesson",
+     "Combining Graph Transformations of Reciprocal Functions",
+     11
+    ],
+    [
+     "Lesson",
+     "Surface Areas of Cubes",
+     9
+    ]
+   ],
+   "xp": 76
+  },
+  "2025-11-05": {
+   "cards": {},
+   "notebooks": [],
+   "questions": 0,
+   "reading": [],
+   "system_design": 0,
+   "tasks": [
+    [
+     "Lesson",
+     "Horizontal Asymptotes of Rational Functions",
+     9
+    ],
+    [
+     "Lesson",
+     "Surface Areas of Spheres",
+     7
+    ],
+    [
+     "Lesson",
+     "Domain and Range of Transformed Reciprocal Functions",
+     9
+    ],
+    [
+     "Lesson",
+     "Determining Unknown Parameters in Quadratic Equations With One Real Solution",
+     9
+    ],
+    [
+     "Lesson",
+     "Calculating Areas of Right Triangles Using Trigonometry",
+     21
+    ],
+    [
+     "Lesson",
+     "Solving Logarithmic Equations With Logarithms on Both Sides",
+     10
+    ],
+    [
+     "Lesson",
+     "The Area of a General Triangle",
+     15
+    ],
+    [
+     "Lesson",
+     "Expressing Rational Functions as Sums of Partial Fractions",
+     19
+    ]
+   ],
+   "xp": 99
+  },
+  "2025-11-06": {
+   "cards": {},
+   "notebooks": [],
+   "questions": 0,
+   "reading": [],
+   "system_design": 0,
+   "tasks": [
+    [
+     "Lesson",
+     "Factoring Quartic Polynomials Using the Factor Theorem",
+     24
+    ],
+    [
+     "Assessment",
+     "Quiz 17",
+     18
+    ],
+    [
+     "Lesson",
+     "The Law of Sines",
+     21
+    ],
+    [
+     "Lesson",
+     "Finding Intersections of Lines and Reciprocal Functions",
+     13
+    ]
+   ],
+   "xp": 76
+  },
+  "2025-11-07": {
+   "cards": {},
+   "notebooks": [],
+   "questions": 0,
+   "reading": [],
+   "system_design": 0,
+   "tasks": [
+    [
+     "Lesson",
+     "Linear Correlation",
+     9
+    ],
+    [
+     "Review",
+     "Calculating Distance From a Speed-Time Graph",
+     6
+    ],
+    [
+     "Lesson",
+     "Selecting a Regression Model",
+     9
+    ],
+    [
+     "Review",
+     "The Triangle Inequality",
+     6
+    ],
+    [
+     "Lesson",
+     "The Remainder Theorem",
+     19
+    ],
+    [
+     "Lesson",
+     "The Linear Correlation Coefficient",
+     13
+    ],
+    [
+     "Lesson",
+     "The Discriminant of a Quadratic Function",
+     9
+    ],
+    [
+     "Lesson",
+     "Linear Regression",
+     23
+    ],
+    [
+     "Lesson",
+     "Surface Areas of Cylinders",
+     10
+    ]
+   ],
+   "xp": 104
+  },
+  "2025-11-10": {
+   "cards": {},
+   "notebooks": [],
+   "questions": 0,
+   "reading": [],
+   "system_design": 0,
+   "tasks": [
+    [
+     "Lesson",
+     "Estimating Means and Variances For Grouped Data",
+     13
+    ],
+    [
+     "Assessment",
+     "Quiz 18",
+     18
+    ],
+    [
+     "Review",
+     "The Shortest Distance Between a Point and a Line",
+     5
+    ],
+    [
+     "Review",
+     "Vertical Asymptotes of Rational Functions",
+     4
+    ],
+    [
+     "Review",
+     "Solving Polynomial Equations Using the GCF",
+     6
+    ],
+    [
+     "Lesson",
+     "Integrating Exponential Functions",
+     9
+    ],
+    [
+     "Review",
+     "Compound OR Inequalities",
+     6
+    ],
+    [
+     "Review",
+     "The Linear Correlation Coefficient",
+     6
+    ],
+    [
+     "Review",
+     "Finding Intersections of Lines and Reciprocal Functions",
+     7
+    ],
+    [
+     "Lesson",
+     "Residuals and Residual Plots",
+     9
+    ],
+    [
+     "Lesson",
+     "Determining Polynomial Coefficients Using the Factor Theorem",
+     13
+    ]
+   ],
+   "xp": 96
+  },
+  "2025-11-11": {
+   "cards": {},
+   "notebooks": [],
+   "questions": 0,
+   "reading": [],
+   "system_design": 0,
+   "tasks": [
+    [
+     "Lesson",
+     "Inverses of Reciprocal Functions",
+     9
+    ],
+    [
+     "Lesson",
+     "Trigonometric Functions of Complementary Angles",
+     9
+    ],
+    [
+     "Lesson",
+     "Inverses of Quadratic Functions",
+     15
+    ],
+    [
+     "Lesson",
+     "Inverses of Radical Functions",
+     18
+    ],
+    [
+     "Review",
+     "Linear Regression",
+     11
+    ],
+    [
+     "Review",
+     "Compound AND Inequalities",
+     6
+    ],
+    [
+     "Lesson",
+     "Writing the Equation of a Parabola in Vertex Form",
+     10
+    ],
+    [
+     "Review",
+     "Determining Indexes of Terms in Geometric Sequences",
+     6
+    ],
+    [
+     "Review",
+     "Constructing Functions Using Transformations",
+     6
+    ],
+    [
+     "Assessment",
+     "Quiz 19",
+     15
+    ]
+   ],
+   "xp": 105
+  },
+  "2025-11-12": {
+   "cards": {},
+   "notebooks": [],
+   "questions": 0,
+   "reading": [],
+   "system_design": 0,
+   "tasks": [
+    [
+     "Review",
+     "Translating Between Explicit and Recursive Formulas for Arithmetic Sequences",
+     6
+    ],
+    [
+     "Lesson",
+     "Roots of Transformed Radical Functions",
+     7
+    ],
+    [
+     "Lesson",
+     "Trigonometric Ratios With Radians",
+     10
+    ],
+    [
+     "Review",
+     "The Argument of a Complex Number",
+     4
+    ],
+    [
+     "Review",
+     "Variance and Standard Deviation",
+     6
+    ],
+    [
+     "Review",
+     "Expressing Rational Functions as Sums of Partial Fractions",
+     9
+    ],
+    [
+     "Lesson",
+     "Properties of the Unit Circle in the First Quadrant",
+     14
+    ],
+    [
+     "Review",
+     "Combining Transformations of Absolute Value Graphs",
+     6
+    ],
+    [
+     "Review",
+     "Estimating Means and Variances For Grouped Data",
+     8
+    ],
+    [
+     "Review",
+     "Absolute Value Inequalities",
+     6
+    ],
+    [
+     "Lesson",
+     "Extending the Trigonometric Ratios Using the Unit Circle",
+     10
+    ],
+    [
+     "Review",
+     "Factoring Sums and Differences of Cubes",
+     6
+    ],
+    [
+     "Review",
+     "Dividing Polynomials by Manipulating Rational Expressions",
+     6
+    ]
+   ],
+   "xp": 98
+  },
+  "2025-11-17": {
+   "cards": {},
+   "notebooks": [],
+   "questions": 0,
+   "reading": [],
+   "system_design": 0,
+   "tasks": [
+    [
+     "Review",
+     "Inverses of Quadratic Functions",
+     6
+    ],
+    [
+     "Lesson",
+     "Using the Pythagorean Identity in the First Quadrant",
+     16
+    ],
+    [
+     "Review",
+     "Sums of Squares",
+     6
+    ],
+    [
+     "Review",
+     "Roots of Rational Functions",
+     6
+    ],
+    [
+     "Review",
+     "Finding the Common Ratio of a Geometric Sequence Given Two Terms",
+     6
+    ],
+    [
+     "Lesson",
+     "Solving Logarithmic Equations",
+     10
+    ],
+    [
+     "Review",
+     "Surface Areas of Spheres",
+     6
+    ],
+    [
+     "Assessment",
+     "Quiz 20",
+     18
+    ],
+    [
+     "Review",
+     "Writing Repeating Decimals as Fractions",
+     6
+    ],
+    [
+     "Review",
+     "The Linear Correlation Coefficient",
+     6
+    ],
+    [
+     "Review",
+     "Modeling With Inverse Variation",
+     6
+    ]
+   ],
+   "xp": 92
+  },
+  "2025-11-18": {
+   "cards": {},
+   "notebooks": [],
+   "questions": 0,
+   "reading": [],
+   "system_design": 0,
+   "tasks": [
+    [
+     "Lesson",
+     "Extending the Trigonometric Ratios Using Angles in Radians",
+     9
+    ],
+    [
+     "Review",
+     "The Argument of a Complex Number",
+     6
+    ],
+    [
+     "Review",
+     "Trigonometric Functions of Complementary Angles",
+     6
+    ],
+    [
+     "Review",
+     "The Chain Rule With Logarithmic Functions",
+     6
+    ],
+    [
+     "Lesson",
+     "Finding Trigonometric Ratios of Quadrantal Angles",
+     7
+    ],
+    [
+     "Review",
+     "The Law of Sines",
+     4
+    ],
+    [
+     "Review",
+     "The Power and Root Rules for Limits",
+     6
+    ],
+    [
+     "Lesson",
+     "Trigonometric Ratios of Quadrantal Angles Outside the Standard Range",
+     7
+    ],
+    [
+     "Review",
+     "The Chain Rule for Differentiation",
+     6
+    ],
+    [
+     "Lesson",
+     "Extending the Trigonometric Ratios to Negative Angles",
+     9
+    ],
+    [
+     "Lesson",
+     "Extending the Pythagorean Identity to All Quadrants",
+     18
+    ]
+   ],
+   "xp": 84
+  },
+  "2025-11-19": {
+   "cards": {},
+   "notebooks": [],
+   "questions": 0,
+   "reading": [],
+   "system_design": 0,
+   "tasks": [
+    [
+     "Review",
+     "Volumes of Cylinders",
+     6
+    ],
+    [
+     "Review",
+     "The Five Platonic Solids",
+     6
+    ],
+    [
+     "Review",
+     "30-60-90 Triangles",
+     6
+    ],
+    [
+     "Lesson",
+     "The Law of Cosines",
+     11
+    ],
+    [
+     "Lesson",
+     "The Magnitude of a Vector",
+     20
+    ],
+    [
+     "Assessment",
+     "Quiz 21",
+     18
+    ],
+    [
+     "Lesson",
+     "Extending the Trigonometric Ratios to Large Angles",
+     9
+    ],
+    [
+     "Lesson",
+     "Solving Logarithmic Equations Containing the Natural Logarithm",
+     9
+    ],
+    [
+     "Lesson",
+     "Parallel Vectors",
+     7
+    ],
+    [
+     "Lesson",
+     "Unit Vectors",
+     8
+    ]
+   ],
+   "xp": 100
+  },
+  "2025-11-20": {
+   "cards": {},
+   "notebooks": [],
+   "questions": 0,
+   "reading": [],
+   "system_design": 0,
+   "tasks": [
+    [
+     "Lesson",
+     "Linear Combinations of Vectors and Their Properties",
+     10
+    ],
+    [
+     "Lesson",
+     "Describing the Position Vector of a Point Using Known Vectors",
+     20
+    ],
+    [
+     "Lesson",
+     "Two-Dimensional Vectors Expressed in Component Form",
+     9
+    ],
+    [
+     "Lesson",
+     "Addition and Scalar Multiplication of Cartesian Vectors in 2D",
+     11
+    ],
+    [
+     "Review",
+     "Residuals and Residual Plots",
+     6
+    ],
+    [
+     "Lesson",
+     "Calculating the Magnitude of Cartesian Vectors in 2D",
+     11
+    ],
+    [
+     "Lesson",
+     "Inverses of Exponential and Logarithmic Functions",
+     15
+    ],
+    [
+     "Review",
+     "Determining Polynomial Coefficients Using the Factor Theorem",
+     5
+    ],
+    [
+     "Lesson",
+     "Solving Logarithmic Equations Using the Laws of Logarithms",
+     11
+    ]
+   ],
+   "xp": 98
+  },
+  "2025-11-21": {
+   "cards": {},
+   "notebooks": [],
+   "questions": 0,
+   "reading": [],
+   "system_design": 0,
+   "tasks": [
+    [
+     "Lesson",
+     "Solving Logarithmic Equations by Combining the Laws of Logarithms",
+     16
+    ],
+    [
+     "Assessment",
+     "Quiz 22",
+     18
+    ],
+    [
+     "Lesson",
+     "Properties of Transformed Logarithmic Functions",
+     9
+    ],
+    [
+     "Lesson",
+     "Finding Trigonometric Ratios of Special Angles Using the Unit Circle",
+     11
+    ],
+    [
+     "Lesson",
+     "Evaluating Trigonometric Expressions",
+     9
+    ],
+    [
+     "Lesson",
+     "Further Extensions of the Special Trigonometric Ratios",
+     9
+    ],
+    [
+     "Lesson",
+     "Graphing Tangent and Cotangent",
+     9
+    ],
+    [
+     "Lesson",
+     "Graphing Sine and Cosine",
+     9
+    ],
+    [
+     "Lesson",
+     "Describing Properties of the Tangent Function",
+     7
+    ]
+   ],
+   "xp": 97
+  },
+  "2025-11-24": {
+   "cards": {},
+   "notebooks": [],
+   "questions": 0,
+   "reading": [],
+   "system_design": 0,
+   "tasks": [
+    [
+     "Lesson",
+     "Horizontal Translations of Trigonometric Functions",
+     9
+    ],
+    [
+     "Lesson",
+     "Vertical Stretches of Trigonometric Functions",
+     9
+    ],
+    [
+     "Lesson",
+     "Describing Properties of the Sine Function",
+     7
+    ],
+    [
+     "Review",
+     "Solving Logarithmic Equations by Combining the Laws of Logarithms",
+     6
+    ],
+    [
+     "Review",
+     "Roots of Transformed Radical Functions",
+     6
+    ],
+    [
+     "Lesson",
+     "Describing Properties of the Cosine Function",
+     7
+    ],
+    [
+     "Lesson",
+     "Describing Properties of the Cotangent Function",
+     9
+    ],
+    [
+     "Review",
+     "Surface Areas of Cylinders",
+     6
+    ],
+    [
+     "Review",
+     "Extending the Pythagorean Identity to All Quadrants",
+     4
+    ],
+    [
+     "Lesson",
+     "Graphing Secant and Cosecant",
+     9
+    ],
+    [
+     "Lesson",
+     "Horizontal Stretches of Trigonometric Functions",
+     11
+    ],
+    [
+     "Lesson",
+     "Describing Properties of the Cosecant Function",
+     9
+    ],
+    [
+     "Assessment",
+     "Quiz 23",
+     12
+    ],
+    [
+     "Review",
+     "Extending the Trigonometric Ratios to Large Angles",
+     6
+    ],
+    [
+     "Review",
+     "Inverses of Radical Functions",
+     6
+    ]
+   ],
+   "xp": 116
+  },
+  "2025-11-25": {
+   "cards": {},
+   "notebooks": [],
+   "questions": 0,
+   "reading": [],
+   "system_design": 0,
+   "tasks": [
+    [
+     "Lesson",
+     "Describing Properties of the Secant Function",
+     9
+    ],
+    [
+     "Lesson",
+     "Differentiating Trigonometric Functions",
+     9
+    ],
+    [
+     "Review",
+     "Constructing Functions Using Transformations",
+     4
+    ],
+    [
+     "Lesson",
+     "The Product Rule for Differentiation",
+     18
+    ],
+    [
+     "Lesson",
+     "Second and Higher-Order Derivatives",
+     10
+    ],
+    [
+     "Lesson",
+     "The Quotient Rule for Differentiation",
+     15
+    ],
+    [
+     "Lesson",
+     "Differentiating Reciprocal Trigonometric Functions",
+     16
+    ],
+    [
+     "Lesson",
+     "The Chain Rule With Trigonometric Functions",
+     13
+    ]
+   ],
+   "xp": 94
+  },
+  "2025-11-26": {
+   "cards": {},
+   "notebooks": [],
+   "questions": 0,
+   "reading": [],
+   "system_design": 0,
+   "tasks": [
+    [
+     "Lesson",
+     "Selecting Procedures for Calculating Derivatives",
+     20
+    ],
+    [
+     "Review",
+     "Horizontal Stretches of Trigonometric Functions",
+     4
+    ],
+    [
+     "Review",
+     "The Rational Roots Theorem",
+     5
+    ],
+    [
+     "Lesson",
+     "Integrating Trigonometric Functions",
+     9
+    ]
+   ],
+   "xp": 38
+  },
+  "2025-12-01": {
+   "cards": {},
+   "notebooks": [],
+   "questions": 0,
+   "reading": [],
+   "system_design": 0,
+   "tasks": [
+    [
+     "Multistep",
+     "Applying the Rules of Differentiation and Integration",
+     19
+    ],
+    [
+     "Assessment",
+     "Quiz 24",
+     18
+    ],
+    [
+     "Review",
+     "Horizontal Stretches of Trigonometric Functions",
+     6
+    ],
+    [
+     "Review",
+     "Evaluating Trigonometric Expressions",
+     6
+    ],
+    [
+     "Review",
+     "The Argument of a Complex Number",
+     2
+    ],
+    [
+     "Lesson",
+     "Vertical Translations of Trigonometric Functions",
+     9
+    ],
+    [
+     "Review",
+     "Further Extensions of the Special Trigonometric Ratios",
+     6
+    ],
+    [
+     "Review",
+     "Compound OR Inequalities",
+     6
+    ],
+    [
+     "Lesson",
+     "Combining Graph Transformations of Secant and Cosecant",
+     13
+    ],
+    [
+     "Lesson",
+     "Graph Transformations of Tangent and Cotangent",
+     9
+    ],
+    [
+     "Lesson",
+     "Combining Graph Transformations of Tangent and Cotangent",
+     11
+    ]
+   ],
+   "xp": 105
+  },
+  "2025-12-02": {
+   "cards": {},
+   "notebooks": [],
+   "questions": 0,
+   "reading": [],
+   "system_design": 0,
+   "tasks": [
+    [
+     "Lesson",
+     "Combining Graph Transformations of Sine and Cosine",
+     14
+    ],
+    [
+     "Multistep",
+     "Graphs of Trigonometric Functions, Indefinite Integrals, and Tangent Lines",
+     15
+    ],
+    [
+     "Review",
+     "Vertical Asymptotes of Rational Functions",
+     6
+    ],
+    [
+     "Review",
+     "Combining Graph Transformations of Secant and Cosecant",
+     6
+    ],
+    [
+     "Lesson",
+     "Graphing Reflections of Trigonometric Functions",
+     9
+    ],
+    [
+     "Lesson",
+     "Properties of Transformed Sine and Cosine Functions",
+     9
+    ]
+   ],
+   "xp": 59
+  },
+  "2025-12-03": {
+   "cards": {},
+   "notebooks": [],
+   "questions": 0,
+   "reading": [],
+   "system_design": 0,
+   "tasks": [
+    [
+     "Lesson",
+     "Finding Zeros and Extrema of Transformed Sine and Cosine Functions",
+     14
+    ],
+    [
+     "Lesson",
+     "Properties of Transformed Tangent and Cotangent Functions",
+     11
+    ],
+    [
+     "Assessment",
+     "Quiz 25",
+     18
+    ],
+    [
+     "Lesson",
+     "Limits of Trigonometric Functions",
+     10
+    ],
+    [
+     "Lesson",
+     "Limits of Reciprocal Trigonometric Functions",
+     11
+    ],
+    [
+     "Lesson",
+     "Limits of Piecewise Functions",
+     14
+    ],
+    [
+     "Multistep",
+     "Modeling Particle Motion Using Trigonometric Functions",
+     6
+    ]
+   ],
+   "xp": 84
+  },
+  "2025-12-04": {
+   "cards": {},
+   "notebooks": [],
+   "questions": 0,
+   "reading": [],
+   "system_design": 0,
+   "tasks": [
+    [
+     "Lesson",
+     "Defining Continuity at a Point",
+     9
+    ],
+    [
+     "Lesson",
+     "Left and Right Continuity",
+     9
+    ],
+    [
+     "Lesson",
+     "Continuity Over an Interval",
+     9
+    ],
+    [
+     "Lesson",
+     "Calculating Derivatives From Data and Tables",
+     16
+    ],
+    [
+     "Lesson",
+     "Calculating Derivatives From Graphs",
+     14
+    ]
+   ],
+   "xp": 57
+  },
+  "2025-12-05": {
+   "cards": {},
+   "notebooks": [],
+   "questions": 0,
+   "reading": [],
+   "system_design": 0,
+   "tasks": [
+    [
+     "Lesson",
+     "Properties of Transformed Secant and Cosecant Functions",
+     16
+    ]
+   ],
+   "xp": 16
+  },
+  "2025-12-08": {
+   "cards": {},
+   "notebooks": [],
+   "questions": 0,
+   "reading": [],
+   "system_design": 0,
+   "tasks": [
+    [
+     "Lesson",
+     "Calculating Velocity for Straight-Line Motion Using Differentiation",
+     14
+    ],
+    [
+     "Lesson",
+     "Conditional Probabilities From Venn Diagrams",
+     8
+    ],
+    [
+     "Lesson",
+     "Integrating Algebraic Functions Using Substitution",
+     16
+    ],
+    [
+     "Lesson",
+     "Approximating Areas With the Left Riemann Sum",
+     14
+    ],
+    [
+     "Lesson",
+     "Integrating Linear Rational Functions Using Substitution",
+     9
+    ]
+   ],
+   "xp": 61
+  },
+  "2025-12-09": {
+   "cards": {},
+   "notebooks": [],
+   "questions": 0,
+   "reading": [],
+   "system_design": 0,
+   "tasks": [
+    [
+     "Lesson",
+     "Calculating Limits of Radical Functions Using Conjugate Multiplication",
+     13
+    ],
+    [
+     "Lesson",
+     "Integration Using Substitution",
+     19
+    ],
+    [
+     "Lesson",
+     "Evaluating Limits at Infinity by Comparing Relative Magnitudes of Functions",
+     9
+    ],
+    [
+     "Lesson",
+     "Rates of Change in Applied Contexts",
+     14
+    ]
+   ],
+   "xp": 55
+  },
+  "2025-12-10": {
+   "cards": {},
+   "notebooks": [],
+   "questions": 0,
+   "reading": [],
+   "system_design": 0,
+   "tasks": [
+    [
+     "Lesson",
+     "Graphing Strict Two-Variable Linear Inequalities",
+     7
+    ],
+    [
+     "Lesson",
+     "The Sum and Difference Formulas for Sine",
+     13
+    ],
+    [
+     "Lesson",
+     "Calculating the Dot Product Using Angle and Magnitude",
+     11
+    ],
+    [
+     "Lesson",
+     "The Double-Angle Formula for Sine",
+     14
+    ],
+    [
+     "Assessment",
+     "Quiz 1",
+     15
+    ]
+   ],
+   "xp": 60
+  },
+  "2025-12-11": {
+   "cards": {},
+   "notebooks": [],
+   "questions": 0,
+   "reading": [],
+   "system_design": 0,
+   "tasks": [
+    [
+     "Review",
+     "Integrating Trigonometric Functions",
+     6
+    ],
+    [
+     "Review",
+     "Combining Graph Transformations of Secant and Cosecant",
+     6
+    ],
+    [
+     "Review",
+     "Calculating Limits of Radical Functions Using Conjugate Multiplication",
+     5
+    ],
+    [
+     "Lesson",
+     "Extending Polynomial Identities to the Complex Numbers",
+     11
+    ],
+    [
+     "Lesson",
+     "The Multiplication Law for Conditional Probability",
+     19
+    ],
+    [
+     "Lesson",
+     "Independent Events",
+     11
+    ],
+    [
+     "Lesson",
+     "The Addition Law of Probability",
+     16
+    ]
+   ],
+   "xp": 74
+  },
+  "2025-12-16": {
+   "cards": {},
+   "notebooks": [],
+   "questions": 0,
+   "reading": [],
+   "system_design": 0,
+   "tasks": [
+    [
+     "Lesson",
+     "The Law of Total Probability",
+     20
+    ],
+    [
+     "Review",
+     "Limits of Reciprocal Trigonometric Functions",
+     4
+    ],
+    [
+     "Multistep",
+     "Graphs of Linear Equations and Inequalities",
+     9
+    ]
+   ],
+   "xp": 33
+  },
+  "2025-12-17": {
+   "cards": {},
+   "notebooks": [],
+   "questions": 0,
+   "reading": [],
+   "system_design": 0,
+   "tasks": [
+    [
+     "Review",
+     "Properties of Transformed Tangent and Cotangent Functions",
+     6
+    ],
+    [
+     "Review",
+     "Conditional Probabilities From Venn Diagrams",
+     6
+    ],
+    [
+     "Lesson",
+     "Expressing an Arithmetic Series in Sigma Notation",
+     13
+    ],
+    [
+     "Review",
+     "Calculating Limits of Radical Functions Using Conjugate Multiplication",
+     7
+    ],
+    [
+     "Review",
+     "Properties of Transformed Secant and Cosecant Functions",
+     6
+    ],
+    [
+     "Review",
+     "The Sum and Difference Formulas for Sine",
+     7
+    ],
+    [
+     "Assessment",
+     "Quiz 2",
+     17
+    ],
+    [
+     "Lesson",
+     "Graphing Curves Defined Parametrically",
+     14
+    ]
+   ],
+   "xp": 76
+  },
+  "2025-12-19": {
+   "cards": {},
+   "notebooks": [],
+   "questions": 0,
+   "reading": [],
+   "system_design": 0,
+   "tasks": [
+    [
+     "Lesson",
+     "Calculating Acceleration for Straight-Line Motion Using Differentiation",
+     8
+    ],
+    [
+     "Lesson",
+     "Differentiating Parametric Curves",
+     11
+    ],
+    [
+     "Lesson",
+     "Introduction to Ellipses",
+     9
+    ],
+    [
+     "Lesson",
+     "Introduction to Matrices",
+     9
+    ],
+    [
+     "Lesson",
+     "Adding and Subtracting Matrices",
+     9
+    ],
+    [
+     "Lesson",
+     "The Determinant of a 2x2 Matrix",
+     7
+    ]
+   ],
+   "xp": 53
+  },
+  "2025-12-22": {
+   "cards": {},
+   "notebooks": [],
+   "questions": 0,
+   "reading": [],
+   "system_design": 0,
+   "tasks": [
+    [
+     "Lesson",
+     "Equations of Hyperbolas Centered at the Origin",
+     9
+    ],
+    [
+     "Lesson",
+     "Equations of Hyperbolas Centered at a General Point",
+     14
+    ],
+    [
+     "Lesson",
+     "Finding Intercepts and Intersections of Hyperbolas",
+     9
+    ],
+    [
+     "Lesson",
+     "The Complex Conjugate",
+     9
+    ],
+    [
+     "Lesson",
+     "Special Properties of the Complex Conjugate",
+     7
+    ]
+   ],
+   "xp": 48
+  },
+  "2025-12-29": {
+   "cards": {},
+   "notebooks": [],
+   "questions": 0,
+   "reading": [],
+   "system_design": 0,
+   "tasks": [
+    [
+     "Lesson",
+     "Dividing Complex Numbers",
+     21
+    ],
+    [
+     "Lesson",
+     "Finding the Sum of an Arithmetic Series",
+     18
+    ],
+    [
+     "Assessment",
+     "Quiz 3",
+     18
+    ]
+   ],
+   "xp": 57
+  },
+  "2025-12-30": {
+   "cards": {},
+   "notebooks": [],
+   "questions": 0,
+   "reading": [],
+   "system_design": 0,
+   "tasks": [
+    [
+     "Lesson",
+     "Elementary Trigonometric Equations Containing Sine",
+     25
+    ],
+    [
+     "Review",
+     "Calculating Derivatives From Graphs",
+     6
+    ],
+    [
+     "Lesson",
+     "Elementary Trigonometric Equations Containing Cosine",
+     21
+    ]
+   ],
+   "xp": 52
+  },
+  "2026-01-02": {
+   "cards": {},
+   "notebooks": [],
+   "questions": 0,
+   "reading": [],
+   "system_design": 0,
+   "tasks": [
+    [
+     "Lesson",
+     "Elementary Trigonometric Equations Containing Tangent",
+     20
+    ],
+    [
+     "Review",
+     "Expressing an Arithmetic Series in Sigma Notation",
+     6
+    ],
+    [
+     "Review",
+     "Calculating Acceleration for Straight-Line Motion Using Differentiation",
+     5
+    ],
+    [
+     "Lesson",
+     "L'Hopital's Rule",
+     24
+    ]
+   ],
+   "xp": 55
+  },
+  "2026-01-06": {
+   "cards": {},
+   "notebooks": [],
+   "questions": 0,
+   "reading": [],
+   "system_design": 0,
+   "tasks": [
+    [
+     "Lesson",
+     "Introduction to Polar Coordinates",
+     9
+    ],
+    [
+     "Review",
+     "Integration Using Substitution",
+     6
+    ],
+    [
+     "Lesson",
+     "The Sum and Difference Formulas for Cosine",
+     18
+    ]
+   ],
+   "xp": 33
+  },
+  "2026-01-07": {
+   "cards": {},
+   "notebooks": [],
+   "questions": 0,
+   "reading": [],
+   "system_design": 0,
+   "tasks": [
+    [
+     "Lesson",
+     "Converting from Polar Coordinates to Cartesian Coordinates",
+     13
+    ],
+    [
+     "Assessment",
+     "Quiz 4",
+     15
+    ],
+    [
+     "Review",
+     "Finding the Sum of an Arithmetic Series",
+     6
+    ]
+   ],
+   "xp": 34
+  },
+  "2026-01-08": {
+   "cards": {},
+   "notebooks": [],
+   "questions": 0,
+   "reading": [],
+   "system_design": 0,
+   "tasks": [
+    [
+     "Review",
+     "Translating Between Explicit and Recursive Formulas for Arithmetic Sequences",
+     6
+    ],
+    [
+     "Lesson",
+     "Equating Polynomial Coefficients",
+     9
+    ],
+    [
+     "Lesson",
+     "The Sum of a Finite Geometric Series",
+     23
+    ]
+   ],
+   "xp": 38
+  },
+  "2026-01-09": {
+   "cards": {},
+   "notebooks": [],
+   "questions": 0,
+   "reading": [],
+   "system_design": 0,
+   "tasks": [
+    [
+     "Lesson",
+     "Writing Geometric Series in Sigma Notation",
+     11
+    ],
+    [
+     "Review",
+     "Calculating Acceleration for Straight-Line Motion Using Differentiation",
+     5
+    ],
+    [
+     "Review",
+     "Converting from Polar Coordinates to Cartesian Coordinates",
+     6
+    ]
+   ],
+   "xp": 22
+  },
+  "2026-01-12": {
+   "cards": {},
+   "notebooks": [],
+   "questions": 0,
+   "reading": [],
+   "system_design": 0,
+   "tasks": [
+    [
+     "Lesson",
+     "Sums of Finite Geometric Series Given in Sigma Notation",
+     15
+    ],
+    [
+     "Review",
+     "Introduction to Polar Coordinates",
+     6
+    ]
+   ],
+   "xp": 21
+  },
+  "2026-01-13": {
+   "cards": {},
+   "notebooks": [],
+   "questions": 0,
+   "reading": [],
+   "system_design": 0,
+   "tasks": [
+    [
+     "Review",
+     "Calculating Acceleration for Straight-Line Motion Using Differentiation",
+     7
+    ],
+    [
+     "Review",
+     "Differentiating Parametric Curves",
+     7
+    ],
+    [
+     "Lesson",
+     "Infinite Series and Partial Sums",
+     12
+    ]
+   ],
+   "xp": 26
+  },
+  "2026-01-14": {
+   "cards": {},
+   "notebooks": [],
+   "questions": 0,
+   "reading": [],
+   "system_design": 0,
+   "tasks": [
+    [
+     "Review",
+     "L'Hopital's Rule",
+     7
+    ]
+   ],
+   "xp": 7
+  },
+  "2026-01-15": {
+   "cards": {},
+   "notebooks": [],
+   "questions": 0,
+   "reading": [],
+   "system_design": 0,
+   "tasks": [
+    [
+     "Lesson",
+     "The Polar Form of a Complex Number",
+     19
+    ],
+    [
+     "Review",
+     "Graphing Curves Defined Parametrically",
+     6
+    ]
+   ],
+   "xp": 25
+  },
+  "2026-01-21": {
+   "cards": {},
+   "notebooks": [],
+   "questions": 0,
+   "reading": [],
+   "system_design": 0,
+   "tasks": [
+    [
+     "Review",
+     "Infinite Series and Partial Sums",
+     6
+    ],
+    [
+     "Assessment",
+     "Quiz 5",
+     18
+    ],
+    [
+     "Review",
+     "The Sum and Difference Formulas for Cosine",
+     7
+    ],
+    [
+     "Lesson",
+     "Vieta's Formulas",
+     9
+    ]
+   ],
+   "xp": 40
+  },
+  "2026-01-29": {
+   "cards": {},
+   "notebooks": [],
+   "questions": 0,
+   "reading": [],
+   "system_design": 0,
+   "tasks": [
+    [
+     "Review",
+     "The Polar Form of a Complex Number",
+     7
+    ],
+    [
+     "Review",
+     "The Law of Total Probability",
+     7
+    ],
+    [
+     "Review",
+     "Selecting Procedures for Calculating Derivatives",
+     7
+    ]
+   ],
+   "xp": 21
+  },
+  "2026-02-02": {
+   "cards": {},
+   "notebooks": [],
+   "questions": 0,
+   "reading": [],
+   "system_design": 0,
+   "tasks": [
+    [
+     "Lesson",
+     "Simplifying Expressions Using Basic Trigonometric Identities",
+     16
+    ],
+    [
+     "Review",
+     "Differentiating Parametric Curves",
+     7
+    ]
+   ],
+   "xp": 23
+  },
+  "2026-02-05": {
+   "cards": {},
+   "notebooks": [],
+   "questions": 0,
+   "reading": [],
+   "system_design": 0,
+   "tasks": [
+    [
+     "Review",
+     "The Chain Rule With Trigonometric Functions",
+     6
+    ],
+    [
+     "Review",
+     "The Polar Form of a Complex Number",
+     3
+    ]
+   ],
+   "xp": 9
+  },
+  "2026-02-12": {
+   "cards": {},
+   "notebooks": [],
+   "questions": 0,
+   "reading": [],
+   "system_design": 0,
+   "tasks": [
+    [
+     "Lesson",
+     "Simplifying Expressions Using the Pythagorean Identity",
+     11
+    ]
+   ],
+   "xp": 11
+  },
+  "2026-04-07": {
+   "cards": {},
+   "notebooks": [],
+   "questions": 0,
+   "reading": [],
+   "system_design": 0,
+   "tasks": [
+    [
+     "Diagnostic",
+     "Mathematical Foundations III: Placement Exam",
+     0
+    ],
+    [
+     "Diagnostic",
+     "Mathematical Foundations I: Placement Exam",
+     46
+    ],
+    [
+     "Diagnostic",
+     "Mathematical Foundations II: Placement Exam",
+     52
+    ]
+   ],
+   "xp": 98
+  },
+  "2026-04-08": {
+   "cards": {},
+   "notebooks": [],
+   "questions": 0,
+   "reading": [],
+   "system_design": 0,
+   "tasks": [
+    [
+     "Lesson",
+     "The Sum and Constant Multiple Rules for Differentiation",
+     18
+    ],
+    [
+     "Lesson",
+     "The Antiderivative",
+     9
+    ],
+    [
+     "Lesson",
+     "Interpreting the Meaning of the Derivative in Context",
+     16
+    ],
+    [
+     "Lesson",
+     "The Constant Multiple Rule for Indefinite Integrals",
+     9
+    ]
+   ],
+   "xp": 52
+  },
+  "2026-04-09": {
+   "cards": {},
+   "notebooks": [],
+   "questions": 0,
+   "reading": [],
+   "system_design": 0,
+   "tasks": [
+    [
+     "Review",
+     "Compound AND Inequalities",
+     6
+    ],
+    [
+     "Lesson",
+     "Calculating the Slope of a Tangent Line Using Differentiation",
+     12
+    ],
+    [
+     "Review",
+     "Solving Equations With Even Exponents Using the Nth Root Method",
+     6
+    ],
+    [
+     "Review",
+     "The Distance Formula in Three Dimensions",
+     6
+    ],
+    [
+     "Review",
+     "Modeling With Inverse Variation",
+     6
+    ],
+    [
+     "Lesson",
+     "Negative Angles in the Coordinate Plane",
+     9
+    ],
+    [
+     "Review",
+     "Fibonacci Sequences",
+     6
+    ]
+   ],
+   "xp": 51
+  },
+  "2026-04-10": {
+   "cards": {},
+   "notebooks": [],
+   "questions": 0,
+   "reading": [],
+   "system_design": 0,
+   "tasks": [
+    [
+     "Review",
+     "Adding Rational Expressions With No Common Factors in the Denominator",
+     6
+    ],
+    [
+     "Review",
+     "Constructing Functions Using Transformations",
+     4
+    ],
+    [
+     "Lesson",
+     "Solving Systems of Nonlinear Equations",
+     25
+    ],
+    [
+     "Multistep",
+     "Quadratic Profit Functions",
+     13
+    ],
+    [
+     "Review",
+     "Solving Rational Equations Using the Flip Method",
+     6
+    ]
+   ],
+   "xp": 54
+  },
+  "2026-04-11": {
+   "cards": {},
+   "notebooks": [],
+   "questions": 0,
+   "reading": [],
+   "system_design": 0,
+   "tasks": [
+    [
+     "Review",
+     "Perpendicular Lines in the Coordinate Plane",
+     6
+    ],
+    [
+     "Review",
+     "Splitting Rational Expressions Into Separate Terms",
+     6
+    ],
+    [
+     "Assessment",
+     "Quiz 26",
+     10
+    ],
+    [
+     "Review",
+     "Calculating the Slope of a Tangent Line Using Differentiation",
+     6
+    ],
+    [
+     "Review",
+     "Compound AND Inequalities",
+     6
+    ],
+    [
+     "Lesson",
+     "Vertical Translations of Exponential Decay Functions",
+     9
+    ],
+    [
+     "Lesson",
+     "Multiplying Rational Expressions",
+     10
+    ]
+   ],
+   "xp": 53
+  },
+  "2026-04-12": {
+   "cards": {},
+   "notebooks": [],
+   "questions": 0,
+   "reading": [],
+   "system_design": 0,
+   "tasks": [
+    [
+     "Review",
+     "Combining the Rules of Exponents With Algebraic Expressions",
+     6
+    ],
+    [
+     "Review",
+     "Constructing Functions Using Transformations",
+     6
+    ],
+    [
+     "Lesson",
+     "The Z-Score",
+     15
+    ]
+   ],
+   "xp": 27
+  },
+  "2026-04-13": {
+   "cards": {},
+   "notebooks": [],
+   "questions": 0,
+   "reading": [],
+   "system_design": 0,
+   "tasks": [
+    [
+     "Lesson",
+     "Dividing Rational Expressions",
+     10
+    ],
+    [
+     "Lesson",
+     "Rational Equations With Three Terms",
+     16
+    ],
+    [
+     "Review",
+     "Determining Indexes of Terms in Arithmetic Sequences",
+     6
+    ],
+    [
+     "Review",
+     "Interpreting Exponential Growth",
+     4
+    ],
+    [
+     "Multistep",
+     "Exploring Function Arithmetic Using Graphs",
+     9
+    ],
+    [
+     "Lesson",
+     "Converting From Logarithmic to Exponential Form",
+     9
+    ]
+   ],
+   "xp": 54
+  },
+  "2026-04-14": {
+   "cards": {},
+   "notebooks": [],
+   "questions": 0,
+   "reading": [],
+   "system_design": 0,
+   "tasks": [
+    [
+     "Lesson",
+     "Determining the Roots of Polynomials",
+     10
+    ],
+    [
+     "Lesson",
+     "Evaluating Logarithms",
+     9
+    ],
+    [
+     "Lesson",
+     "Coterminal Angles",
+     11
+    ],
+    [
+     "Assessment",
+     "Quiz 27",
+     17
+    ],
+    [
+     "Lesson",
+     "Similarity and Similar Polygons",
+     8
+    ]
+   ],
+   "xp": 55
+  },
+  "2026-04-15": {
+   "cards": {},
+   "notebooks": [],
+   "questions": 0,
+   "reading": [],
+   "system_design": 0,
+   "tasks": [
+    [
+     "Lesson",
+     "Midpoints in the Coordinate Plane",
+     6
+    ],
+    [
+     "Lesson",
+     "Roots of Quadratic Functions",
+     16
+    ],
+    [
+     "Review",
+     "The Z-Score",
+     6
+    ],
+    [
+     "Lesson",
+     "Roots of Rational Functions",
+     13
+    ],
+    [
+     "Lesson",
+     "The Complex Plane",
+     9
+    ]
+   ],
+   "xp": 50
+  },
+  "2026-04-16": {
+   "cards": {},
+   "notebooks": [],
+   "questions": 0,
+   "reading": [],
+   "system_design": 0,
+   "tasks": [
+    [
+     "Lesson",
+     "Introduction to Geometric Sequences",
+     9
+    ],
+    [
+     "Lesson",
+     "The Magnitude of a Complex Number",
+     9
+    ],
+    [
+     "Lesson",
+     "Modeling Downwards Vertical Motion",
+     16
+    ],
+    [
+     "Lesson",
+     "Advanced Rational Equations",
+     12
+    ],
+    [
+     "Lesson",
+     "The Common Logarithm",
+     9
+    ]
+   ],
+   "xp": 55
+  },
+  "2026-04-17": {
+   "cards": {},
+   "notebooks": [],
+   "questions": 0,
+   "reading": [],
+   "system_design": 0,
+   "tasks": [
+    [
+     "Lesson",
+     "Vertical Asymptotes of Rational Functions",
+     15
+    ],
+    [
+     "Lesson",
+     "The Natural Logarithm",
+     10
+    ],
+    [
+     "Assessment",
+     "Quiz 28",
+     18
+    ],
+    [
+     "Lesson",
+     "Solving Polynomial Equations Using the GCF",
+     16
+    ]
+   ],
+   "xp": 59
+  },
+  "2026-04-18": {
+   "cards": {},
+   "notebooks": [],
+   "questions": 0,
+   "reading": [],
+   "system_design": 0,
+   "tasks": [
+    [
+     "Review",
+     "Distance-Time Graphs",
+     6
+    ],
+    [
+     "Review",
+     "Computing Probabilities of Events Containing Complements Using Venn Diagrams",
+     6
+    ],
+    [
+     "Lesson",
+     "Expressing Rational Functions as Sums of Partial Fractions",
+     0
+    ],
+    [
+     "Lesson",
+     "Factoring Higher-Order Polynomials as a Difference of Squares",
+     11
+    ],
+    [
+     "Lesson",
+     "Solving Cubic Equations by Grouping",
+     15
+    ],
+    [
+     "Lesson",
+     "The Change of Base Formula for Logarithms",
+     11
+    ]
+   ],
+   "xp": 49
+  },
+  "2026-04-19": {
+   "cards": {},
+   "notebooks": [],
+   "questions": 0,
+   "reading": [],
+   "system_design": 0,
+   "tasks": [
+    [
+     "Lesson",
+     "Calculating the Equation of a Tangent Line Using Differentiation",
+     10
+    ],
+    [
+     "Lesson",
+     "Problem Solving Using Vector Diagrams",
+     13
+    ],
+    [
+     "Lesson",
+     "Expressing Rational Functions as Sums of Partial Fractions",
+     19
+    ],
+    [
+     "Lesson",
+     "The Chain Rule for Differentiation",
+     21
+    ]
+   ],
+   "xp": 63
+  },
+  "2026-04-20": {
+   "cards": {},
+   "notebooks": [],
+   "questions": 0,
+   "reading": [],
+   "system_design": 0,
+   "tasks": [
+    [
+     "Lesson",
+     "The Argument of a Complex Number",
+     16
+    ],
+    [
+     "Assessment",
+     "Quiz 29",
+     18
+    ],
+    [
+     "Review",
+     "Expressing Rational Functions as Sums of Partial Fractions",
+     10
+    ],
+    [
+     "Review",
+     "Calculating the Equation of a Tangent Line Using Differentiation",
+     7
+    ]
+   ],
+   "xp": 51
+  },
+  "2026-04-21": {
+   "cards": {},
+   "notebooks": [],
+   "questions": 0,
+   "reading": [],
+   "system_design": 0,
+   "tasks": [
+    [
+     "Lesson",
+     "The Average of the Roots Formula",
+     11
+    ],
+    [
+     "Lesson",
+     "Using the Pythagorean Identity in the First Quadrant",
+     16
+    ],
+    [
+     "Review",
+     "The Argument of a Complex Number",
+     4
+    ],
+    [
+     "Lesson",
+     "Differentiating Exponential Functions",
+     9
+    ],
+    [
+     "Lesson",
+     "The Shortest Distance Between a Point and a Line",
+     20
+    ]
+   ],
+   "xp": 60
+  },
+  "2026-04-22": {
+   "cards": {},
+   "notebooks": [],
+   "questions": 0,
+   "reading": [],
+   "system_design": 0,
+   "tasks": [
+    [
+     "Review",
+     "Translating Between Explicit and Recursive Formulas for Arithmetic Sequences",
+     6
+    ],
+    [
+     "Review",
+     "Roots of Rational Functions",
+     6
+    ],
+    [
+     "Review",
+     "The Magnitude of a Complex Number",
+     6
+    ],
+    [
+     "Lesson",
+     "Comparing Fractions, Percents, and Decimals",
+     15
+    ],
+    [
+     "Lesson",
+     "Graphing Logarithmic Functions",
+     9
+    ],
+    [
+     "Lesson",
+     "Simplifying Logarithmic Expressions",
+     9
+    ]
+   ],
+   "xp": 51
+  },
+  "2026-04-23": {
+   "cards": {},
+   "notebooks": [],
+   "questions": 0,
+   "reading": [],
+   "system_design": 0,
+   "tasks": [
+    [
+     "Lesson",
+     "Differentiating Logarithmic Functions",
+     14
+    ],
+    [
+     "Review",
+     "The Argument of a Complex Number",
+     6
+    ],
+    [
+     "Assessment",
+     "Quiz 30",
+     15
+    ],
+    [
+     "Review",
+     "Calculating the Equation of a Tangent Line Using Differentiation",
+     7
+    ],
+    [
+     "Lesson",
+     "Solving Radical Equations",
+     18
+    ]
+   ],
+   "xp": 60
+  },
+  "2026-04-24": {
+   "cards": {},
+   "notebooks": [],
+   "questions": 0,
+   "reading": [],
+   "system_design": 0,
+   "tasks": [
+    [
+     "Lesson",
+     "Calculating Areas of Right Triangles Using Trigonometry",
+     21
+    ],
+    [
+     "Review",
+     "The Shortest Distance Between a Point and a Line",
+     7
+    ],
+    [
+     "Review",
+     "Domain and Range of Absolute Value Functions",
+     6
+    ],
+    [
+     "Lesson",
+     "Vieta's Formulas",
+     9
+    ],
+    [
+     "Lesson",
+     "The Product Rule for Logarithms",
+     9
+    ]
+   ],
+   "xp": 52
+  },
+  "2026-04-28": {
+   "cards": {},
+   "notebooks": [],
+   "questions": 0,
+   "reading": [],
+   "system_design": 0,
+   "tasks": [
+    [
+     "Lesson",
+     "Graph Transformations of Square Root Functions",
+     6
+    ],
+    [
+     "Lesson",
+     "The Quotient Rule for Logarithms",
+     9
+    ],
+    [
+     "Review",
+     "Further Rationalizing Denominators of Algebraic Expressions",
+     6
+    ],
+    [
+     "Lesson",
+     "Domain and Range of Quadratic Functions",
+     15
+    ],
+    [
+     "Review",
+     "The Argument of a Complex Number",
+     6
+    ],
+    [
+     "Lesson",
+     "Solving Logarithmic Equations",
+     10
+    ]
+   ],
+   "xp": 52
+  },
+  "2026-04-29": {
+   "cards": {},
+   "notebooks": [],
+   "questions": 0,
+   "reading": [],
+   "system_design": 0,
+   "tasks": [
+    [
+     "Review",
+     "Midpoints in the Coordinate Plane",
+     6
+    ],
+    [
+     "Review",
+     "Consecutive Angles",
+     6
+    ],
+    [
+     "Lesson",
+     "Combining Graph Transformations of Logarithmic Functions",
+     16
+    ],
+    [
+     "Assessment",
+     "Quiz 31",
+     15
+    ],
+    [
+     "Review",
+     "Using the Pythagorean Identity in the First Quadrant",
+     6
+    ]
+   ],
+   "xp": 49
+  },
+  "2026-04-30": {
+   "cards": {},
+   "notebooks": [],
+   "questions": 0,
+   "reading": [],
+   "system_design": 0,
+   "tasks": [
+    [
+     "Lesson",
+     "Solving Logarithmic Equations Containing the Natural Logarithm",
+     9
+    ],
+    [
+     "Lesson",
+     "Graphing Elementary Cubic Functions",
+     9
+    ],
+    [
+     "Review",
+     "Domain and Range of Quadratic Functions",
+     4
+    ],
+    [
+     "Review",
+     "Calculating the Equation of a Tangent Line Using Differentiation",
+     7
+    ],
+    [
+     "Review",
+     "Multiplying Complex Numbers",
+     6
+    ],
+    [
+     "Lesson",
+     "Graphing the Cube Root Function",
+     9
+    ],
+    [
+     "Lesson",
+     "Properties of Transformed Logarithmic Functions",
+     9
+    ]
+   ],
+   "xp": 53
+  },
+  "2026-05-01": {
+   "cards": {},
+   "notebooks": [],
+   "questions": 0,
+   "reading": [],
+   "system_design": 0,
+   "tasks": [
+    [
+     "Lesson",
+     "Vertical Reflections of Exponential Functions",
+     9
+    ],
+    [
+     "Lesson",
+     "The Recursive Formula for a Geometric Sequence",
+     11
+    ],
+    [
+     "Lesson",
+     "Limits at Infinity from Graphs",
+     9
+    ],
+    [
+     "Lesson",
+     "The Nth Term of a Geometric Sequence",
+     13
+    ],
+    [
+     "Multistep",
+     "Limits and Continuity of Functions From Graphs",
+     9
+    ]
+   ],
+   "xp": 51
+  },
+  "2026-05-02": {
+   "cards": {},
+   "notebooks": [],
+   "questions": 0,
+   "reading": [],
+   "system_design": 0,
+   "tasks": [
+    [
+     "Lesson",
+     "Limits of Logarithmic Functions",
+     10
+    ],
+    [
+     "Lesson",
+     "Properties of Transformed Square Root Functions",
+     16
+    ],
+    [
+     "Lesson",
+     "The Power Rule for Logarithms",
+     9
+    ]
+   ],
+   "xp": 35
+  },
+  "2026-05-04": {
+   "cards": {},
+   "notebooks": [],
+   "questions": 0,
+   "reading": [],
+   "system_design": 0,
+   "tasks": [
+    [
+     "Review",
+     "Permutations",
+     6
+    ],
+    [
+     "Assessment",
+     "Quiz 32",
+     15
+    ],
+    [
+     "Review",
+     "Domain and Range of Quadratic Functions",
+     4
+    ],
+    [
+     "Lesson",
+     "Solving Exponential Equations Using Logarithms",
+     13
+    ],
+    [
+     "Review",
+     "Calculating Areas of Right Triangles Using Trigonometry",
+     6
+    ]
+   ],
+   "xp": 44
+  },
+  "2026-05-05": {
+   "cards": {},
+   "notebooks": [],
+   "questions": 0,
+   "reading": [],
+   "system_design": 0,
+   "tasks": [
+    [
+     "Lesson",
+     "Solving Equations Containing the Exponential Function",
+     10
+    ]
+   ],
+   "xp": 10
+  },
+  "2026-05-06": {
+   "cards": {},
+   "notebooks": [],
+   "questions": 0,
+   "reading": [],
+   "system_design": 0,
+   "tasks": [
+    [
+     "Lesson",
+     "The Domain of a Transformed Radical Function",
+     9
+    ],
+    [
+     "Review",
+     "Limits of Logarithmic Functions",
+     4
+    ],
+    [
+     "Review",
+     "Factorials in Variable Expressions",
+     6
+    ],
+    [
+     "Lesson",
+     "Solving Exponential Equations With Different Bases",
+     9
+    ],
+    [
+     "Lesson",
+     "Solving Logarithmic Equations With Logarithms on Both Sides",
+     10
+    ],
+    [
+     "Lesson",
+     "Invertible Functions",
+     7
+    ],
+    [
+     "Lesson",
+     "Graphing Reciprocal Functions",
+     9
+    ],
+    [
+     "Lesson",
+     "Calculating the Inverse of a Function",
+     9
+    ]
+   ],
+   "xp": 63
+  },
+  "2026-05-08": {
+   "cards": {},
+   "notebooks": [],
+   "questions": 0,
+   "reading": [],
+   "system_design": 0,
+   "tasks": [
+    [
+     "Lesson",
+     "Translating Between Explicit and Recursive Formulas for Geometric Sequences",
+     16
+    ],
+    [
+     "Review",
+     "Invertible Functions",
+     6
+    ],
+    [
+     "Lesson",
+     "Dilations of Geometric Figures",
+     7
+    ],
+    [
+     "Review",
+     "Expressing Rational Functions as Sums of Partial Fractions",
+     10
+    ]
+   ],
+   "xp": 39
+  },
+  "2026-05-11": {
+   "cards": {},
+   "notebooks": [],
+   "questions": 0,
+   "reading": [],
+   "system_design": 0,
+   "tasks": [
+    [
+     "Lesson",
+     "The Area of a General Triangle",
+     15
+    ],
+    [
+     "Assessment",
+     "Quiz 33",
+     18
+    ],
+    [
+     "Lesson",
+     "Dilations of Figures in the Coordinate Plane",
+     14
+    ],
+    [
+     "Review",
+     "The Argument of a Complex Number",
+     6
+    ]
+   ],
+   "xp": 53
+  },
+  "2026-05-12": {
+   "cards": {},
+   "notebooks": [],
+   "questions": 0,
+   "reading": [],
+   "system_design": 0,
+   "tasks": [
+    [
+     "Review",
+     "Limits of Logarithmic Functions",
+     6
+    ],
+    [
+     "Lesson",
+     "Solving Exponential Equations With Different Bases Using Logarithms",
+     0
+    ],
+    [
+     "Review",
+     "Domain and Range of Quadratic Functions",
+     6
+    ],
+    [
+     "Lesson",
+     "Stretches of Geometric Figures",
+     9
+    ],
+    [
+     "Review",
+     "Translating Between Explicit and Recursive Formulas for Geometric Sequences",
+     6
+    ],
+    [
+     "Lesson",
+     "Finding the Common Ratio of a Geometric Sequence Given Two Terms",
+     10
+    ]
+   ],
+   "xp": 37
+  },
+  "2026-05-13": {
+   "cards": {},
+   "notebooks": [],
+   "questions": 0,
+   "reading": [],
+   "system_design": 0,
+   "tasks": [
+    [
+     "Lesson",
+     "Determining Indexes of Terms in Geometric Sequences",
+     19
+    ],
+    [
+     "Lesson",
+     "Plotting X as a Function of Y",
+     15
+    ],
+    [
+     "Review",
+     "Solving Equations Containing the Exponential Function",
+     6
+    ]
+   ],
+   "xp": 40
+  },
+  "2026-05-14": {
+   "cards": {},
+   "notebooks": [],
+   "questions": 0,
+   "reading": [],
+   "system_design": 0,
+   "tasks": [
+    [
+     "Lesson",
+     "Graph Transformations of Reciprocal Functions",
+     9
+    ],
+    [
+     "Lesson",
+     "Solving Exponential Equations Using the Zero-Product Property",
+     9
+    ],
+    [
+     "Lesson",
+     "Combining Graph Transformations of Reciprocal Functions",
+     11
+    ],
+    [
+     "Lesson",
+     "Combining Stretches of Geometric Figures",
+     9
+    ],
+    [
+     "Lesson",
+     "Solving Exponential Equations With Different Bases Using Logarithms",
+     20
+    ]
+   ],
+   "xp": 58
+  },
+  "2026-05-15": {
+   "cards": {},
+   "notebooks": [],
+   "questions": 0,
+   "reading": [],
+   "system_design": 0,
+   "tasks": [
+    [
+     "Assessment",
+     "Quiz 34",
+     15
+    ],
+    [
+     "Review",
+     "Differentiating Logarithmic Functions",
+     4
+    ]
+   ],
+   "xp": 19
+  },
+  "2026-05-18": {
+   "cards": {},
+   "notebooks": [],
+   "questions": 0,
+   "reading": [],
+   "system_design": 0,
+   "tasks": [
+    [
+     "Lesson",
+     "The Range of a Transformed Radical Function",
+     9
+    ],
+    [
+     "Lesson",
+     "The Sum Rule for Indefinite Integrals",
+     15
+    ],
+    [
+     "Review",
+     "The Area of a General Triangle",
+     6
+    ],
+    [
+     "Review",
+     "Plotting X as a Function of Y",
+     6
+    ],
+    [
+     "Review",
+     "Calculating the Equation of a Tangent Line Using Differentiation",
+     3
+    ],
+    [
+     "Lesson",
+     "Rotating Objects in the Coordinate Plane Using Functions",
+     9
+    ]
+   ],
+   "xp": 48
+  },
+  "2026-05-19": {
+   "cards": {},
+   "notebooks": [],
+   "questions": 0,
+   "reading": [],
+   "system_design": 0,
+   "tasks": [
+    [
+     "Review",
+     "Calculating the Inverse of a Function",
+     6
+    ],
+    [
+     "Review",
+     "Solving Exponential Equations Using the Zero-Product Property",
+     6
+    ],
+    [
+     "Review",
+     "Simplifying Square Root Expressions Using the Quotient Rule",
+     6
+    ],
+    [
+     "Lesson",
+     "Combining Geometric Transformations",
+     19
+    ],
+    [
+     "Review",
+     "Solving Exponential Equations With Different Bases Using Logarithms",
+     7
+    ],
+    [
+     "Lesson",
+     "Rigid Motions and Congruence",
+     9
+    ]
+   ],
+   "xp": 53
+  },
+  "2026-05-20": {
+   "cards": {},
+   "notebooks": [],
+   "questions": 0,
+   "reading": [],
+   "system_design": 0,
+   "tasks": [
+    [
+     "Lesson",
+     "Completing the Square With Leading Coefficients",
+     16
+    ],
+    [
+     "Lesson",
+     "Similarity Transformations",
+     9
+    ],
+    [
+     "Lesson",
+     "The Chain Rule With Exponential Functions",
+     19
+    ],
+    [
+     "Assessment",
+     "Quiz 35",
+     18
+    ]
+   ],
+   "xp": 62
+  },
+  "2026-05-21": {
+   "cards": {},
+   "notebooks": [],
+   "questions": 0,
+   "reading": [],
+   "system_design": 0,
+   "tasks": [
+    [
+     "Lesson",
+     "Solving Quadratic Equations With Leading Coefficients by Completing the Square",
+     24
+    ],
+    [
+     "Review",
+     "Solving Exponential Equations Using Logarithms",
+     6
+    ]
+   ],
+   "xp": 30
+  },
+  "2026-05-22": {
+   "cards": {},
+   "notebooks": [],
+   "questions": 0,
+   "reading": [],
+   "system_design": 0,
+   "tasks": [
+    [
+     "Lesson",
+     "The Power and Root Rules for Limits",
+     19
+    ],
+    [
+     "Review",
+     "Completing the Square With Leading Coefficients",
+     6
+    ],
+    [
+     "Review",
+     "Using the Pythagorean Identity in the First Quadrant",
+     6
+    ],
+    [
+     "Lesson",
+     "Limits of Radical Functions",
+     9
+    ]
+   ],
+   "xp": 40
+  },
+  "2026-05-26": {
+   "cards": {},
+   "notebooks": [],
+   "questions": 0,
+   "reading": [],
+   "system_design": 0,
+   "tasks": [
+    [
+     "Lesson",
+     "Equating Polynomial Coefficients",
+     9
+    ],
+    [
+     "Lesson",
+     "Finding Intersections of Lines and Quadratic Functions",
+     23
+    ],
+    [
+     "Review",
+     "Solving Quadratic Equations With Leading Coefficients by Completing the Square",
+     6
+    ],
+    [
+     "Review",
+     "Similarity Transformations",
+     6
+    ],
+    [
+     "Review",
+     "Domain and Range of Quadratic Functions",
+     6
+    ]
+   ],
+   "xp": 50
+  },
+  "2026-05-27": {
+   "cards": {},
+   "notebooks": [],
+   "questions": 0,
+   "reading": [],
+   "system_design": 0,
+   "tasks": [
+    [
+     "Lesson",
+     "Extending the Trigonometric Ratios Using Angles in Radians",
+     11
+    ],
+    [
+     "Review",
+     "Combining Geometric Transformations",
+     6
+    ],
+    [
+     "Review",
+     "Interpreting Exponential Growth",
+     4
+    ],
+    [
+     "Review",
+     "Even and Odd Functions",
+     4
+    ],
+    [
+     "Lesson",
+     "The Chain Rule With Logarithmic Functions",
+     9
+    ],
+    [
+     "Assessment",
+     "Quiz 36",
+     18
+    ]
+   ],
+   "xp": 52
+  },
+  "2026-05-28": {
+   "cards": {},
+   "notebooks": [],
+   "questions": 0,
+   "reading": [],
+   "system_design": 0,
+   "tasks": [
+    [
+     "Review",
+     "Sums and Products of Rational and Irrational Numbers",
+     6
+    ],
+    [
+     "Review",
+     "Residuals and Residual Plots",
+     0
+    ],
+    [
+     "Review",
+     "Simplifying Linear Expressions Containing Fractions",
+     6
+    ],
+    [
+     "Lesson",
+     "The Law of Cosines",
+     11
+    ],
+    [
+     "Review",
+     "The Five Platonic Solids",
+     4
+    ],
+    [
+     "Review",
+     "Converting Units of Area to Larger Units",
+     6
+    ],
+    [
+     "Review",
+     "The Chain Rule With Logarithmic Functions",
+     2
+    ]
+   ],
+   "xp": 35
+  },
+  "2026-06-01": {
+   "cards": {},
+   "notebooks": [],
+   "questions": 0,
+   "reading": [],
+   "system_design": 0,
+   "tasks": [
+    [
+     "Lesson",
+     "Calculating the Equation of a Normal Line Using Differentiation",
+     19
+    ],
+    [
+     "Review",
+     "Finding Original Values From Percentage Decreases",
+     6
+    ],
+    [
+     "Review",
+     "The Chain Rule With Logarithmic Functions",
+     6
+    ],
+    [
+     "Review",
+     "The Law of Cosines",
+     7
+    ]
+   ],
+   "xp": 38
+  },
+  "2026-06-02": {
+   "cards": {},
+   "notebooks": [],
+   "questions": 0,
+   "reading": [],
+   "system_design": 0,
+   "tasks": [
+    [
+     "Lesson",
+     "The Magnitude of a Vector",
+     20
+    ],
+    [
+     "Review",
+     "Solving Quadratic Equations With Leading Coefficients by Completing the Square",
+     8
+    ],
+    [
+     "Review",
+     "Calculating the Equation of a Normal Line Using Differentiation",
+     8
+    ],
+    [
+     "Review",
+     "Residuals and Residual Plots",
+     6
+    ]
+   ],
+   "xp": 42
+  },
+  "2026-06-03": {
+   "cards": {},
+   "notebooks": [],
+   "questions": 0,
+   "reading": [],
+   "system_design": 0,
+   "tasks": [
+    [
+     "Lesson",
+     "Horizontal Asymptotes of Rational Functions",
+     9
+    ],
+    [
+     "Review",
+     "Determining Indexes of Terms in Geometric Sequences",
+     6
+    ],
+    [
+     "Lesson",
+     "Parallel Vectors",
+     9
+    ],
+    [
+     "Review",
+     "Finding the Common Ratio of a Geometric Sequence Given Two Terms",
+     6
+    ],
+    [
+     "Review",
+     "Vertical Asymptotes of Rational Functions",
+     9
+    ],
+    [
+     "Assessment",
+     "Quiz 37",
+     18
+    ]
+   ],
+   "xp": 57
+  },
+  "2026-06-05": {
+   "cards": {},
+   "notebooks": [],
+   "questions": 0,
+   "reading": [],
+   "system_design": 0,
+   "tasks": [
+    [
+     "Review",
+     "Compound AND Inequalities",
+     6
+    ],
+    [
+     "Lesson",
+     "Unit Vectors",
+     10
+    ],
+    [
+     "Review",
+     "Solving Logarithmic Equations With Logarithms on Both Sides",
+     4
+    ],
+    [
+     "Review",
+     "The Chain Rule With Logarithmic Functions",
+     6
+    ],
+    [
+     "Review",
+     "Calculating the Equation of a Normal Line Using Differentiation",
+     8
+    ]
+   ],
+   "xp": 34
+  },
+  "2026-06-08": {
+   "cards": {},
+   "notebooks": [],
+   "questions": 0,
+   "reading": [],
+   "system_design": 0,
+   "tasks": [
+    [
+     "Lesson",
+     "Linear Combinations of Vectors and Their Properties",
+     10
+    ],
+    [
+     "Lesson",
+     "Determining Unknown Parameters in Quadratic Equations With One Real Solution",
+     9
+    ],
+    [
+     "Lesson",
+     "Describing the Position Vector of a Point Using Known Vectors",
+     31
+    ]
+   ],
+   "xp": 50
+  },
+  "2026-06-09": {
+   "cards": {},
+   "notebooks": [],
+   "questions": 0,
+   "reading": [],
+   "system_design": 0,
+   "tasks": [
+    [
+     "Review",
+     "Extending the Trigonometric Ratios Using Angles in Radians",
+     6
+    ],
+    [
+     "Lesson",
+     "Two-Dimensional Vectors Expressed in Component Form",
+     9
+    ]
+   ],
+   "xp": 15
+  },
+  "2026-06-10": {
+   "cards": {},
+   "notebooks": [],
+   "questions": 0,
+   "reading": [],
+   "system_design": 0,
+   "tasks": [
+    [
+     "Lesson",
+     "Addition and Scalar Multiplication of Cartesian Vectors in 2D",
+     9
+    ],
+    [
+     "Review",
+     "Unit Vectors",
+     2
+    ],
+    [
+     "Lesson",
+     "Calculating the Magnitude of Cartesian Vectors in 2D",
+     11
+    ]
+   ],
+   "xp": 22
+  },
+  "2026-06-11": {
+   "cards": {},
+   "notebooks": [],
+   "questions": 0,
+   "reading": [],
+   "system_design": 0,
+   "tasks": [
+    [
+     "Lesson",
+     "Domain and Range of Transformed Reciprocal Functions",
+     9
+    ]
+   ],
+   "xp": 9
+  },
+  "2026-06-12": {
+   "cards": {},
+   "notebooks": [],
+   "questions": 0,
+   "reading": [],
+   "system_design": 0,
+   "tasks": [
+    [
+     "Lesson",
+     "Multiplying Polynomials",
+     14
+    ],
+    [
+     "Review",
+     "Horizontal Asymptotes of Rational Functions",
+     6
+    ],
+    [
+     "Assessment",
+     "Quiz 38",
+     17
+    ]
+   ],
+   "xp": 37
+  },
+  "2026-06-15": {
+   "cards": {},
+   "notebooks": [],
+   "questions": 0,
+   "reading": [],
+   "system_design": 0,
+   "tasks": [
+    [
+     "Lesson",
+     "Extending the Trigonometric Ratios to Large Angles",
+     9
+    ],
+    [
+     "Review",
+     "Completing the Square With Leading Coefficients",
+     6
+    ],
+    [
+     "Review",
+     "The Chain Rule With Logarithmic Functions",
+     6
+    ],
+    [
+     "Review",
+     "Horizontal Asymptotes of Rational Functions",
+     4
+    ],
+    [
+     "Lesson",
+     "Combining Graph Transformations of Exponential Functions",
+     6
+    ],
+    [
+     "Review",
+     "Describing the Position Vector of a Point Using Known Vectors",
+     9
+    ]
+   ],
+   "xp": 40
+  },
+  "2026-06-16": {
+   "cards": {},
+   "notebooks": [],
+   "questions": 0,
+   "reading": [],
+   "system_design": 0,
+   "tasks": [
+    [
+     "Lesson",
+     "Closure Properties of Polynomials",
+     9
+    ],
+    [
+     "Review",
+     "Constructing Functions Using Transformations",
+     6
+    ],
+    [
+     "Lesson",
+     "Combining the Laws of Logarithms",
+     11
+    ],
+    [
+     "Review",
+     "Unit Vectors",
+     6
+    ],
+    [
+     "Lesson",
+     "Finding Trigonometric Ratios of Quadrantal Angles",
+     9
+    ],
+    [
+     "Lesson",
+     "Dividing Polynomials Using Synthetic Division",
+     13
+    ]
+   ],
+   "xp": 54
+  },
+  "2026-06-17": {
+   "cards": {},
+   "notebooks": [],
+   "questions": 0,
+   "reading": [],
+   "system_design": 0,
+   "tasks": [
+    [
+     "Lesson",
+     "Finding Trigonometric Ratios of Special Angles Using the Unit Circle",
+     11
+    ],
+    [
+     "Review",
+     "Differentiating Logarithmic Functions",
+     4
+    ],
+    [
+     "Lesson",
+     "The Factor Theorem",
+     10
+    ]
+   ],
+   "xp": 25
+  },
+  "2026-06-22": {
+   "cards": {},
+   "notebooks": [],
+   "questions": 0,
+   "reading": [],
+   "system_design": 0,
+   "tasks": [
+    [
+     "Lesson",
+     "Differentiating Trigonometric Functions",
+     9
+    ],
+    [
+     "Lesson",
+     "Estimating Means and Variances For Grouped Data",
+     16
+    ],
+    [
+     "Lesson",
+     "Properties of Transformed Exponential Functions",
+     13
+    ],
+    [
+     "Assessment",
+     "Quiz 39",
+     10
+    ],
+    [
+     "Review",
+     "Extending the Trigonometric Ratios to Large Angles",
+     6
+    ],
+    [
+     "Review",
+     "Solving Exponential Equations Using the Zero-Product Property",
+     6
+    ]
+   ],
+   "xp": 60
+  },
+  "2026-06-23": {
+   "cards": {},
+   "notebooks": [],
+   "questions": 0,
+   "reading": [],
+   "system_design": 0,
+   "tasks": [
+    [
+     "Review",
+     "Combining the Laws of Logarithms",
+     6
+    ],
+    [
+     "Assessment",
+     "Quiz 39 (Retake)",
+     18
+    ],
+    [
+     "Lesson",
+     "Second and Higher-Order Derivatives",
+     16
+    ],
+    [
+     "Lesson",
+     "Limits of Exponential Functions",
+     9
+    ]
+   ],
+   "xp": 49
+  },
+  "2026-06-24": {
+   "cards": {},
+   "notebooks": [],
+   "questions": 0,
+   "reading": [],
+   "system_design": 0,
+   "tasks": [
+    [
+     "Review",
+     "Domain and Range of Transformed Reciprocal Functions",
+     6
+    ],
+    [
+     "Review",
+     "Domain and Range of Quadratic Functions",
+     4
+    ],
+    [
+     "Review",
+     "Combining Graph Transformations of Exponential Functions",
+     6
+    ],
+    [
+     "Lesson",
+     "Factoring Cubic Polynomials Using the Factor Theorem",
+     30
+    ],
+    [
+     "Review",
+     "Limits of Radical Functions",
+     6
+    ]
+   ],
+   "xp": 52
+  },
+  "2026-06-25": {
+   "cards": {},
+   "notebooks": [],
+   "questions": 0,
+   "reading": [],
+   "system_design": 0,
+   "tasks": [
+    [
+     "Review",
+     "Vieta's Formulas",
+     6
+    ],
+    [
+     "Review",
+     "Modeling Downwards Vertical Motion",
+     6
+    ],
+    [
+     "Lesson",
+     "The Product Rule for Differentiation",
+     14
+    ],
+    [
+     "Review",
+     "The Chain Rule With Exponential Functions",
+     7
+    ]
+   ],
+   "xp": 33
+  },
+  "2026-07-02": {
+   "cards": {},
+   "notebooks": [],
+   "questions": 0,
+   "reading": [],
+   "system_design": 0,
+   "tasks": [
+    [
+     "Lesson",
+     "Multiplicities of the Roots of Polynomials",
+     15
+    ],
+    [
+     "Assessment",
+     "Quiz 40",
+     18
+    ],
+    [
+     "Review",
+     "Even and Odd Functions",
+     6
+    ],
+    [
+     "Review",
+     "The Argument of a Complex Number",
+     2
+    ],
+    [
+     "Review",
+     "Expressing Rational Functions as Sums of Partial Fractions",
+     8
+    ]
+   ],
+   "xp": 49
+  },
+  "2026-07-03": {
+   "cards": {},
+   "notebooks": [],
+   "questions": 0,
+   "reading": [],
+   "system_design": 0,
+   "tasks": [
+    [
+     "Lesson",
+     "The Rational Roots Theorem",
+     17
+    ],
+    [
+     "Review",
+     "Solving Polynomial Equations Using the GCF",
+     6
+    ],
+    [
+     "Review",
+     "The Arithmetic of Functions",
+     6
+    ],
+    [
+     "Review",
+     "Second and Higher-Order Derivatives",
+     6
+    ],
+    [
+     "Lesson",
+     "Integrating the Reciprocal Function",
+     13
+    ],
+    [
+     "Review",
+     "The Product Rule for Differentiation",
+     7
+    ],
+    [
+     "Review",
+     "Unit Vectors",
+     4
+    ],
+    [
+     "Review",
+     "Limits of Exponential Functions",
+     6
+    ],
+    [
+     "Lesson",
+     "Dividing Polynomials by Linear Binomials Using Long Division",
+     13
+    ],
+    [
+     "Review",
+     "Determining Unknown Parameters in Quadratic Equations With One Real Solution",
+     6
+    ]
+   ],
+   "xp": 84
+  },
+  "2026-07-06": {
+   "cards": {},
+   "notebooks": [],
+   "questions": 0,
+   "reading": [],
+   "system_design": 0,
+   "tasks": [
+    [
+     "Lesson",
+     "Extending the Pythagorean Identity to All Quadrants",
+     18
+    ],
+    [
+     "Review",
+     "Estimating Means and Variances For Grouped Data",
+     6
+    ],
+    [
+     "Review",
+     "Properties of Transformed Exponential Functions",
+     6
+    ],
+    [
+     "Lesson",
+     "Dividing Polynomials Using Long Division",
+     3
+    ],
+    [
+     "Review",
+     "Multiplying Polynomials",
+     6
+    ],
+    [
+     "Assessment",
+     "Quiz 41",
+     17
+    ]
+   ],
+   "xp": 56
+  },
+  "2026-07-07": {
+   "cards": {},
+   "notebooks": [],
+   "questions": 0,
+   "reading": [],
+   "system_design": 0,
+   "tasks": [
+    [
+     "Review",
+     "Combining Graph Transformations of Exponential Functions",
+     6
+    ],
+    [
+     "Review",
+     "Limits of Logarithmic Functions",
+     6
+    ],
+    [
+     "Review",
+     "The Magnitude of a Complex Number",
+     6
+    ],
+    [
+     "Lesson",
+     "Integrating Exponential Functions",
+     9
+    ],
+    [
+     "Review",
+     "The Rational Roots Theorem",
+     5
+    ],
+    [
+     "Review",
+     "Extending the Pythagorean Identity to All Quadrants",
+     6
+    ],
+    [
+     "Review",
+     "Solving Exponential Equations With Different Bases Using Logarithms",
+     7
+    ]
+   ],
+   "xp": 45
+  },
+  "2026-07-09": {
+   "cards": {},
+   "notebooks": [],
+   "questions": 0,
+   "reading": [],
+   "system_design": 0,
+   "tasks": [
+    [
+     "Lesson",
+     "Dividing Polynomials Using Long Division",
+     26
+    ],
+    [
+     "Review",
+     "Extending the Trigonometric Ratios to Large Angles",
+     4
+    ],
+    [
+     "Review",
+     "Estimating Means and Variances For Grouped Data",
+     8
+    ],
+    [
+     "Review",
+     "Dividing Polynomials Using Synthetic Division",
+     9
+    ],
+    [
+     "Lesson",
+     "Trigonometric Ratios of Quadrantal Angles Outside the Standard Range",
+     9
+    ]
+   ],
+   "xp": 56
+  },
+  "2026-07-10": {
+   "cards": {},
+   "notebooks": [],
+   "questions": 0,
+   "reading": [],
+   "system_design": 0,
+   "tasks": [
+    [
+     "Lesson",
+     "Factoring Quartic Polynomials Using the Factor Theorem",
+     26
+    ],
+    [
+     "Lesson",
+     "Extending the Trigonometric Ratios to Negative Angles",
+     9
+    ],
+    [
+     "Lesson",
+     "Evaluating Trigonometric Expressions",
+     9
+    ],
+    [
+     "Review",
+     "The Rational Roots Theorem",
+     7
+    ],
+    [
+     "Assessment",
+     "Quiz 42",
+     18
+    ]
+   ],
+   "xp": 69
+  },
+  "2026-07-13": {
+   "cards": {},
+   "notebooks": [],
+   "questions": 0,
+   "reading": [],
+   "system_design": 0,
+   "tasks": [
+    [
+     "Lesson",
+     "The Law of Sines",
+     21
+    ],
+    [
+     "Lesson",
+     "The Quotient Rule for Differentiation",
+     19
+    ],
+    [
+     "Review",
+     "Comparing Fractions, Percents, and Decimals",
+     6
+    ]
+   ],
+   "xp": 46
+  },
+  "2026-07-14": {
+   "cards": {},
+   "notebooks": [],
+   "questions": 0,
+   "reading": [],
+   "system_design": 0,
+   "tasks": [
+    [
+     "Review",
+     "Dividing Polynomials Using Long Division",
+     9
+    ],
+    [
+     "Review",
+     "Determining Continuity from Graphs",
+     6
+    ],
+    [
+     "Lesson",
+     "Further Extensions of the Special Trigonometric Ratios",
+     7
+    ],
+    [
+     "Review",
+     "Estimating Means and Variances For Grouped Data",
+     8
+    ],
+    [
+     "Review",
+     "Midpoints in the Coordinate Plane",
+     6
+    ]
+   ],
+   "xp": 36
+  },
+  "2026-07-15": {
+   "cards": {},
+   "notebooks": [],
+   "questions": 0,
+   "reading": [],
+   "system_design": 0,
+   "tasks": [
+    [
+     "Lesson",
+     "Graphing Sine and Cosine",
+     9
+    ],
+    [
+     "Lesson",
+     "Graphing Tangent and Cotangent",
+     9
+    ],
+    [
+     "Lesson",
+     "Graphing Secant and Cosecant",
+     9
+    ]
+   ],
+   "xp": 27
+  },
+  "2026-07-17": {
+   "cards": {},
+   "notebooks": [],
+   "questions": 0,
+   "reading": [],
+   "system_design": 0,
+   "tasks": [
+    [
+     "Lesson",
+     "Vertical Translations of Trigonometric Functions",
+     9
+    ],
+    [
+     "Lesson",
+     "Describing Properties of the Sine Function",
+     9
+    ],
+    [
+     "Assessment",
+     "Quiz 43",
+     15
+    ],
+    [
+     "Review",
+     "Limits of Radical Functions",
+     6
+    ]
+   ],
+   "xp": 39
+  },
+  "2026-07-20": {
+   "cards": {},
+   "notebooks": [],
+   "questions": 0,
+   "reading": [],
+   "system_design": 0,
+   "tasks": [
+    [
+     "Lesson",
+     "Describing Properties of the Cosine Function",
+     9
+    ],
+    [
+     "Lesson",
+     "Horizontal Translations of Trigonometric Functions",
+     9
+    ],
+    [
+     "Review",
+     "The Law of Sines",
+     6
+    ],
+    [
+     "Review",
+     "Extending the Pythagorean Identity to All Quadrants",
+     6
+    ]
+   ],
+   "xp": 30
+  },
+  "2026-07-21": {
+   "cards": {},
+   "notebooks": [],
+   "questions": 0,
+   "reading": [],
+   "system_design": 0,
+   "tasks": [
+    [
+     "Lesson",
+     "Describing Properties of the Tangent Function",
+     9
+    ],
+    [
+     "Lesson",
+     "Vertical Stretches of Trigonometric Functions",
+     9
+    ],
+    [
+     "Lesson",
+     "Horizontal Stretches of Trigonometric Functions",
+     14
+    ],
+    [
+     "Review",
+     "Extending the Trigonometric Ratios to Large Angles",
+     6
+    ],
+    [
+     "Multistep",
+     "Graphs of Trigonometric Functions, Indefinite Integrals, and Tangent Lines",
+     9
+    ]
+   ],
+   "xp": 47
+  },
+  "2026-07-22": {
+   "cards": {},
+   "notebooks": [],
+   "questions": 0,
+   "reading": [],
+   "system_design": 0,
+   "tasks": [
+    [
+     "Lesson",
+     "Combining Graph Transformations of Sine and Cosine",
+     14
+    ],
+    [
+     "Lesson",
+     "Graph Transformations of Tangent and Cotangent",
+     9
+    ],
+    [
+     "Lesson",
+     "Graphing Reflections of Trigonometric Functions",
+     9
+    ],
+    [
+     "Lesson",
+     "Calculating Derivatives From Data and Tables",
+     16
+    ],
+    [
+     "Lesson",
+     "Limits of Trigonometric Functions",
+     13
+    ]
+   ],
+   "xp": 61
+  },
+  "2026-07-23": {
+   "cards": {},
+   "notebooks": [],
+   "questions": 0,
+   "reading": [],
+   "system_design": 0,
+   "tasks": [
+    [
+     "Lesson",
+     "Combining Graph Transformations of Secant and Cosecant",
+     19
+    ],
+    [
+     "Assessment",
+     "Quiz 44",
+     18
+    ],
+    [
+     "Lesson",
+     "Calculating Derivatives From Graphs",
+     23
+    ]
+   ],
+   "xp": 60
+  },
+  "2026-07-24": {
+   "cards": {},
+   "notebooks": [],
+   "questions": 0,
+   "reading": [],
+   "system_design": 0,
+   "tasks": [
+    [
+     "Review",
+     "Horizontal Stretches of Trigonometric Functions",
+     4
+    ],
+    [
+     "Lesson",
+     "Limits of Reciprocal Trigonometric Functions",
+     14
+    ],
+    [
+     "Review",
+     "The Rational Roots Theorem",
+     7
+    ],
+    [
+     "Review",
+     "Dividing Polynomials Using Long Division",
+     9
+    ],
+    [
+     "Multistep",
+     "Limits of Trigonometric Functions and Instantaneous Rates of Change",
+     9
+    ]
+   ],
+   "xp": 43
+  },
+  "2026-07-27": {
+   "cards": {},
+   "notebooks": [],
+   "questions": 0,
+   "reading": [],
+   "system_design": 0,
+   "tasks": [
+    [
+     "Lesson",
+     "Describing Properties of the Secant Function",
+     9
+    ],
+    [
+     "Lesson",
+     "Combining Graph Transformations of Tangent and Cotangent",
+     19
+    ],
+    [
+     "Lesson",
+     "Differentiating Reciprocal Trigonometric Functions",
+     20
+    ]
+   ],
+   "xp": 48
+  },
+  "2026-07-28": {
+   "cards": {},
+   "notebooks": [],
+   "questions": 0,
+   "reading": [],
+   "system_design": 0,
+   "tasks": [
+    [
+     "Review",
+     "Solving Quadratic Equations With Leading Coefficients by Completing the Square",
+     8
+    ],
+    [
+     "Review",
+     "Factoring Quartic Polynomials Using the Factor Theorem",
+     9
+    ],
+    [
+     "Lesson",
+     "Describing Properties of the Cosecant Function",
+     9
+    ],
+    [
+     "Review",
+     "Extending the Trigonometric Ratios to Negative Angles",
+     6
+    ],
+    [
+     "Review",
+     "Horizontal Stretches of Trigonometric Functions",
+     6
+    ],
+    [
+     "Assessment",
+     "Quiz 45",
+     18
+    ]
+   ],
+   "xp": 56
+  },
+  "2026-07-31": {
+   "cards": {},
+   "notebooks": [],
+   "questions": 0,
+   "reading": [],
+   "system_design": 0,
+   "tasks": [
+    [
+     "Lesson",
+     "Graphing Cubic Curves Containing Three Distinct Real Roots",
+     16
+    ],
+    [
+     "Multistep",
+     "Graphs of Trigonometric Functions, Indefinite Integrals, and Tangent Lines",
+     12
+    ],
+    [
+     "Review",
+     "Combining Graph Transformations of Tangent and Cotangent",
+     8
+    ],
+    [
+     "Review",
+     "Modeling With Inverse Variation",
+     6
+    ]
+   ],
+   "xp": 42
+  },
+  "2026-08-03": {
+   "cards": {},
+   "notebooks": [],
+   "questions": 0,
+   "reading": [],
+   "system_design": 0,
+   "tasks": [
+    [
+     "Lesson",
+     "Dividing Polynomials by Manipulating Rational Expressions",
+     11
+    ]
+   ],
+   "xp": 11
+  },
+  "2026-08-04": {
+   "cards": {},
+   "notebooks": [],
+   "questions": 0,
+   "reading": [],
+   "system_design": 0,
+   "tasks": [
+    [
+     "Lesson",
+     "Describing Properties of the Cotangent Function",
+     9
+    ],
+    [
+     "Review",
+     "Combining Graph Transformations of Secant and Cosecant",
+     6
+    ],
+    [
+     "Review",
+     "Residuals and Residual Plots",
+     6
+    ],
+    [
+     "Lesson",
+     "Properties of Transformed Sine and Cosine Functions",
+     9
+    ],
+    [
+     "Lesson",
+     "Integrating Trigonometric Functions",
+     9
+    ],
+    [
+     "Lesson",
+     "Finding Zeros and Extrema of Transformed Sine and Cosine Functions",
+     14
+    ]
+   ],
+   "xp": 53
+  },
+  "2026-08-05": {
+   "cards": {},
+   "notebooks": [],
+   "questions": 0,
+   "reading": [],
+   "system_design": 0,
+   "tasks": [
+    [
+     "Lesson",
+     "The Remainder Theorem",
+     19
+    ],
+    [
+     "Lesson",
+     "Properties of Transformed Secant and Cosecant Functions",
+     16
+    ],
+    [
+     "Assessment",
+     "Quiz 46",
+     11
+    ],
+    [
+     "Review",
+     "Graphing Cubic Curves Containing Three Distinct Real Roots",
+     6
+    ]
+   ],
+   "xp": 52
+  },
+  "2026-08-06": {
+   "cards": {},
+   "notebooks": [],
+   "questions": 0,
+   "reading": [],
+   "system_design": 0,
+   "tasks": [
+    [
+     "Review",
+     "Horizontal Asymptotes of Rational Functions",
+     6
+    ],
+    [
+     "Multistep",
+     "Applying the Rules of Differentiation and Integration",
+     15
+    ]
+   ],
+   "xp": 21
+  },
+  "2026-08-10": {
+   "cards": {},
+   "notebooks": [],
+   "questions": 0,
+   "reading": [],
+   "system_design": 0,
+   "tasks": [
+    [
+     "Lesson",
+     "The Chain Rule With Trigonometric Functions",
+     19
+    ],
+    [
+     "Review",
+     "Calculating the Equation of a Normal Line Using Differentiation",
+     8
+    ],
+    [
+     "Review",
+     "Unit Vectors",
+     6
+    ],
+    [
+     "Lesson",
+     "Finding Intersections of Lines and Reciprocal Functions",
+     19
+    ]
+   ],
+   "xp": 52
+  },
+  "2026-08-11": {
+   "cards": {},
+   "notebooks": [],
+   "questions": 0,
+   "reading": [],
+   "system_design": 0,
+   "tasks": [
+    [
+     "Lesson",
+     "Inverses of Exponential and Logarithmic Functions",
+     12
+    ],
+    [
+     "Review",
+     "Domain and Range of Quadratic Functions",
+     4
+    ],
+    [
+     "Review",
+     "The Remainder Theorem",
+     7
+    ],
+    [
+     "Review",
+     "Dividing Polynomials by Manipulating Rational Expressions",
+     6
+    ],
+    [
+     "Lesson",
+     "Selecting Procedures for Calculating Derivatives",
+     24
+    ]
+   ],
+   "xp": 53
+  },
+  "2026-08-12": {
+   "cards": {},
+   "notebooks": [],
+   "questions": 0,
+   "reading": [],
+   "system_design": 0,
+   "tasks": [
+    [
+     "Assessment",
+     "Quiz 47",
+     18
+    ],
+    [
+     "Multistep",
+     "Modeling Particle Motion Using Trigonometric Functions",
+     3
+    ],
+    [
+     "Review",
+     "Properties of Transformed Secant and Cosecant Functions",
+     6
+    ],
+    [
+     "Review",
+     "Combining Graph Transformations of Sine and Cosine",
+     6
+    ],
+    [
+     "Lesson",
+     "Solving Logarithmic Equations Using the Laws of Logarithms",
+     9
+    ]
+   ],
+   "xp": 42
+  },
+  "2026-08-13": {
+   "cards": {},
+   "notebooks": [],
+   "questions": 0,
+   "reading": [],
+   "system_design": 0,
+   "tasks": [
+    [
+     "Lesson",
+     "Roots of Transformed Radical Functions",
+     9
+    ],
+    [
+     "Lesson",
+     "Finding Equations of Parallel Lines",
+     9
+    ],
+    [
+     "Review",
+     "Selecting Procedures for Calculating Derivatives",
+     8
+    ]
+   ],
+   "xp": 26
+  },
+  "2026-08-14": {
+   "cards": {},
+   "notebooks": [],
+   "questions": 0,
+   "reading": [],
+   "system_design": 0,
+   "tasks": [
+    [
+     "Lesson",
+     "Determining Polynomial Coefficients Using the Factor Theorem",
+     13
+    ],
+    [
+     "Review",
+     "Calculating Derivatives From Graphs",
+     6
+    ],
+    [
+     "Review",
+     "Inverses of Exponential and Logarithmic Functions",
+     6
+    ],
+    [
+     "Lesson",
+     "Solving Logarithmic Equations by Combining the Laws of Logarithms",
+     13
+    ],
+    [
+     "Lesson",
+     "Inverses of Radical Functions",
+     18
+    ]
+   ],
+   "xp": 56
+  },
+  "2026-08-18": {
+   "cards": {},
+   "notebooks": [],
+   "questions": 0,
+   "reading": [],
+   "system_design": 0,
+   "tasks": [
+    [
+     "Lesson",
+     "Inverses of Reciprocal Functions",
+     14
+    ],
+    [
+     "Review",
+     "Finding Intersections of Lines and Reciprocal Functions",
+     7
+    ],
+    [
+     "Lesson",
+     "Properties of Transformed Tangent and Cotangent Functions",
+     11
+    ],
+    [
+     "Assessment",
+     "Quiz 48",
+     17
+    ],
+    [
+     "Review",
+     "Determining Polynomial Coefficients Using the Factor Theorem",
+     7
+    ]
+   ],
+   "xp": 56
+  },
+  "2026-08-19": {
+   "cards": {},
+   "notebooks": [],
+   "questions": 0,
+   "reading": [],
+   "system_design": 0,
+   "tasks": [
+    [
+     "Multistep",
+     "Graphs of Linear Equations, Parallel and Perpendicular Lines",
+     11
+    ],
+    [
+     "Review",
+     "The Chain Rule With Logarithmic Functions",
+     6
+    ],
+    [
+     "Review",
+     "Solving Logarithmic Equations Using the Laws of Logarithms",
+     6
+    ],
+    [
+     "Lesson",
+     "Trigonometric Functions of Complementary Angles",
+     9
+    ],
+    [
+     "Review",
+     "The Chain Rule With Trigonometric Functions",
+     6
+    ],
+    [
+     "Review",
+     "Equations of Lines in Standard Form",
+     4
+    ],
+    [
+     "Review",
+     "The Rational Roots Theorem",
+     0
+    ],
+    [
+     "Lesson",
+     "Inverses of Quadratic Functions",
+     12
+    ]
+   ],
+   "xp": 54
+  },
+  "2026-08-20": {
+   "cards": {},
+   "notebooks": [],
+   "questions": 0,
+   "reading": [],
+   "system_design": 0,
+   "tasks": [
+    [
+     "Review",
+     "Finding Equations of Parallel Lines",
+     6
+    ],
+    [
+     "Review",
+     "The Argument of a Complex Number",
+     6
+    ],
+    [
+     "Review",
+     "Equations of Lines in Standard Form",
+     6
+    ],
+    [
+     "Lesson",
+     "Writing the Equation of a Parabola in Vertex Form",
+     13
+    ],
+    [
+     "Review",
+     "Plotting X as a Function of Y",
+     6
+    ],
+    [
+     "Review",
+     "The Five Platonic Solids",
+     6
+    ],
+    [
+     "Review",
+     "Interpreting Exponential Growth",
+     6
+    ]
+   ],
+   "xp": 49
+  },
+  "2026-08-21": {
+   "cards": {},
+   "notebooks": [],
+   "questions": 0,
+   "reading": [],
+   "system_design": 0,
+   "tasks": [
+    [
+     "Lesson",
+     "The Discriminant of a Quadratic Function",
+     9
+    ],
+    [
+     "Review",
+     "Finding Equations of Parallel Lines",
+     6
+    ],
+    [
+     "Multistep",
+     "Modeling Particle Motion Using Trigonometric Functions",
+     13
+    ],
+    [
+     "Review",
+     "Properties of Transformed Tangent and Cotangent Functions",
+     4
+    ],
+    [
+     "Review",
+     "Inverses of Quadratic Functions",
+     4
+    ],
+    [
+     "Assessment",
+     "Quiz 49",
+     15
+    ],
+    [
+     "Review",
+     "Calculating Derivatives From Graphs",
+     6
+    ]
+   ],
+   "xp": 57
+  },
+  "2026-08-24": {
+   "cards": {},
+   "notebooks": [],
+   "questions": 0,
+   "reading": [],
+   "system_design": 0,
+   "tasks": [
+    [
+     "Lesson",
+     "Graphing Cubic Curves Containing a Double Root",
+     19
+    ],
+    [
+     "Lesson",
+     "Graphing Cubic Curves Containing One Distinct Real Root",
+     15
+    ],
+    [
+     "Review",
+     "Solving Logarithmic Equations by Combining the Laws of Logarithms",
+     6
+    ],
+    [
+     "Review",
+     "Differentiating Reciprocal Trigonometric Functions",
+     8
+    ],
+    [
+     "Lesson",
+     "End Behavior of Polynomials",
+     9
+    ]
+   ],
+   "xp": 57
+  },
+  "2026-08-25": {
+   "cards": {},
+   "notebooks": [],
+   "questions": 0,
+   "reading": [],
+   "system_design": 0,
+   "tasks": [
+    [
+     "Lesson",
+     "Graphing General Polynomials",
+     9
+    ],
+    [
+     "Lesson",
+     "Limits at Infinity of Polynomials",
+     7
+    ],
+    [
+     "Review",
+     "Equations of Lines in Standard Form",
+     6
+    ],
+    [
+     "Multistep",
+     "Radical Functions and Polynomials in Geometrical Settings",
+     10
+    ],
+    [
+     "Review",
+     "Writing the Equation of a Parabola in Vertex Form",
+     6
+    ],
+    [
+     "Review",
+     "Solving Quadratic Equations With Complex Roots",
+     6
+    ],
+    [
+     "Lesson",
+     "Limits of Reciprocal Functions",
+     11
+    ]
+   ],
+   "xp": 55
+  },
+  "2026-08-26": {
+   "cards": {},
+   "notebooks": [],
+   "questions": 0,
+   "reading": [],
+   "system_design": 0,
+   "tasks": [
+    [
+     "Review",
+     "The Discriminant of a Quadratic Function",
+     4
+    ],
+    [
+     "Lesson",
+     "Limits of Piecewise Functions",
+     16
+    ],
+    [
+     "Assessment",
+     "Quiz 50",
+     15
+    ],
+    [
+     "Review",
+     "The Area of a General Triangle",
+     6
+    ],
+    [
+     "Lesson",
+     "Defining Continuity at a Point",
+     9
+    ],
+    [
+     "Lesson",
+     "Left and Right Continuity",
+     9
+    ],
+    [
+     "Lesson",
+     "Continuity Over an Interval",
+     7
+    ]
+   ],
+   "xp": 66
+  },
+  "2026-08-27": {
+   "cards": {},
+   "notebooks": [],
+   "questions": 0,
+   "reading": [],
+   "system_design": 0,
+   "tasks": [
+    [
+     "Lesson",
+     "Implicit Differentiation",
+     28
+    ],
+    [
+     "Lesson",
+     "Conditional Probabilities From Venn Diagrams",
+     10
+    ],
+    [
+     "Review",
+     "Graphing General Polynomials",
+     6
+    ],
+    [
+     "Lesson",
+     "Simplifying Expressions Using Basic Trigonometric Identities",
+     16
+    ]
+   ],
+   "xp": 60
+  },
+  "2026-08-28": {
+   "cards": {},
+   "notebooks": [],
+   "questions": 0,
+   "reading": [],
+   "system_design": 0,
+   "tasks": [
+    [
+     "Lesson",
+     "L'Hopital's Rule",
+     1
+    ],
+    [
+     "Lesson",
+     "Simplifying Expressions Using the Pythagorean Identity",
+     11
+    ],
+    [
+     "Review",
+     "Graphing Cubic Curves Containing One Distinct Real Root",
+     6
+    ],
+    [
+     "Lesson",
+     "Alternate Forms of the Pythagorean Identity",
+     9
+    ],
+    [
+     "Lesson",
+     "Calculating the Dot Product Using Angle and Magnitude",
+     14
+    ],
+    [
+     "Lesson",
+     "The Sum and Difference Formulas for Sine",
+     19
+    ]
+   ],
+   "xp": 60
+  },
+  "2026-08-31": {
+   "cards": {},
+   "notebooks": [],
+   "questions": 0,
+   "reading": [],
+   "system_design": 0,
+   "tasks": [
+    [
+     "Assessment",
+     "Quiz 6",
+     15
+    ],
+    [
+     "Review",
+     "Trigonometric Functions of Complementary Angles",
+     6
+    ],
+    [
+     "Review",
+     "The Sum and Difference Formulas for Sine",
+     7
+    ],
+    [
+     "Lesson",
+     "Rates of Change in Applied Contexts",
+     12
+    ],
+    [
+     "Lesson",
+     "The Double-Angle Formula for Sine",
+     18
+    ]
+   ],
+   "xp": 58
+  },
+  "2026-09-01": {
+   "cards": {},
+   "notebooks": [],
+   "questions": 0,
+   "reading": [],
+   "system_design": 0,
+   "tasks": [
+    [
+     "Lesson",
+     "Calculating Velocity for Straight-Line Motion Using Differentiation",
+     18
+    ],
+    [
+     "Review",
+     "Rates of Change in Applied Contexts",
+     7
+    ],
+    [
+     "Lesson",
+     "The Sum and Difference Formulas for Cosine",
+     18
+    ],
+    [
+     "Lesson",
+     "Extending Polynomial Identities to the Complex Numbers",
+     14
+    ]
+   ],
+   "xp": 57
+  },
+  "2026-09-02": {
+   "cards": {},
+   "notebooks": [],
+   "questions": 0,
+   "reading": [],
+   "system_design": 0,
+   "tasks": [
+    [
+     "Lesson",
+     "The Multiplication Law for Conditional Probability",
+     19
+    ],
+    [
+     "Lesson",
+     "Approximating Areas With the Left Riemann Sum",
+     18
+    ],
+    [
+     "Lesson",
+     "Independent Events",
+     11
+    ],
+    [
+     "Assessment",
+     "Quiz 7",
+     18
+    ]
+   ],
+   "xp": 66
+  },
+  "2026-09-03": {
+   "cards": {},
+   "notebooks": [],
+   "questions": 0,
+   "reading": [],
+   "system_design": 0,
+   "tasks": [
+    [
+     "Lesson",
+     "Expressing an Arithmetic Series in Sigma Notation",
+     13
+    ],
+    [
+     "Lesson",
+     "Graphing Curves Defined Parametrically",
+     14
+    ],
+    [
+     "Lesson",
+     "Finding the Sum of an Arithmetic Series",
+     18
+    ],
+    [
+     "Lesson",
+     "Graphing Strict Two-Variable Linear Inequalities",
+     9
+    ]
+   ],
+   "xp": 54
+  },
+  "2026-09-04": {
+   "cards": {},
+   "notebooks": [],
+   "questions": 0,
+   "reading": [],
+   "system_design": 0,
+   "tasks": [
+    [
+     "Multistep",
+     "Graphs of Linear Equations and Inequalities",
+     9
+    ],
+    [
+     "Lesson",
+     "Calculating Acceleration for Straight-Line Motion Using Differentiation",
+     13
+    ],
+    [
+     "Lesson",
+     "The Double-Angle Formula for Cosine",
+     10
+    ],
+    [
+     "Lesson",
+     "L'Hopital's Rule",
+     17
+    ]
+   ],
+   "xp": 49
+  },
+  "2026-09-07": {
+   "cards": {},
+   "notebooks": [],
+   "questions": 0,
+   "reading": [],
+   "system_design": 0,
+   "tasks": [
+    [
+     "Lesson",
+     "Writing Sums of Trigonometric Functions in Amplitude-Phase Form",
+     23
+    ],
+    [
+     "Lesson",
+     "Calculating Limits of Radical Functions Using Conjugate Multiplication",
+     15
+    ],
+    [
+     "Assessment",
+     "Quiz 8",
+     18
+    ]
+   ],
+   "xp": 56
+  },
+  "2026-09-08": {
+   "cards": {},
+   "notebooks": [],
+   "questions": 0,
+   "reading": [],
+   "system_design": 0,
+   "tasks": [
+    [
+     "Lesson",
+     "The Law of Total Probability",
+     20
+    ],
+    [
+     "Lesson",
+     "Introduction to Matrices",
+     9
+    ],
+    [
+     "Review",
+     "The Double-Angle Formula for Sine",
+     6
+    ],
+    [
+     "Review",
+     "L'Hopital's Rule",
+     7
+    ],
+    [
+     "Lesson",
+     "Adding and Subtracting Matrices",
+     9
+    ]
+   ],
+   "xp": 51
+  },
+  "2026-09-09": {
+   "cards": {},
+   "notebooks": [],
+   "questions": 0,
+   "reading": [],
+   "system_design": 0,
+   "tasks": [
+    [
+     "Lesson",
+     "The Determinant of a 2x2 Matrix",
+     9
+    ],
+    [
+     "Lesson",
+     "The Addition Law of Probability",
+     24
+    ],
+    [
+     "Supplemental Diagnostic",
+     "Mathematical Foundations III: Supplemental Diagnostic Exam",
+     19
+    ]
+   ],
+   "xp": 52
+  },
+  "2026-09-10": {
+   "cards": {},
+   "notebooks": [],
+   "questions": 0,
+   "reading": [],
+   "system_design": 0,
+   "tasks": [
+    [
+     "Review",
+     "Solving Equations by Equating Real and Imaginary Parts",
+     6
+    ],
+    [
+     "Review",
+     "Inverses of Quadratic Functions",
+     6
+    ],
+    [
+     "Review",
+     "Expected Values of Discrete Random Variables",
+     6
+    ],
+    [
+     "Lesson",
+     "Equations of Hyperbolas Centered at a General Point",
+     18
+    ],
+    [
+     "Review",
+     "Solving Exponential Equations With Different Bases Using Logarithms",
+     7
+    ],
+    [
+     "Review",
+     "Calculating Limits of Radical Functions Using Conjugate Multiplication",
+     8
+    ],
+    [
+     "Assessment",
+     "Quiz 9",
+     15
+    ],
+    [
+     "Review",
+     "Modeling Downwards Vertical Motion",
+     6
+    ]
+   ],
+   "xp": 72
+  },
+  "2026-09-11": {
+   "cards": {},
+   "notebooks": [],
+   "questions": 0,
+   "reading": [],
+   "system_design": 0,
+   "tasks": [
+    [
+     "Lesson",
+     "Finding Intercepts and Intersections of Hyperbolas",
+     11
+    ],
+    [
+     "Lesson",
+     "Elementary Trigonometric Equations Containing Sine",
+     25
+    ],
+    [
+     "Review",
+     "Calculating the Number of Terms in an Arithmetic Series",
+     7
+    ],
+    [
+     "Review",
+     "Calculating Intercepts of Parabolas",
+     6
+    ],
+    [
+     "Review",
+     "Solving Inequalities Involving Geometric Sequences",
+     8
+    ]
+   ],
+   "xp": 57
+  },
+  "2026-09-14": {
+   "cards": {},
+   "notebooks": [],
+   "questions": 0,
+   "reading": [],
+   "system_design": 0,
+   "tasks": [
+    [
+     "Lesson",
+     "Elementary Trigonometric Equations Containing Cosine",
+     20
+    ],
+    [
+     "Lesson",
+     "Integrating Algebraic Functions Using Substitution",
+     16
+    ],
+    [
+     "Lesson",
+     "Elementary Trigonometric Equations Containing Tangent",
+     20
+    ]
+   ],
+   "xp": 56
+  },
+  "2026-09-15": {
+   "cards": {},
+   "notebooks": [],
+   "questions": 0,
+   "reading": [],
+   "system_design": 0,
+   "tasks": [
+    [
+     "Lesson",
+     "Solving Quadratic Inequalities From Graphs",
+     9
+    ],
+    [
+     "Lesson",
+     "The Sum of a Finite Geometric Series",
+     18
+    ],
+    [
+     "Review",
+     "Elementary Trigonometric Equations Containing Cosine",
+     7
+    ],
+    [
+     "Assessment",
+     "Quiz 10",
+     15
+    ],
+    [
+     "Review",
+     "Solving Inequalities Involving Geometric Sequences",
+     8
+    ]
+   ],
+   "xp": 57
+  },
+  "2026-09-16": {
+   "cards": {},
+   "notebooks": [],
+   "questions": 0,
+   "reading": [],
+   "system_design": 0,
+   "tasks": [
+    [
+     "Lesson",
+     "Writing Geometric Series in Sigma Notation",
+     11
+    ],
+    [
+     "Review",
+     "The Discriminant of a Quadratic Function",
+     6
+    ],
+    [
+     "Lesson",
+     "Integrating Linear Rational Functions Using Substitution",
+     9
+    ],
+    [
+     "Lesson",
+     "Evaluating Limits at Infinity by Comparing Relative Magnitudes of Functions",
+     7
+    ],
+    [
+     "Lesson",
+     "Introduction to Polar Coordinates",
+     10
+    ],
+    [
+     "Lesson",
+     "Convergence of Geometric Sequences",
+     9
+    ]
+   ],
+   "xp": 52
+  },
+  "2026-09-17": {
+   "cards": {},
+   "notebooks": [],
+   "questions": 0,
+   "reading": [],
+   "system_design": 0,
+   "tasks": [
+    [
+     "Lesson",
+     "Differentiating Parametric Curves",
+     12
+    ],
+    [
+     "Lesson",
+     "Three-Dimensional Vectors in Component Form",
+     9
+    ],
+    [
+     "Review",
+     "Dividing Polynomials Using Long Division",
+     9
+    ],
+    [
+     "Lesson",
+     "Sums of Finite Geometric Series Given in Sigma Notation",
+     15
+    ],
+    [
+     "Lesson",
+     "Calculating the Dot Product Using Components",
+     7
+    ]
+   ],
+   "xp": 52
+  },
+  "2026-09-18": {
+   "cards": {},
+   "notebooks": [],
+   "questions": 0,
+   "reading": [],
+   "system_design": 0,
+   "tasks": [
+    [
+     "Lesson",
+     "Second Derivatives of Parametric Equations",
+     18
+    ],
+    [
+     "Lesson",
+     "Expressing Rational Functions with Repeated Factors as Sums of Partial Fractions",
+     24
+    ],
+    [
+     "Assessment",
+     "Quiz 11",
+     18
+    ],
+    [
+     "Supplemental Diagnostic",
+     "Mathematical Foundations III: Supplemental Diagnostic Exam",
+     2
+    ]
+   ],
+   "xp": 62
+  },
+  "2026-09-21": {
+   "cards": {},
+   "notebooks": [],
+   "questions": 0,
+   "reading": [],
+   "system_design": 0,
+   "tasks": [
+    [
+     "Lesson",
+     "Addition and Scalar Multiplication of Cartesian Vectors in 3D",
+     9
+    ],
+    [
+     "Lesson",
+     "Integration Using Substitution",
+     15
+    ],
+    [
+     "Review",
+     "Solving Quartic Equations With Complex Roots",
+     10
+    ],
+    [
+     "Lesson",
+     "Introduction to Linear Transformations",
+     20
+    ]
+   ],
+   "xp": 54
+  },
+  "2026-09-22": {
+   "cards": {},
+   "notebooks": [],
+   "questions": 0,
+   "reading": [],
+   "system_design": 0,
+   "tasks": [
+    [
+     "Lesson",
+     "The Geometric Interpretation of the 2x2 Determinant",
+     6
+    ],
+    [
+     "Review",
+     "Sums of Finite Geometric Series Given in Sigma Notation",
+     6
+    ],
+    [
+     "Lesson",
+     "Converting from Polar Coordinates to Cartesian Coordinates",
+     16
+    ],
+    [
+     "Lesson",
+     "Infinite Series and Partial Sums",
+     23
+    ]
+   ],
+   "xp": 51
+  },
+  "2026-09-23": {
+   "cards": {},
+   "notebooks": [],
+   "questions": 0,
+   "reading": [],
+   "system_design": 0,
+   "tasks": [
+    [
+     "Lesson",
+     "Expressing Rational Functions with Irreducible Quadratic Factors as Sums of Partial Fractions",
+     19
+    ],
+    [
+     "Review",
+     "Extending the Trigonometric Ratios to Large Angles",
+     6
+    ],
+    [
+     "Lesson",
+     "The Polar Form of a Complex Number",
+     19
+    ],
+    [
+     "Assessment",
+     "Quiz 12",
+     17
+    ]
+   ],
+   "xp": 61
+  },
+  "2026-09-24": {
+   "cards": {},
+   "notebooks": [],
+   "questions": 0,
+   "reading": [],
+   "system_design": 0,
+   "tasks": [
+    [
+     "Lesson",
+     "Calculating the Magnitude of Cartesian Vectors in 3D",
+     9
+    ],
+    [
+     "Review",
+     "Continuity Over an Interval",
+     6
+    ],
+    [
+     "Review",
+     "The Polar Form of a Complex Number",
+     7
+    ],
+    [
+     "Lesson",
+     "The Cross Product of Two Vectors",
+     9
+    ],
+    [
+     "Review",
+     "Further Extensions of the Special Trigonometric Ratios",
+     6
+    ],
+    [
+     "Lesson",
+     "Writing an Infinite Geometric Series in Sigma Notation",
+     9
+    ],
+    [
+     "Review",
+     "Inverses of Radical Functions",
+     6
+    ]
+   ],
+   "xp": 52
+  },
+  "2026-09-25": {
+   "cards": {},
+   "notebooks": [],
+   "questions": 0,
+   "reading": [],
+   "system_design": 0,
+   "tasks": [
+    [
+     "Lesson",
+     "Euler's Formula",
+     9
+    ],
+    [
+     "Review",
+     "Graphing Cubic Curves Containing One Distinct Real Root",
+     6
+    ],
+    [
+     "Review",
+     "Second Derivatives of Parametric Equations",
+     7
+    ],
+    [
+     "Lesson",
+     "Finding the Sum of an Infinite Geometric Series",
+     14
+    ],
+    [
+     "Lesson",
+     "Approximating Areas With the Right Riemann Sum",
+     18
+    ]
+   ],
+   "xp": 54
+  },
+  "2026-09-26": {
+   "cards": {},
+   "notebooks": [],
+   "questions": 0,
+   "reading": [],
+   "system_design": 0,
+   "tasks": [
+    [
+     "Lesson",
+     "Index Notation for Matrices",
+     9
+    ],
+    [
+     "Review",
+     "The Rational Roots Theorem",
+     5
+    ]
+   ],
+   "xp": 14
+  },
+  "2026-09-28": {
+   "cards": {},
+   "notebooks": [],
+   "questions": 0,
+   "reading": [],
+   "system_design": 0,
+   "tasks": [
+    [
+     "Lesson",
+     "Convergent and Divergent Infinite Series",
+     9
+    ],
+    [
+     "Lesson",
+     "Scalar Multiplication of Matrices",
+     9
+    ],
+    [
+     "Lesson",
+     "Elementary Trigonometric Equations Containing Secant",
+     18
+    ],
+    [
+     "Assessment",
+     "Quiz 13",
+     10
+    ],
+    [
+     "Review",
+     "Sums of Finite Geometric Series Given in Sigma Notation",
+     0
+    ],
+    [
+     "Review",
+     "The Geometric Interpretation of the 2x2 Determinant",
+     6
+    ]
+   ],
+   "xp": 52
+  },
+  "2026-09-29": {
+   "cards": {},
+   "notebooks": [],
+   "questions": 0,
+   "reading": [],
+   "system_design": 0,
+   "tasks": [
+    [
+     "Lesson",
+     "Sums of Finite Geometric Series Given in Sigma Notation",
+     19
+    ],
+    [
+     "Assessment",
+     "Quiz 13 (Retake)",
+     6
+    ],
+    [
+     "Review",
+     "The Geometric Interpretation of the 2x2 Determinant",
+     6
+    ],
+    [
+     "Review",
+     "Sums of Finite Geometric Series Given in Sigma Notation",
+     6
+    ],
+    [
+     "Review",
+     "Introduction to Linear Transformations",
+     4
+    ],
+    [
+     "Lesson",
+     "Circles in the Coordinate Plane",
+     11
+    ]
+   ],
+   "xp": 52
+  },
+  "2026-09-30": {
+   "cards": {},
+   "notebooks": [],
+   "questions": 0,
+   "reading": [],
+   "system_design": 0,
+   "tasks": [
+    [
+     "Lesson",
+     "The Transpose of a Matrix",
+     9
+    ],
+    [
+     "Lesson",
+     "The Minors of a 3x3 Matrix",
+     10
+    ],
+    [
+     "Review",
+     "Unit Vectors",
+     4
+    ],
+    [
+     "Review",
+     "The Cross Product of Two Vectors",
+     6
+    ],
+    [
+     "Review",
+     "Writing an Infinite Geometric Series in Sigma Notation",
+     6
+    ],
+    [
+     "Lesson",
+     "Left and Right Riemann Sums in Sigma Notation",
+     9
+    ],
+    [
+     "Review",
+     "The Polar Form of a Complex Number",
+     7
+    ]
+   ],
+   "xp": 51
+  },
+  "2026-10-01": {
+   "cards": {},
+   "notebooks": [],
+   "questions": 0,
+   "reading": [],
+   "system_design": 0,
+   "tasks": [
+    [
+     "Lesson",
+     "Defining Definite Integrals Using Left and Right Riemann Sums",
+     20
+    ],
+    [
+     "Lesson",
+     "Simplifying Expressions Using the Secant-Tangent Identity",
+     9
+    ],
+    [
+     "Lesson",
+     "Zero, Square, Diagonal and Identity Matrices",
+     9
+    ],
+    [
+     "Review",
+     "The Geometric Interpretation of the 2x2 Determinant",
+     4
+    ],
+    [
+     "Assessment",
+     "Quiz 14",
+     18
+    ]
+   ],
+   "xp": 60
+  },
+  "2026-10-02": {
+   "cards": {},
+   "notebooks": [],
+   "questions": 0,
+   "reading": [],
+   "system_design": 0,
+   "tasks": [
+    [
+     "Multistep",
+     "Applying Definitions of Derivatives and Definite Integrals",
+     14
+    ],
+    [
+     "Lesson",
+     "Multiplying Square Matrices",
+     15
+    ],
+    [
+     "Review",
+     "Euler's Formula",
+     6
+    ],
+    [
+     "Review",
+     "Introduction to Polar Coordinates",
+     6
+    ],
+    [
+     "Review",
+     "Solving Inequalities Involving Geometric Sequences",
+     8
+    ],
+    [
+     "Lesson",
+     "Properties of Infinite Series",
+     9
+    ]
+   ],
+   "xp": 58
+  },
+  "2026-10-05": {
+   "cards": {},
+   "notebooks": [],
+   "questions": 0,
+   "reading": [],
+   "system_design": 0,
+   "tasks": [
+    [
+     "Lesson",
+     "Sums of Infinite Geometric Series Given in Sigma Notation",
+     14
+    ],
+    [
+     "Review",
+     "Expressing Rational Functions with Repeated Factors as Sums of Partial Fractions",
+     8
+    ],
+    [
+     "Review",
+     "Defining Definite Integrals Using Left and Right Riemann Sums",
+     6
+    ],
+    [
+     "Review",
+     "Elementary Trigonometric Equations Containing Secant",
+     6
+    ],
+    [
+     "Lesson",
+     "Multiplying a Matrix by a Column Vector",
+     9
+    ],
+    [
+     "Lesson",
+     "Equations of Circles Centered at the Origin",
+     9
+    ]
+   ],
+   "xp": 52
+  },
+  "2026-10-06": {
+   "cards": {},
+   "notebooks": [],
+   "questions": 0,
+   "reading": [],
+   "system_design": 0,
+   "tasks": [
+    [
+     "Lesson",
+     "Equations of Circles",
+     9
+    ],
+    [
+     "Review",
+     "Left and Right Riemann Sums in Sigma Notation",
+     9
+    ],
+    [
+     "Multistep",
+     "Combinatorics in Context",
+     6
+    ],
+    [
+     "Lesson",
+     "Elementary Trigonometric Equations Containing Cotangent",
+     23
+    ],
+    [
+     "Assessment",
+     "Quiz 15",
+     15
+    ],
+    [
+     "Review",
+     "The Transpose of a Matrix",
+     4
+    ]
+   ],
+   "xp": 66
+  },
+  "2026-10-07": {
+   "cards": {},
+   "notebooks": [],
+   "questions": 0,
+   "reading": [],
+   "system_design": 0,
+   "tasks": [
+    [
+     "Lesson",
+     "Polar Equations of Circles Centered at the Origin",
+     9
+    ],
+    [
+     "Review",
+     "Combinations",
+     6
+    ],
+    [
+     "Lesson",
+     "Multiplying a Matrix by the Identity Matrix",
+     9
+    ],
+    [
+     "Lesson",
+     "Defining Vector-Valued Functions",
+     9
+    ],
+    [
+     "Lesson",
+     "Simplifying Trigonometric Expressions Using the Cotangent-Cosecant Identity",
+     18
+    ]
+   ],
+   "xp": 51
+  },
+  "2026-10-08": {
+   "cards": {},
+   "notebooks": [],
+   "questions": 0,
+   "reading": [],
+   "system_design": 0,
+   "tasks": [
+    [
+     "Lesson",
+     "Determining Circle Properties by Completing the Square",
+     9
+    ],
+    [
+     "Lesson",
+     "Elementary Trigonometric Equations Containing Cosecant",
+     23
+    ],
+    [
+     "Review",
+     "The Polar Form of a Complex Number",
+     7
+    ],
+    [
+     "Multistep",
+     "Applying Definitions of Derivatives and Definite Integrals",
+     14
+    ]
+   ],
+   "xp": 53
+  },
+  "2026-10-09": {
+   "cards": {},
+   "notebooks": [],
+   "questions": 0,
+   "reading": [],
+   "system_design": 0,
+   "tasks": [
+    [
+     "Lesson",
+     "Calculating Circle Intercepts",
+     11
+    ],
+    [
+     "Lesson",
+     "General Solutions of Elementary Trigonometric Equations",
+     16
+    ],
+    [
+     "Lesson",
+     "Calculating dy/dx Using dx/dy",
+     19
+    ],
+    [
+     "Assessment",
+     "Quiz 16",
+     18
+    ]
+   ],
+   "xp": 64
+  },
+  "2026-10-12": {
+   "cards": {},
+   "notebooks": [],
+   "questions": 0,
+   "reading": [],
+   "system_design": 0,
+   "tasks": [
+    [
+     "Lesson",
+     "Graphing the Inverse Sine Function",
+     9
+    ],
+    [
+     "Review",
+     "Mutually Exclusive Events",
+     6
+    ],
+    [
+     "Lesson",
+     "Conformability for Matrix Multiplication",
+     9
+    ],
+    [
+     "Lesson",
+     "Graphing the Inverse Cosine Function",
+     7
+    ]
+   ],
+   "xp": 31
+  },
+  "2026-10-19": {
+   "cards": {},
+   "notebooks": [],
+   "questions": 0,
+   "reading": [],
+   "system_design": 0,
+   "tasks": [
+    [
+     "Lesson",
+     "Multiplying Matrices",
+     2
+    ],
+    [
+     "Review",
+     "The Geometric Interpretation of the 2x2 Determinant",
+     6
+    ],
+    [
+     "Lesson",
+     "General Solutions of Trigonometric Equations With Transformed Functions",
+     -1
+    ],
+    [
+     "Review",
+     "Graphing General Polynomials",
+     6
+    ],
+    [
+     "Review",
+     "General Solutions of Elementary Trigonometric Equations",
+     6
+    ],
+    [
+     "Multistep",
+     "Combinatorics in Context",
+     10
+    ],
+    [
+     "Lesson",
+     "Graphing the Inverse Tangent Function",
+     9
+    ],
+    [
+     "Review",
+     "Limits of Piecewise Functions",
+     2
+    ],
+    [
+     "Lesson",
+     "Multiplying Matrices",
+     10
+    ]
+   ],
+   "xp": 50
+  },
+  "2026-10-20": {
+   "cards": {},
+   "notebooks": [],
+   "questions": 0,
+   "reading": [],
+   "system_design": 0,
+   "tasks": [
+    [
+     "Lesson",
+     "General Solutions of Trigonometric Equations With Transformed Functions",
+     30
+    ],
+    [
+     "Lesson",
+     "Properties of Matrix Multiplication",
+     15
+    ],
+    [
+     "Lesson",
+     "Equations of Ellipses Centered at the Origin",
+     7
+    ]
+   ],
+   "xp": 52
+  },
+  "2026-10-21": {
+   "cards": {},
+   "notebooks": [],
+   "questions": 0,
+   "reading": [],
+   "system_design": 0,
+   "tasks": [
+    [
+     "Lesson",
+     "Trigonometric Equations Containing Transformed Tangent Functions",
+     31
+    ],
+    [
+     "Assessment",
+     "Quiz 17",
+     15
+    ],
+    [
+     "Multistep",
+     "Applying Definitions of Derivatives and Definite Integrals",
+     18
+    ]
+   ],
+   "xp": 64
+  },
+  "2026-10-22": {
+   "cards": {},
+   "notebooks": [],
+   "questions": 0,
+   "reading": [],
+   "system_design": 0,
+   "tasks": [
+    [
+     "Review",
+     "L'Hopital's Rule",
+     7
+    ],
+    [
+     "Lesson",
+     "Powers of Matrices",
+     13
+    ],
+    [
+     "Review",
+     "Domain and Range of Quadratic Functions",
+     6
+    ],
+    [
+     "Lesson",
+     "Representing 2x2 Systems of Equations Using a Matrix Product",
+     9
+    ],
+    [
+     "Lesson",
+     "Introduction to the Inverse of a Matrix",
+     15
+    ]
+   ],
+   "xp": 50
+  },
+  "2026-10-23": {
+   "cards": {},
+   "notebooks": [],
+   "questions": 0,
+   "reading": [],
+   "system_design": 0,
+   "tasks": [
+    [
+     "Lesson",
+     "Representing 3x3 Systems of Equations Using a Matrix Product",
+     9
+    ],
+    [
+     "Lesson",
+     "The Determinant of a 3x3 Matrix",
+     11
+    ],
+    [
+     "Lesson",
+     "Inverses of 2x2 Matrices",
+     10
+    ]
+   ],
+   "xp": 30
+  },
+  "2026-10-25": {
+   "cards": {},
+   "notebooks": [],
+   "questions": 0,
+   "reading": [
+    "What is AI alignment?",
+    "Specification Gaming: How AI Can Turn Your Wishes Against You",
+    "Why AI alignment could be hard with modern deep learning"
+   ],
+   "system_design": 0,
+   "tasks": [],
+   "xp": 0
+  },
+  "2026-10-26": {
+   "cards": {},
+   "notebooks": [],
+   "questions": 0,
+   "reading": [
+    "Why AI alignment could be hard with modern deep learning",
+    "Recent Frontier Models Are Reward Hacking",
+    "Multi-Agent Risks from Advanced AI"
+   ],
+   "system_design": 0,
+   "tasks": [],
+   "xp": 0
+  },
+  "2026-10-27": {
+   "cards": {},
+   "notebooks": [],
+   "questions": 0,
+   "reading": [
+    "What is input data filtration in AI safety?",
+    "Deep Ignorance",
+    "Enhancing Model Safety through Pretraining Data Filtering",
+    "A simple technical explanation of RLH(AI)F",
+    "Problems with Reinforcement Learning from Human Feedback (RLHF) for AI safety",
+    "What is AI debate, and can it make systems safer?"
+   ],
+   "system_design": 0,
+   "tasks": [],
+   "xp": 0
+  },
+  "2026-10-28": {
+   "cards": {},
+   "notebooks": [],
+   "questions": 0,
+   "reading": [
+    "We need a Science of Evals",
+    "AI models can be dangerous before public deployment",
+    "When AI Chooses Harm Over Failure",
+    "Self-preservation or Instruction Ambiguity? Examining the Causes of Shutdown Resistance"
+   ],
+   "system_design": 0,
+   "tasks": [],
+   "xp": 0
+  },
+  "2026-10-30": {
+   "cards": {},
+   "notebooks": [],
+   "questions": 0,
+   "reading": [
+    "Gradual Disempowerment"
+   ],
+   "system_design": 0,
+   "tasks": [],
+   "xp": 0
+  },
+  "2026-11-02": {
+   "cards": {},
+   "notebooks": [],
+   "questions": 0,
+   "reading": [],
+   "system_design": 0,
+   "tasks": [
+    [
+     "Lesson",
+     "The Standard Matrix of a Linear Transformation",
+     9
+    ],
+    [
+     "Lesson",
+     "Differentiating Inverse Functions",
+     13
+    ],
+    [
+     "Review",
+     "Properties of Matrix Addition",
+     6
+    ],
+    [
+     "Lesson",
+     "Calculating the Inverse of a 3x3 Matrix Using the Cofactor Method",
+     25
+    ]
+   ],
+   "xp": 53
+  },
+  "2026-11-03": {
+   "cards": {},
+   "notebooks": [],
+   "questions": 0,
+   "reading": [],
+   "system_design": 0,
+   "tasks": [
+    [
+     "Assessment",
+     "Quiz 18",
+     13
+    ],
+    [
+     "Review",
+     "Combinations",
+     6
+    ],
+    [
+     "Review",
+     "Calculating dy/dx Using dx/dy",
+     7
+    ],
+    [
+     "Review",
+     "Alternate Forms of the Pythagorean Identity",
+     6
+    ],
+    [
+     "Review",
+     "Limits of Piecewise Functions",
+     6
+    ],
+    [
+     "Lesson",
+     "Evaluating Expressions Containing Inverse Trigonometric Functions",
+     6
+    ],
+    [
+     "Review",
+     "Trigonometric Equations Containing Transformed Tangent Functions",
+     10
+    ]
+   ],
+   "xp": 54
+  },
+  "2026-11-04": {
+   "cards": {},
+   "notebooks": [
+    [
+     "Einops tutorial, part 1: basics",
+     "started"
+    ]
+   ],
+   "questions": 0,
+   "reading": [],
+   "system_design": 0,
+   "tasks": [
+    [
+     "Review",
+     "Trigonometric Functions of Complementary Angles",
+     4
+    ],
+    [
+     "Review",
+     "Calculating the Inverse of a 3x3 Matrix Using the Cofactor Method",
+     10
+    ],
+    [
+     "Lesson",
+     "Differentiating an Inverse Function at a Point",
+     19
+    ],
+    [
+     "Review",
+     "Extending the Pythagorean Identity to All Quadrants",
+     6
+    ],
+    [
+     "Review",
+     "Systems of Linear Inequalities",
+     6
+    ],
+    [
+     "Review",
+     "Writing Sums of Trigonometric Functions in Amplitude-Phase Form",
+     7
+    ]
+   ],
+   "xp": 52
+  },
+  "2026-11-05": {
+   "cards": {
+    "tensors": 15
+   },
+   "notebooks": [
+    [
+     "What is torch.nn really?",
+     "started"
+    ],
+    [
+     "NES 1: meet Mario",
+     "started"
+    ]
+   ],
+   "questions": 0,
+   "reading": [],
+   "system_design": 0,
+   "tasks": [
+    [
+     "Lesson",
+     "The Angle Between Two Vectors",
+     23
+    ],
+    [
+     "Review",
+     "General Solutions of Trigonometric Equations With Transformed Functions",
+     4
+    ],
+    [
+     "Review",
+     "Properties of Infinite Series",
+     6
+    ],
+    [
+     "Lesson",
+     "Vertical Asymptotes of Rational Functions",
+     10
+    ],
+    [
+     "Multistep",
+     "Applications of the Dot Product",
+     9
+    ]
+   ],
+   "xp": 52
+  },
+  "2026-11-06": {
+   "cards": {},
+   "notebooks": [
+    [
+     "NES 1: meet Mario",
+     "completed"
+    ]
+   ],
+   "questions": 0,
+   "reading": [],
+   "system_design": 0,
+   "tasks": [
+    [
+     "Assessment",
+     "Quiz 19",
+     15
+    ],
+    [
+     "Review",
+     "Equations of Ellipses Centered at the Origin",
+     4
+    ],
+    [
+     "Review",
+     "Residuals and Residual Plots",
+     6
+    ],
+    [
+     "Lesson",
+     "Limits at Infinity and Horizontal Asymptotes of Rational Functions",
+     8
+    ],
+    [
+     "Lesson",
+     "Continuity of Functions",
+     2
+    ],
+    [
+     "Lesson",
+     "Limits of Sequences",
+     9
+    ],
+    [
+     "Lesson",
+     "Equations of Ellipses Centered at a General Point",
+     9
+    ]
+   ],
+   "xp": 53
+  },
+  "2026-11-07": {
+   "cards": {
+    "tensors": 12
+   },
+   "notebooks": [
+    [
+     "Einops tutorial, part 1: basics",
+     "completed"
+    ],
+    [
+     "What is torch.nn really?",
+     "completed"
+    ],
+    [
+     "Arrays 1: traversal",
+     "started"
+    ],
+    [
+     "Arrays 2: while loops",
+     "started"
+    ]
+   ],
+   "questions": 4,
+   "reading": [],
+   "system_design": 0,
+   "tasks": [],
+   "xp": 0
+  },
+  "2026-11-08": {
+   "cards": {},
+   "notebooks": [
+    [
+     "Arrays 1: traversal",
+     "completed"
+    ],
+    [
+     "Arrays 2: while loops",
+     "completed"
+    ],
+    [
+     "Arrays 3: ranges",
+     "started"
+    ]
+   ],
+   "questions": 1,
+   "reading": [],
+   "system_design": 0,
+   "tasks": [],
+   "xp": 0
+  },
+  "2026-11-09": {
+   "cards": {
+    "tensors": 19
+   },
+   "notebooks": [
+    [
+     "Arrays 3: ranges",
+     "completed"
+    ],
+    [
+     "Arrays 4: index arithmetic",
+     "started"
+    ],
+    [
+     "Arrays 5: two pointers from the ends",
+     "started"
+    ],
+    [
+     "Arrays 6: the write pointer",
+     "started"
+    ]
+   ],
+   "questions": 0,
+   "reading": [],
+   "system_design": 0,
+   "tasks": [
+    [
+     "Lesson",
+     "Determining Limits of Sequences Using Relative Magnitudes",
+     9
+    ],
+    [
+     "Lesson",
+     "Finding Intercepts of Ellipses",
+     14
+    ],
+    [
+     "Review",
+     "Limits at Infinity and Horizontal Asymptotes of Rational Functions",
+     6
+    ],
+    [
+     "Review",
+     "Equations of Ellipses Centered at the Origin",
+     6
+    ],
+    [
+     "Review",
+     "The Geometric Interpretation of the 2x2 Determinant",
+     6
+    ],
+    [
+     "Lesson",
+     "Cumulative Distribution Functions for Discrete Random Variables",
+     14
+    ]
+   ],
+   "xp": 55
+  },
+  "2026-11-10": {
+   "cards": {
+    "dsa": 4,
+    "tensors": 2
+   },
+   "notebooks": [],
+   "questions": 0,
+   "reading": [],
+   "system_design": 0,
+   "tasks": [
+    [
+     "Review",
+     "Equations of Ellipses Centered at a General Point",
+     6
+    ],
+    [
+     "Review",
+     "Estimating Means and Variances For Grouped Data",
+     6
+    ],
+    [
+     "Review",
+     "Differentiating an Inverse Function at a Point",
+     7
+    ],
+    [
+     "Lesson",
+     "Continuity of Functions",
+     11
+    ],
+    [
+     "Review",
+     "Even and Odd Functions",
+     6
+    ],
+    [
+     "Lesson",
+     "The Standard Normal Distribution",
+     9
+    ],
+    [
+     "Lesson",
+     "The Fundamental Theorem of Calculus",
+     16
+    ]
+   ],
+   "xp": 61
+  },
+  "2026-11-11": {
+   "cards": {
+    "dsa": 22,
+    "tensors": 31
+   },
+   "notebooks": [
+    [
+     "Arrays 4: index arithmetic",
+     "completed"
+    ],
+    [
+     "Arrays 5: two pointers from the ends",
+     "completed"
+    ]
+   ],
+   "questions": 0,
+   "reading": [],
+   "system_design": 3,
+   "tasks": [
+    [
+     "Assessment",
+     "Quiz 20",
+     9
+    ],
+    [
+     "Review",
+     "Selecting Procedures for Calculating Derivatives",
+     8
+    ],
+    [
+     "Review",
+     "Graphing the Inverse Cosine Function",
+     4
+    ],
+    [
+     "Assessment",
+     "Quiz 20 (Retake)",
+     11
+    ],
+    [
+     "Review",
+     "Calculating the Inverse of a 3x3 Matrix Using the Cofactor Method",
+     10
+    ],
+    [
+     "Lesson",
+     "Continuity and Differentiability of Functions",
+     9
+    ]
+   ],
+   "xp": 51
+  },
+  "2026-11-12": {
+   "cards": {
+    "dsa": 13,
+    "tensors": 48
+   },
+   "notebooks": [
+    [
+     "00. PyTorch Fundamentals",
+     "started"
+    ],
+    [
+     "00. PyTorch Fundamentals",
+     "completed"
+    ],
+    [
+     "NES 2: one neuron draws a line",
+     "started"
+    ]
+   ],
+   "questions": 5,
+   "reading": [],
+   "system_design": 0,
+   "tasks": [
+    [
+     "Lesson",
+     "Solving Polynomial Inequalities Using the Sign Table Method",
+     25
+    ],
+    [
+     "Lesson",
+     "Global vs. Local Extrema and Critical Points",
+     9
+    ],
+    [
+     "Lesson",
+     "Polar Equations of Radial Lines",
+     9
+    ],
+    [
+     "Lesson",
+     "Solving 2x2 Systems of Equations Using Inverse Matrices",
+     9
+    ]
+   ],
+   "xp": 52
+  },
+  "2026-11-13": {
+   "cards": {
+    "dsa": 19,
+    "tensors": 37
+   },
+   "notebooks": [
+    [
+     "Arrays 6: the write pointer",
+     "completed"
+    ],
+    [
+     "Arrays 7: building results",
+     "started"
+    ]
+   ],
+   "questions": 5,
+   "reading": [],
+   "system_design": 0,
+   "tasks": [
+    [
+     "Lesson",
+     "Linear Transformations of Points and Lines in the Plane",
+     18
+    ],
+    [
+     "Lesson",
+     "Solving Systems of Equations Using Inverse Matrices",
+     20
+    ],
+    [
+     "Lesson",
+     "Linear Transformations of Objects in the Plane",
+     9
+    ],
+    [
+     "Assessment",
+     "Quiz 21",
+     18
+    ]
+   ],
+   "xp": 65
+  },
+  "2026-11-14": {
+   "cards": {
+    "dsa": 15,
+    "tensors": 88
+   },
+   "notebooks": [
+    [
+     "Arrays 8: running values",
+     "started"
+    ]
+   ],
+   "questions": 0,
+   "reading": [],
+   "system_design": 2,
+   "tasks": [],
+   "xp": 0
+  },
+  "2026-11-15": {
+   "cards": {
+    "tensors": 40
+   },
+   "notebooks": [],
+   "questions": 0,
+   "reading": [],
+   "system_design": 0,
+   "tasks": [],
+   "xp": 0
+  },
+  "2026-11-16": {
+   "cards": {
+    "dsa": 13,
+    "tensors": 59
+   },
+   "notebooks": [
+    [
+     "Arrays 7: building results",
+     "completed"
+    ],
+    [
+     "Arrays 8: running values",
+     "completed"
+    ],
+    [
+     "Arrays 9: prefix and suffix values",
+     "started"
+    ]
+   ],
+   "questions": 5,
+   "reading": [],
+   "system_design": 3,
+   "tasks": [
+    [
+     "Lesson",
+     "Velocity and Acceleration for Plane Motion",
+     12
+    ],
+    [
+     "Review",
+     "Solving Systems of Equations Using Inverse Matrices",
+     5
+    ]
+   ],
+   "xp": 17
+  },
+  "2026-11-17": {
+   "cards": {
+    "dsa": 14,
+    "tensors": 49
+   },
+   "notebooks": [],
+   "questions": 5,
+   "reading": [],
+   "system_design": 7,
+   "tasks": [
+    [
+     "Lesson",
+     "Inequalities Involving Powers of Binomials",
+     13
+    ],
+    [
+     "Review",
+     "Vertical Asymptotes of Rational Functions",
+     4
+    ],
+    [
+     "Review",
+     "General Solutions of Trigonometric Equations With Transformed Functions",
+     8
+    ],
+    [
+     "Review",
+     "Combining Graph Transformations of Secant and Cosecant",
+     4
+    ],
+    [
+     "Lesson",
+     "Calculating a Scalar Projection",
+     15
+    ],
+    [
+     "Review",
+     "Global vs. Local Extrema and Critical Points",
+     6
+    ],
+    [
+     "Lesson",
+     "Calculating a Vector Projection",
+     18
+    ],
+    [
+     "Lesson",
+     "Introduction to Differential Equations",
+     9
+    ]
+   ],
+   "xp": 77
+  },
+  "2026-11-18": {
+   "cards": {
+    "tensors": 40
+   },
+   "notebooks": [],
+   "questions": 5,
+   "reading": [],
+   "system_design": 0,
+   "tasks": [
+    [
+     "Multistep",
+     "Applying the Rules of Differentiation and Integration",
+     16
+    ],
+    [
+     "Lesson",
+     "The Binomial Distribution",
+     21
+    ],
+    [
+     "Review",
+     "Continuity and Differentiability of Functions",
+     6
+    ],
+    [
+     "Assessment",
+     "Quiz 22",
+     18
+    ]
+   ],
+   "xp": 61
+  },
+  "2026-11-19": {
+   "cards": {
+    "dsa": 24,
+    "tensors": 53
+   },
+   "notebooks": [],
+   "questions": 0,
+   "reading": [],
+   "system_design": 0,
+   "tasks": [],
+   "xp": 0
+  },
+  "2026-11-20": {
+   "cards": {
+    "dsa": 14
+   },
+   "notebooks": [],
+   "questions": 5,
+   "reading": [],
+   "system_design": 0,
+   "tasks": [],
+   "xp": 0
+  },
+  "2026-11-21": {
+   "cards": {
+    "dsa": 20,
+    "tensors": 57
+   },
+   "notebooks": [],
+   "questions": 5,
+   "reading": [],
+   "system_design": 0,
+   "tasks": [
+    [
+     "Lesson",
+     "Modeling With the Binomial Distribution",
+     24
+    ],
+    [
+     "Lesson",
+     "Solving Inequalities Involving Logarithmic Functions",
+     14
+    ],
+    [
+     "Review",
+     "The Binomial Distribution",
+     6
+    ],
+    [
+     "Lesson",
+     "Solving Rational Inequalities",
+     15
+    ]
+   ],
+   "xp": 59
+  },
+  "2026-11-22": {
+   "cards": {
+    "dsa": 11,
+    "tensors": 24
+   },
+   "notebooks": [],
+   "questions": 0,
+   "reading": [],
+   "system_design": 0,
+   "tasks": [],
+   "xp": 0
+  },
+  "2026-11-23": {
+   "cards": {
+    "dsa": 20,
+    "tensors": 45
+   },
+   "notebooks": [],
+   "questions": 5,
+   "reading": [],
+   "system_design": 3,
+   "tasks": [
+    [
+     "Review",
+     "Equations of Ellipses Centered at a General Point",
+     6
+    ],
+    [
+     "Review",
+     "Limits of Reciprocal Trigonometric Functions",
+     6
+    ],
+    [
+     "Review",
+     "Modeling With the Binomial Distribution",
+     7
+    ],
+    [
+     "Multistep",
+     "Payoff Matrices and Discrete Random Variables",
+     7
+    ],
+    [
+     "Lesson",
+     "Verifying Solutions of Differential Equations",
+     13
+    ],
+    [
+     "Review",
+     "Calculating a Vector Projection",
+     7
+    ],
+    [
+     "Lesson",
+     "Symmetry Properties of the Standard Normal Distribution",
+     14
+    ]
+   ],
+   "xp": 60
+  },
+  "2026-11-24": {
+   "cards": {},
+   "notebooks": [
+    [
+     "Arrays 9: prefix and suffix values",
+     "completed"
+    ],
+    [
+     "CNNs 1: modules to a trained MLP",
+     "started"
+    ]
+   ],
+   "questions": 0,
+   "reading": [],
+   "system_design": 0,
+   "tasks": [],
+   "xp": 0
+  },
+  "2026-11-25": {
+   "cards": {
+    "dsa": 29,
+    "tensors": 81
+   },
+   "notebooks": [
+    [
+     "Arrays 10: rotating in place (three reversals)",
+     "started"
+    ]
+   ],
+   "questions": 0,
+   "reading": [],
+   "system_design": 0,
+   "tasks": [
+    [
+     "Lesson",
+     "The Normal Distribution",
+     16
+    ],
+    [
+     "Review",
+     "The Chain Rule With Logarithmic Functions",
+     6
+    ],
+    [
+     "Assessment",
+     "Quiz 23",
+     8
+    ],
+    [
+     "Review",
+     "Defining Definite Integrals Using Left and Right Riemann Sums",
+     6
+    ],
+    [
+     "Review",
+     "Determining Limits of Sequences Using Relative Magnitudes",
+     6
+    ],
+    [
+     "Review",
+     "Properties of Infinite Series",
+     6
+    ],
+    [
+     "Assessment",
+     "Quiz 23 (Retake)",
+     15
+    ]
+   ],
+   "xp": 63
+  },
+  "2026-11-27": {
+   "cards": {
+    "dsa": 23,
+    "tensors": 65
+   },
+   "notebooks": [
+    [
+     "Arrays 10: rotating in place (three reversals)",
+     "completed"
+    ],
+    [
+     "Arrays 11: three groups in one pass (the Dutch flag)",
+     "started"
+    ],
+    [
+     "CNNs 1: modules to a trained MLP",
+     "completed"
+    ]
+   ],
+   "questions": 0,
+   "reading": [],
+   "system_design": 0,
+   "tasks": [
+    [
+     "Lesson",
+     "Differentiating Inverse Trigonometric Functions",
+     18
+    ],
+    [
+     "Review",
+     "Properties of Infinite Series",
+     6
+    ],
+    [
+     "Multistep",
+     "Applications of the Dot Product",
+     9
+    ],
+    [
+     "Review",
+     "The Rational Roots Theorem",
+     7
+    ],
+    [
+     "Review",
+     "Solving Rational Inequalities",
+     5
+    ],
+    [
+     "Lesson",
+     "Modeling With First-Order ODEs",
+     10
+    ],
+    [
+     "Lesson",
+     "Using Differentiation to Calculate Critical Points",
+     25
+    ]
+   ],
+   "xp": 80
+  },
+  "2026-11-28": {
+   "cards": {
+    "dsa": 7,
+    "tensors": 26
+   },
+   "notebooks": [
+    [
+     "Arrays 11: three groups in one pass (the Dutch flag)",
+     "completed"
+    ],
+    [
+     "Arrays 12: two states in one cell (the Game of Life)",
+     "started"
+    ]
+   ],
+   "questions": 0,
+   "reading": [],
+   "system_design": 0,
+   "tasks": [],
+   "xp": 0
+  },
+  "2026-11-29": {
+   "cards": {
+    "dsa": 12,
+    "tensors": 34
+   },
+   "notebooks": [
+    [
+     "NES 2: one neuron draws a line",
+     "completed"
+    ]
+   ],
+   "questions": 5,
+   "reading": [],
+   "system_design": 0,
+   "tasks": [],
+   "xp": 0
+  },
+  "2026-11-30": {
+   "cards": {
+    "dsa": 8,
+    "lean": 4,
+    "tensors": 32
+   },
+   "notebooks": [],
+   "questions": 5,
+   "reading": [],
+   "system_design": 2,
+   "tasks": [
+    [
+     "Lesson",
+     "The Roots of Unity",
+     9
+    ],
+    [
+     "Lesson",
+     "Solving Inequalities Involving Positive and Negative Factors",
+     14
+    ],
+    [
+     "Lesson",
+     "Pascal's Triangle and the Binomial Coefficients",
+     9
+    ],
+    [
+     "Review",
+     "Vertical Asymptotes of Rational Functions",
+     6
+    ],
+    [
+     "Assessment",
+     "Quiz 24",
+     15
+    ],
+    [
+     "Review",
+     "Similarity Transformations",
+     6
+    ]
+   ],
+   "xp": 59
+  },
+  "2026-12-01": {
+   "cards": {
+    "dsa": 12,
+    "lean": 6,
+    "tensors": 34
+   },
+   "notebooks": [],
+   "questions": 0,
+   "reading": [],
+   "system_design": 1,
+   "tasks": [
+    [
+     "Multistep",
+     "Payoff Matrices and Discrete Random Variables",
+     9
+    ],
+    [
+     "Lesson",
+     "Modeling With the Geometric Distribution",
+     15
+    ],
+    [
+     "Review",
+     "Using Differentiation to Calculate Critical Points",
+     8
+    ],
+    [
+     "Lesson",
+     "Applying the Fundamental Theorem of Calculus to Exponential and Trigonometric Functions",
+     7
+    ],
+    [
+     "Lesson",
+     "The Extreme Value Theorem",
+     9
+    ],
+    [
+     "Lesson",
+     "Calculating Displacement for Plane Motion",
+     11
+    ]
+   ],
+   "xp": 59
+  },
+  "2026-12-02": {
+   "cards": {},
+   "notebooks": [
+    [
+     "Arrays 12: two states in one cell (the Game of Life)",
+     "completed"
+    ]
+   ],
+   "questions": 0,
+   "reading": [],
+   "system_design": 0,
+   "tasks": [],
+   "xp": 0
+  },
+  "2026-12-03": {
+   "cards": {
+    "dsa": 28,
+    "lean": 8,
+    "tensors": 41
+   },
+   "notebooks": [],
+   "questions": 0,
+   "reading": [],
+   "system_design": 0,
+   "tasks": [
+    [
+     "Lesson",
+     "Limits of Inverse Trigonometric Functions",
+     11
+    ],
+    [
+     "Lesson",
+     "Solving Quadratic Inequalities Using the Graphical Method",
+     12
+    ],
+    [
+     "Lesson",
+     "Further Convergence of Geometric Sequences",
+     9
+    ],
+    [
+     "Lesson",
+     "Solving Polynomial Inequalities Using a Graphical Method",
+     14
+    ],
+    [
+     "Lesson",
+     "Convergence of Geometric Series",
+     11
+    ]
+   ],
+   "xp": 57
+  },
+  "2026-12-04": {
+   "cards": {
+    "dsa": 10,
+    "tensors": 12
+   },
+   "notebooks": [],
+   "questions": 0,
+   "reading": [],
+   "system_design": 0,
+   "tasks": [
+    [
+     "Lesson",
+     "Differentiating Inverse Reciprocal Trigonometric Functions",
+     4
+    ],
+    [
+     "Lesson",
+     "Right-Angle Rotations as Linear Transformations",
+     11
+    ],
+    [
+     "Multistep",
+     "Applications of the Dot Product",
+     6
+    ]
+   ],
+   "xp": 21
+  },
+  "2026-12-05": {
+   "cards": {
+    "dsa": 13,
+    "lean": 1,
+    "tensors": 15
+   },
+   "notebooks": [
+    [
+     "Arrays 13: running maxima from both ends (trapped rain water)",
+     "started"
+    ],
+    [
+     "Arrays 13: running maxima from both ends (trapped rain water)",
+     "completed"
+    ],
+    [
+     "Shaders 1: one pixel at a time",
+     "started"
+    ],
+    [
+     "Shaders 2: the same shaders in WGSL",
+     "started"
+    ]
+   ],
+   "questions": 5,
+   "reading": [],
+   "system_design": 0,
+   "tasks": [
+    [
+     "Lesson",
+     "Inverting Linear Transformations",
+     11
+    ],
+    [
+     "Assessment",
+     "Quiz 25",
+     10
+    ],
+    [
+     "Review",
+     "Velocity and Acceleration for Plane Motion",
+     6
+    ],
+    [
+     "Review",
+     "Differentiating Inverse Trigonometric Functions",
+     6
+    ],
+    [
+     "Assessment",
+     "Quiz 25 (Retake)",
+     13
+    ],
+    [
+     "Review",
+     "Unit Vectors",
+     6
+    ]
+   ],
+   "xp": 52
+  },
+  "2026-12-06": {
+   "cards": {
+    "dsa": 31,
+    "lean": 3,
+    "tensors": 24
+   },
+   "notebooks": [
+    [
+     "Arrays 14: the index as a hash, in place (the smallest missing positive)",
+     "started"
+    ],
+    [
+     "Arrays 14: the index as a hash, in place (the smallest missing positive)",
+     "completed"
+    ]
+   ],
+   "questions": 0,
+   "reading": [],
+   "system_design": 0,
+   "tasks": [],
+   "xp": 0
+  },
+  "2026-12-07": {
+   "cards": {
+    "dsa": 37,
+    "lean": 8,
+    "tensors": 10
+   },
+   "notebooks": [
+    [
+     "Shaders 1: one pixel at a time",
+     "completed"
+    ],
+    [
+     "Shaders 2: the same shaders in WGSL",
+     "completed"
+    ]
+   ],
+   "questions": 0,
+   "reading": [],
+   "system_design": 0,
+   "tasks": [
+    [
+     "Lesson",
+     "Solving Inequalities Involving Exponential Functions and Polynomials",
+     10
+    ],
+    [
+     "Lesson",
+     "Alternate Forms of the Secant-Tangent Identity",
+     15
+    ],
+    [
+     "Review",
+     "Calculating Displacement for Plane Motion",
+     6
+    ],
+    [
+     "Lesson",
+     "Cartesian Equations of Parametric Curves",
+     18
+    ],
+    [
+     "Lesson",
+     "Area Scale Factors of Linear Transformations",
+     9
+    ]
+   ],
+   "xp": 58
+  },
+  "2026-12-08": {
+   "cards": {
+    "dsa": 29,
+    "lean": 8,
+    "tensors": 22
+   },
+   "notebooks": [
+    [
+     "Tensors 1: index sentences",
+     "started"
+    ]
+   ],
+   "questions": 5,
+   "reading": [],
+   "system_design": 5,
+   "tasks": [],
+   "xp": 0
+  },
+  "2026-12-09": {
+   "cards": {
+    "dsa": 30,
+    "lean": 8,
+    "tensors": 23
+   },
+   "notebooks": [
+    [
+     "Tensors 1: index sentences",
+     "completed"
+    ]
+   ],
+   "questions": 5,
+   "reading": [],
+   "system_design": 3,
+   "tasks": [
+    [
+     "Multistep",
+     "Linear Transformations and Their Inverses, and Areas of Transformed Objects",
+     -1
+    ],
+    [
+     "Lesson",
+     "Parametric Equations of Circles",
+     5
+    ],
+    [
+     "Review",
+     "The Geometric Distribution",
+     5
+    ],
+    [
+     "Review",
+     "Area Scale Factors of Linear Transformations",
+     6
+    ],
+    [
+     "Lesson",
+     "Expanding a Binomial Using Binomial Coefficients",
+     13
+    ],
+    [
+     "Review",
+     "Modeling With the Geometric Distribution",
+     4
+    ],
+    [
+     "Review",
+     "Further Convergence of Geometric Sequences",
+     0
+    ],
+    [
+     "Review",
+     "Solving Inequalities Involving Positive and Negative Factors",
+     6
+    ],
+    [
+     "Assessment",
+     "Quiz 26",
+     12
+    ],
+    [
+     "Review",
+     "Further Convergence of Geometric Sequences",
+     6
+    ],
+    [
+     "Review",
+     "Limits of Inverse Trigonometric Functions",
+     6
+    ]
+   ],
+   "xp": 62
+  },
+  "2026-12-10": {
+   "cards": {
+    "dsa": 19,
+    "lean": 2,
+    "ml": 2,
+    "tensors": 22
+   },
+   "notebooks": [],
+   "questions": 0,
+   "reading": [],
+   "system_design": 0,
+   "tasks": [],
+   "xp": 0
+  },
+  "2026-12-11": {
+   "cards": {
+    "dsa": 22,
+    "lean": 8,
+    "tensors": 24
+   },
+   "notebooks": [],
+   "questions": 0,
+   "reading": [],
+   "system_design": 0,
+   "tasks": [
+    [
+     "Lesson",
+     "Parametric Equations of Parabolas",
+     14
+    ],
+    [
+     "Lesson",
+     "Singular Linear Transformations in the Plane",
+     13
+    ],
+    [
+     "Lesson",
+     "Determining Intervals on Which a Function Is Increasing or Decreasing",
+     20
+    ],
+    [
+     "Review",
+     "Solving Polynomial Inequalities Using a Graphical Method",
+     4
+    ]
+   ],
+   "xp": 51
+  },
+  "2026-12-12": {
+   "cards": {
+    "dsa": 19,
+    "lean": 4,
+    "ml": 2,
+    "tensors": 16
+   },
+   "notebooks": [],
+   "questions": 0,
+   "reading": [],
+   "system_design": 0,
+   "tasks": [
+    [
+     "Lesson",
+     "Mean and Variance of the Normal Distribution",
+     25
+    ],
+    [
+     "Review",
+     "Solving Inequalities Involving Geometric Sequences",
+     8
+    ],
+    [
+     "Multistep",
+     "Linear Transformations and Their Inverses, and Areas of Transformed Objects",
+     20
+    ]
+   ],
+   "xp": 53
+  },
+  "2026-12-13": {
+   "cards": {
+    "dsa": 30,
+    "lean": 9,
+    "shaders": 2,
+    "tensors": 23
+   },
+   "notebooks": [],
+   "questions": 0,
+   "reading": [],
+   "system_design": 0,
+   "tasks": [],
+   "xp": 0
+  },
+  "2026-12-14": {
+   "cards": {
+    "dsa": 37,
+    "lean": 2,
+    "shaders": 1,
+    "tensors": 20
+   },
+   "notebooks": [],
+   "questions": 0,
+   "reading": [],
+   "system_design": 0,
+   "tasks": [
+    [
+     "Review",
+     "Calculating the Inverse of a 3x3 Matrix Using the Cofactor Method",
+     10
+    ],
+    [
+     "Review",
+     "Solving Systems of Equations Using Inverse Matrices",
+     7
+    ],
+    [
+     "Assessment",
+     "Quiz 27",
+     18
+    ],
+    [
+     "Lesson",
+     "The Special Case of the Binomial Theorem",
+     13
+    ],
+    [
+     "Lesson",
+     "Intervals of Concavity",
+     9
+    ]
+   ],
+   "xp": 57
+  },
+  "2026-12-15": {
+   "cards": {
+    "dsa": 37,
+    "lean": 6,
+    "ml": 13,
+    "shaders": 1,
+    "tensors": 18
+   },
+   "notebooks": [
+    [
+     "Rust 1: a reference and what it points to",
+     "started"
+    ],
+    [
+     "Rust 1: a reference and what it points to",
+     "completed"
+    ]
+   ],
+   "questions": 0,
+   "reading": [],
+   "system_design": 0,
+   "tasks": [
+    [
+     "Lesson",
+     "Differentiating Inverse Reciprocal Trigonometric Functions",
+     17
+    ],
+    [
+     "Review",
+     "Further Convergence of Geometric Sequences",
+     6
+    ],
+    [
+     "Lesson",
+     "Parametric Equations of Ellipses",
+     10
+    ],
+    [
+     "Lesson",
+     "Percentage Points of the Standard Normal Distribution",
+     11
+    ],
+    [
+     "Lesson",
+     "Integration Using Inverse Trigonometric Functions",
+     9
+    ],
+    [
+     "Review",
+     "Sums of Finite Geometric Series Given in Sigma Notation",
+     0
+    ]
+   ],
+   "xp": 53
+  },
+  "2026-12-16": {
+   "cards": {
+    "dsa": 32,
+    "lean": 4,
+    "ml": 12,
+    "shaders": 1,
+    "tensors": 27
+   },
+   "notebooks": [],
+   "questions": 0,
+   "reading": [],
+   "system_design": 0,
+   "tasks": [
+    [
+     "Multistep",
+     "Applications of the Dot Product",
+     11
+    ],
+    [
+     "Lesson",
+     "Determining Characteristics of Moving Objects Using Differentiation",
+     20
+    ],
+    [
+     "Review",
+     "Constructing Functions Using Transformations",
+     6
+    ],
+    [
+     "Lesson",
+     "The Sum and Constant Multiple Rules for Definite Integrals",
+     20
+    ]
+   ],
+   "xp": 57
+  },
+  "2026-12-17": {
+   "cards": {
+    "dsa": 42,
+    "lean": 3,
+    "ml": 12,
+    "tensors": 16
+   },
+   "notebooks": [],
+   "questions": 0,
+   "reading": [],
+   "system_design": 0,
+   "tasks": [
+    [
+     "Assessment",
+     "Quiz 28",
+     18
+    ],
+    [
+     "Review",
+     "The Geometric Interpretation of the 2x2 Determinant",
+     6
+    ],
+    [
+     "Lesson",
+     "Approximating Functions Using Local Linearity and Linearization",
+     18
+    ],
+    [
+     "Lesson",
+     "Properties of Definite Integrals Involving the Limits of Integration",
+     18
+    ]
+   ],
+   "xp": 60
+  },
+  "2026-12-19": {
+   "cards": {},
+   "notebooks": [
+    [
+     "Rays 1: a line from a parameter",
+     "started"
+    ],
+    [
+     "Rays 1: a line from a parameter",
+     "completed"
+    ]
+   ],
+   "questions": 0,
+   "reading": [],
+   "system_design": 0,
+   "tasks": [
+    [
+     "Lesson",
+     "Modeling With the Normal Distribution",
+     23
+    ]
+   ],
+   "xp": 23
+  },
+  "2026-12-21": {
+   "cards": {},
+   "notebooks": [],
+   "questions": 0,
+   "reading": [],
+   "system_design": 0,
+   "tasks": [
+    [
+     "Review",
+     "General Solutions of Trigonometric Equations With Transformed Functions",
+     8
+    ],
+    [
+     "Lesson",
+     "The Area Bounded by a Curve and the X-Axis",
+     11
+    ],
+    [
+     "Review",
+     "Integration Using Inverse Trigonometric Functions",
+     6
+    ],
+    [
+     "Lesson",
+     "Calculating Definite Integrals Using Substitution",
+     21
+    ],
+    [
+     "Review",
+     "Factoring Quartic Polynomials Using the Factor Theorem",
+     9
+    ]
+   ],
+   "xp": 55
+  },
+  "2026-12-22": {
+   "cards": {},
+   "notebooks": [],
+   "questions": 0,
+   "reading": [],
+   "system_design": 0,
+   "tasks": [
+    [
+     "Assessment",
+     "Quiz 29",
+     15
+    ],
+    [
+     "Review",
+     "Parametric Equations of Circles",
+     4
+    ],
+    [
+     "Review",
+     "Parametric Equations of Ellipses",
+     6
+    ],
+    [
+     "Review",
+     "Determining Polynomial Coefficients Using the Factor Theorem",
+     5
+    ],
+    [
+     "Lesson",
+     "Relating Concavity to the Second Derivative",
+     16
+    ],
+    [
+     "Review",
+     "Introduction to Linear Transformations",
+     6
+    ]
+   ],
+   "xp": 52
+  },
+  "2026-12-25": {
+   "cards": {},
+   "notebooks": [],
+   "questions": 0,
+   "reading": [],
+   "system_design": 0,
+   "tasks": [
+    [
+     "Lesson",
+     "Integrating Exponential Functions Using Linear Substitution",
+     11
+    ]
+   ],
+   "xp": 11
+  }
+ },
+ "spans": [
+  {
+   "approx": false,
+   "end": "2019-07",
+   "kind": "project",
+   "start": "2019-06",
+   "title": "Azymus, a Rust roguelike"
+  },
+  {
+   "approx": true,
+   "end": "2022",
+   "kind": "cards",
+   "start": "2020",
+   "title": "French Anki decks"
+  },
+  {
+   "approx": false,
+   "end": "2022-05",
+   "kind": "project",
+   "start": "2021-10",
+   "title": "Downdelving and Whitegrove"
+  },
+  {
+   "approx": false,
+   "end": "2022-06-02",
+   "kind": "project",
+   "start": "2022-05-27",
+   "title": "Deepdown, an NES game"
+  },
+  {
+   "approx": false,
+   "end": "2022-06-08",
+   "kind": "exercises",
+   "start": "2022-05-30",
+   "title": "CryptoPals"
+  },
+  {
+   "approx": false,
+   "end": null,
+   "kind": "project",
+   "start": "2022-06-06",
+   "title": "Greenstone, an NES emulator"
+  },
+  {
+   "approx": false,
+   "end": null,
+   "kind": "exercises",
+   "start": "2022-08-15",
+   "title": "CodeCrafters: Build your own Redis"
+  },
+  {
+   "approx": false,
+   "end": "2022-09-06",
+   "kind": "course",
+   "start": "2022-09-02",
+   "title": "Catlike Coding's Unity tutorials"
+  },
+  {
+   "approx": false,
+   "end": null,
+   "kind": "cards",
+   "start": "2023-01-25",
+   "title": "Earliest Anki review on record"
+  },
+  {
+   "approx": false,
+   "end": "2023-07-08",
+   "kind": "book",
+   "start": "2023-02-17",
+   "title": "The Ray Tracer Challenge"
+  },
+  {
+   "approx": true,
+   "end": null,
+   "kind": "plan",
+   "start": "2023-03",
+   "title": "A professional development vault"
+  },
+  {
+   "approx": false,
+   "end": "2023-03-14",
+   "kind": "exercises",
+   "start": "2023-03-11",
+   "title": "Prolog"
+  },
+  {
+   "approx": false,
+   "end": null,
+   "kind": "project",
+   "start": "2024-01-18",
+   "title": "Goldentooth, a Raspberry Pi cluster"
+  },
+  {
+   "approx": false,
+   "end": null,
+   "kind": "plan",
+   "start": "2024-02-28",
+   "title": "A professional development tracker"
+  },
+  {
+   "approx": false,
+   "end": "2024-03-30",
+   "kind": "project",
+   "start": "2024-03-29",
+   "title": "Hork"
+  },
+  {
+   "approx": false,
+   "end": null,
+   "kind": "book",
+   "start": "2024-05-05",
+   "title": "Crafting Interpreters"
+  },
+  {
+   "approx": false,
+   "end": "2025-02-08",
+   "kind": "book",
+   "start": "2025-02-05",
+   "title": "99 Bottles of OOP"
+  },
+  {
+   "approx": false,
+   "end": "2025-02-13",
+   "kind": "book",
+   "start": "2025-02-08",
+   "title": "Five Lines of Code"
+  },
+  {
+   "approx": false,
+   "end": "2026-01",
+   "kind": "project",
+   "start": "2025-02-15",
+   "title": "Clojure, then Clork"
+  },
+  {
+   "approx": false,
+   "end": null,
+   "kind": "project",
+   "start": "2025-04-30",
+   "title": "Distillation"
+  },
+  {
+   "approx": false,
+   "end": "2025-05-24",
+   "kind": "cards",
+   "start": "2025-05-01",
+   "title": "Anki, restarted"
+  },
+  {
+   "approx": false,
+   "end": null,
+   "kind": "book",
+   "start": "2025-05-05",
+   "title": "Grokking Machine Learning"
+  },
+  {
+   "approx": false,
+   "end": "2025-05-07",
+   "kind": "plan",
+   "start": "2025-05-05",
+   "title": "Goals and reading lists"
+  },
+  {
+   "approx": false,
+   "end": null,
+   "kind": "course",
+   "start": "2025-08-14",
+   "title": "MathAcademy begins"
+  },
+  {
+   "approx": false,
+   "end": "2025-09-18",
+   "kind": "tool",
+   "start": "2025-08-22",
+   "title": "Dunstonbury"
+  },
+  {
+   "approx": false,
+   "end": "2025-09-30",
+   "kind": "cards",
+   "start": "2025-08-30",
+   "title": "Chemistry cards"
+  },
+  {
+   "approx": false,
+   "end": null,
+   "kind": "tool",
+   "start": "2025-11-30",
+   "title": "Bitwit"
+  },
+  {
+   "approx": false,
+   "end": null,
+   "kind": "project",
+   "start": "2025-12-08",
+   "title": "Arborhedron"
+  },
+  {
+   "approx": false,
+   "end": "2026-03",
+   "kind": "course",
+   "start": "2026-01",
+   "title": "MathAcademy pauses"
+  },
+  {
+   "approx": false,
+   "end": null,
+   "kind": "tool",
+   "start": "2026-01-11",
+   "title": "Bitwit adopts FSRS"
+  },
+  {
+   "approx": false,
+   "end": null,
+   "kind": "writing",
+   "start": "2026-01-16",
+   "title": "Bitwit's philosophy and a review of its cards"
+  },
+  {
+   "approx": false,
+   "end": "2026-08-25",
+   "kind": "project",
+   "start": "2026-03-04",
+   "title": "Lean, through combinator calculus"
+  },
+  {
+   "approx": false,
+   "end": "2026-03-20",
+   "kind": "writing",
+   "start": "2026-03-16",
+   "title": "Blog posts on goals"
+  },
+  {
+   "approx": false,
+   "end": null,
+   "kind": "writing",
+   "start": "2026-03-25",
+   "title": "A blog for reading notes"
+  },
+  {
+   "approx": true,
+   "end": "2026-05-02",
+   "kind": "cards",
+   "start": "2026-04",
+   "title": "Hand-written cards for Designing Data-Intensive Applications"
+  },
+  {
+   "approx": false,
+   "end": null,
+   "kind": "course",
+   "start": "2026-04-07",
+   "title": "MathAcademy placement exams, retaken"
+  },
+  {
+   "approx": false,
+   "end": null,
+   "kind": "exercises",
+   "start": "2026-04-09",
+   "title": "LeetCode, renewed"
+  },
+  {
+   "approx": false,
+   "end": null,
+   "kind": "course",
+   "start": "2026-04-17",
+   "title": "Pimsleur French, Level Four"
+  },
+  {
+   "approx": false,
+   "end": "2026-10",
+   "kind": "course",
+   "start": "2026-05",
+   "title": "MathAcademy, steady again"
+  },
+  {
+   "approx": false,
+   "end": "2026-05-10",
+   "kind": "tool",
+   "start": "2026-05-02",
+   "title": "A flashcards pipeline"
+  },
+  {
+   "approx": false,
+   "end": null,
+   "kind": "exercises",
+   "start": "2026-08-27",
+   "title": "NeetCode"
+  },
+  {
+   "approx": false,
+   "end": null,
+   "kind": "cards",
+   "start": "2026-08-27",
+   "title": "System design cards"
+  },
+  {
+   "approx": false,
+   "end": "2026-10-02",
+   "kind": "exercises",
+   "start": "2026-09-29",
+   "title": "A handwritten method for algorithm problems"
+  },
+  {
+   "approx": false,
+   "end": "2026-10-08",
+   "kind": "project",
+   "start": "2026-10-03",
+   "title": "First research notebooks"
+  },
+  {
+   "approx": false,
+   "end": null,
+   "kind": "course",
+   "start": "2026-10-09",
+   "title": "ml-mad-science"
+  },
+  {
+   "approx": false,
+   "end": null,
+   "kind": "course",
+   "start": "2026-10-16",
+   "title": "BlueDot Impact: AGI Strategy"
+  },
+  {
+   "approx": false,
+   "end": null,
+   "kind": "plan",
+   "start": "2026-10-21",
+   "title": "Boot camp begins"
+  },
+  {
+   "approx": false,
+   "end": null,
+   "kind": "course",
+   "start": "2026-10-31",
+   "title": "BlueDot Impact: Technical AI Safety"
+  }
+ ],
+ "through": "2026-12-25"
+}

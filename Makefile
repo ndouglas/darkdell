@@ -1,4 +1,4 @@
-.PHONY: build serve deploy new
+.PHONY: build serve deploy new days day
 
 build:
 	python build.py
@@ -6,7 +6,7 @@ build:
 serve: build
 	python -m http.server -d public 8000
 
-deploy: build
+deploy: days build
 	aws s3 sync public/ s3://darkdell.www --delete
 	aws cloudfront create-invalidation --distribution-id ERL3QRNQL3Q5K --paths "/*"
 
@@ -16,4 +16,18 @@ new:
 	mkdir -p "$$dir"; \
 	file="$$dir/$$(date +%d)-$$slug.md"; \
 	echo "# $$slug" > "$$file"; \
+	$${EDITOR:-vim} "$$file"
+
+# Refresh the days record from bottomuplabs.ai's public files. A failed fetch
+# leaves the committed record in place.
+days:
+	-python days.py
+
+# Open (and create, if need be) the plain file for one day's own words.
+day:
+	@read -p "Day (YYYY-MM-DD, blank for today): " day; \
+	day=$${day:-$$(date +%F)}; \
+	file="content/days/$$(echo $$day | tr - /).md"; \
+	mkdir -p "$$(dirname "$$file")"; \
+	touch "$$file"; \
 	$${EDITOR:-vim} "$$file"

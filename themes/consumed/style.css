@@ -179,3 +179,9 @@ main blockquote blockquote {
     );
   }
 }
+
+/* Days section */
+:root {
+  --days-mark: #c08060; --days-mark-ink: #0a0808; --days-soft: rgba(212, 184, 168, 0.18);
+  --days-ink: #baa090; --days-line: rgba(255, 255, 255, 0.1);
+}

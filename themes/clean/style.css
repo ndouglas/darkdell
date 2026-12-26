@@ -116,3 +116,9 @@ main blockquote blockquote {
 .footnote-backref { text-decoration: none; margin-left: 0.25em; }
 
 #ants-canvas { display: none; }
+
+/* Days section */
+:root {
+  --days-mark: #0066cc; --days-mark-ink: #fff; --days-soft: #c9d9ec;
+  --days-ink: #444; --days-line: #e0e0e0;
+}

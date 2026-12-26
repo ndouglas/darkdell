@@ -143,7 +143,7 @@ def _first_day(record: dict, marks: dict) -> date:
     return min(firsts, default=date.fromisoformat(record["through"]))
 
 
-def render_month(y: int, m: int, marks: dict, prev, nxt) -> str:
+def render_month(y: int, m: int, marks: dict, prev, nxt, last: date | None = None) -> str:
     html = f'<h1>{_month_name(y, m)}</h1>\n<table class="cal">\n<thead><tr>'
     html += "".join(f"<th scope=\"col\">{n}</th>" for n in calendar.day_abbr)
     html += "</tr></thead>\n<tbody>\n"
@@ -157,6 +157,8 @@ def render_month(y: int, m: int, marks: dict, prev, nxt) -> str:
             if iso in marks:
                 label = f"{d} {calendar.month_name[m]}, something held"
                 html += f'<td class="on"><a href="/days/{y}/{m:02d}/{d:02d}/" aria-label="{label}">{d}</a></td>'
+            elif last and date(y, m, d) > last:
+                html += f'<td class="ahead">{d}</td>'  # not a quiet day: one the record hasn't reached
             else:
                 html += f"<td>{d}</td>"
         html += "</tr>\n"
@@ -362,8 +364,11 @@ def build_days_section(site_dir: Path, public: Path, render) -> None:
     marks = collect_days(record, load_notes(content))
     first = _first_day(record, marks)
     last = max([date.fromisoformat(record["through"])] + [date.fromisoformat(i) for i in marks])
-    months = list(_months(first, last))
     held = sorted(marks)
+    # Every month since the daily record began, quiet ones too; before it, only months that hold something.
+    began = min(record["days"], default="9999")[:7]
+    months = [(y, m) for y, m in _months(first, last)
+              if f"{y}-{m:02d}" >= began or any(i.startswith(f"{y}-{m:02d}") for i in held)] or [(last.year, last.month)]
 
     def write(rel: str, title: str, html: str):
         out = public / "days" / rel
@@ -373,21 +378,21 @@ def build_days_section(site_dir: Path, public: Path, render) -> None:
     for i, (y, m) in enumerate(months):
         write(f"{y}/{m:02d}", _month_name(y, m),
               render_month(y, m, marks, months[i - 1] if i else None,
-                           months[i + 1] if i + 1 < len(months) else None))
+                           months[i + 1] if i + 1 < len(months) else None, last))
     for i, iso in enumerate(held):
         write(iso.replace("-", "/"), iso,
               render_day(iso, marks[iso], held[i - 1] if i else None,
                          held[i + 1] if i + 1 < len(held) else None))
 
     ly, lm = months[-1]
-    html = render_month(ly, lm, marks, None, None).split('<p class="cal-nav">')[0]
+    html = render_month(ly, lm, marks, None, None, last).split('<p class="cal-nav">')[0]
     html = html.replace("<h1>", "<h1>Days: ", 1)
     html += ('<p class="cal-source">The daily record begins %s; before it the calendar holds only dated milestones.</p>\n'
              % _short(date.fromisoformat(min(record["days"])))) if record["days"] else ""
     html += chart_spans(record) + chart_months(record) + chart_weeks(record)
     html += '<p class="cal-source">Source: the timeline and learning record at bottomuplabs.ai.</p>\n'
     html += "<h2>Months</h2>\n"
-    for y in range(first.year, last.year + 1):
+    for y in sorted({y for y, _ in months}, reverse=True):
         links = " ".join(
             f'<a href="/days/{y}/{m:02d}/">{calendar.month_abbr[m]}</a>'
             for yy, m in months if yy == y)

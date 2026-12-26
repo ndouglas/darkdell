@@ -7,7 +7,8 @@
   color: var(--days-ink, #444); border: 1px var(--days-border, solid) var(--days-line, #ccc);
   border-radius: var(--days-radius, 4px);
 }
-.cal td:empty { border-color: transparent; }
+.cal td:empty, .cal td.ahead { border-color: transparent; }
+.cal td.ahead { opacity: 0.35; }
 .cal td.on { background: var(--days-mark, #0066cc); border-color: var(--days-mark, #0066cc); padding: 0; }
 .cal td.on a {
   display: block; line-height: 2.75rem; height: 100%; border: 0;
@@ -24,7 +25,7 @@
 
 figure { margin: 2rem 0; }
 figcaption { font-size: 0.9rem; margin-bottom: 0.5rem; }
-.chart { display: block; width: 100%; max-width: 480px; height: auto; }
+.chart { display: block; width: 100%; height: auto; }
 .chart .mark { fill: var(--days-mark, #0066cc); }
 .chart .soft { fill: var(--days-soft, #c9d9ec); }
 .chart .ink { fill: var(--days-ink, #444); font-family: inherit; }

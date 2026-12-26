@@ -1,4 +1,5 @@
 import json
+from datetime import date
 from pathlib import Path
 
 import pytest
@@ -67,19 +68,21 @@ def build(tmp_path):
 
 
 def test_month_page_marks_held_days_and_leaves_quiet_days_plain(tmp_path, record):
+    record["days"]["2026-08-20"] = dict(record["days"]["2026-12-01"])  # the daily record begins in August
+    record["through"] = "2026-12-05"
     make_site(tmp_path, record)
     page = (build(tmp_path) / "2026" / "12" / "index.html").read_text()
     assert '<td class="on"><a href="/days/2026/12/01/"' in page
     assert "<td>3</td>" in page
-    quiet = (build(tmp_path) / "2026" / "08" / "index.html").read_text()
+    quiet = (build(tmp_path) / "2026" / "10" / "index.html").read_text()  # a quiet month inside the record has its page
     assert 'class="on"' not in quiet and "<td>15</td>" in quiet
 
 
-def test_quiet_months_between_entries_exist_and_no_scoring_words(tmp_path, record):
+def test_before_the_record_only_months_that_hold_something_and_no_scoring_words(tmp_path, record):
     make_site(tmp_path, record)
     out = build(tmp_path)
-    assert (out / "2025" / "07" / "index.html").exists()
-    assert not (out / "2025" / "05").exists()  # before his first entry
+    assert (out / "2026" / "03" / "04" / "index.html").exists() and (out / "2026" / "03" / "index.html").exists()
+    assert not (out / "2025" / "07").exists() and not (out / "2026" / "05").exists()  # nothing there, and no record yet
     for f in out.rglob("index.html"):
         text = f.read_text().lower()
         for word in ("streak", "score", "target", "goal", "missed", "<script", "red"):
@@ -172,3 +175,8 @@ def test_chart_year_range_is_inclusive_of_last_year_only(record):
 def test_stylesheet_has_fallbacks_for_no_script():
     css = (ROOT / "themes" / "days.css").read_text()
     assert "var(--days-mark)" not in css and "var(--days-mark, " in css
+
+
+def test_days_after_the_record_ends_are_not_shown_as_quiet(tmp_path, record):
+    html = days.render_month(2026, 12, {}, None, None, date(2026, 12, 25))
+    assert '<td>25</td>' in html and '<td class="ahead">26</td>' in html

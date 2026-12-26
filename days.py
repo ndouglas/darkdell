@@ -9,6 +9,7 @@ shows labels and numbers, plus whatever he puts in content/days/YYYY/MM/DD.md.
 
 import calendar
 import json
+import math
 import re
 import sys
 import urllib.request
@@ -57,19 +58,19 @@ def normalize(timeline: dict, daily: list) -> dict:
 
     days: dict[str, dict] = {}
     for d in daily:
-        ma = d.get("mathacademy", {})
+        ma = d.get("mathacademy") or {}
         item = {
-            "xp": ma.get("xp", 0),
-            "tasks": [[t["type"], _plain(t["name"]), t["xp"]] for t in ma.get("tasks", [])],
-            "cards": d.get("cards", {}),
-            "notebooks": [[_plain(n["title"]), n["event"]] for n in d.get("notebooks", [])],
-            "questions": d.get("questions", 0),
-            "system_design": d.get("system_design", 0),
+            "xp": int(ma.get("xp", 0)),
+            "tasks": [[str(t["type"]), _plain(t["name"]), int(t["xp"])] for t in ma.get("tasks", [])],
+            "cards": {str(k): int(v) for k, v in (d.get("cards") or {}).items()},
+            "notebooks": [[_plain(n["title"]), str(n["event"])] for n in d.get("notebooks", [])],
+            "questions": int(d.get("questions", 0)),
+            "system_design": int(d.get("system_design", 0)),
             "reading": [_plain(r["title"]) for r in d.get("reading", [])],
         }
         if any(item.values()):
             days[d["date"]] = item
-    return {"through": max(days), "days": days, "spans": spans}
+    return {"through": max(days, default=date.today().isoformat()), "days": days, "spans": spans}
 
 
 def fetch(url: str) -> dict:
@@ -102,9 +103,9 @@ def collect_days(record: dict, notes: dict[str, str]) -> dict[str, dict]:
     for iso, d in record["days"].items():
         day(iso).update(d)
     for s in record["spans"]:
-        if len(_parts(s["start"])) == 3:
+        if len(_parts(s["start"])) == 3 and not s["approx"]:
             day(s["start"])["began"].append(s["title"])
-        if s["end"] and len(_parts(s["end"])) == 3:
+        if s["end"] and len(_parts(s["end"])) == 3 and not s["approx"]:
             day(s["end"])["ended"].append(s["title"])
     for iso, html in notes.items():
         day(iso)["note"] = html
@@ -139,7 +140,7 @@ def _months(first: date, last: date):
 def _first_day(record: dict, marks: dict) -> date:
     firsts = [date(*(_parts(s["start"]) + [1, 1])[:3]) for s in record["spans"]]
     firsts += [date.fromisoformat(i) for i in marks]
-    return min(firsts)
+    return min(firsts, default=date.fromisoformat(record["through"]))
 
 
 def render_month(y: int, m: int, marks: dict, prev, nxt) -> str:
@@ -181,8 +182,8 @@ def render_day(iso: str, held: dict, prev, nxt) -> str:
     if held["cards"]:
         cards = ", ".join(f"{escape(SUBJECTS.get(k, k.title()))} {n}" for k, n in held["cards"].items())
         html += f"  <li>Cards reviewed: {cards}</li>\n"
-    for title, what in sorted(held["notebooks"], key=lambda n: NOTEBOOK_ORDER.index(n[1])):
-        html += f"  <li>Notebook: {escape(title)} ({what})</li>\n"
+    for title, what in sorted(held["notebooks"], key=lambda n: NOTEBOOK_ORDER.index(n[1]) if n[1] in NOTEBOOK_ORDER else 9):
+        html += f"  <li>Notebook: {escape(title)} ({escape(what)})</li>\n"
     if held["questions"]:
         html += f"  <li>Questions: {held['questions']}</li>\n"
     if held["system_design"]:
@@ -273,11 +274,11 @@ def chart_spans(record: dict) -> str:
                      f'height="6" rx="3"><title>{escape(title)}</title></rect>')
         y += h
     ticks = ""
-    for yr in range(y0, int(t1) + 1):
+    for yr in range(y0, math.ceil(t1)):
         x = px(float(yr))
         ticks += f'<line class="grid" x1="{x:.1f}" x2="{x:.1f}" y1="0" y2="{y}"/>'
         ticks += f'<text class="ink" x="{x:.1f}" y="{y + 12}" font-size="9" text-anchor="middle">{yr}</text>'
-    desc = f"{len(items)} entries in {len(kinds)} kinds, {y0} to {int(t1)}."
+    desc = f"{len(items)} entries in {len(kinds)} kinds, {y0} to {math.ceil(t1) - 1}."
     return _fig("Timeline entries, by kind", _svg("Learning entries by kind over the years", desc, y + 16, ticks + body))
 
 

@@ -135,3 +135,40 @@ def test_every_theme_defines_the_day_colours_and_nav_links_to_days():
         for var in ("--days-mark:", "--days-mark-ink:", "--days-soft:", "--days-ink:", "--days-line:"):
             assert var in css, (theme, var)
     assert 'href="/days/"' in (ROOT / "templates" / "base.html").read_text()
+
+
+def test_numbers_are_coerced_so_remote_text_cannot_become_markup():
+    bad = [{"date": "2026-12-01", "mathacademy": {"xp": "30", "tasks": [{"type": "L", "name": "n", "xp": "5"}]},
+            "questions": "2"}]
+    r = days.normalize({"entries": []}, bad)
+    assert r["days"]["2026-12-01"]["tasks"] == [["L", "n", 5]] and r["days"]["2026-12-01"]["questions"] == 2
+    with pytest.raises(ValueError):
+        days.normalize({"entries": []}, [{"date": "2026-12-01", "questions": "<b>q</b>"}])
+
+
+def test_titles_and_unknown_events_are_escaped_and_do_not_break_the_build(tmp_path, record):
+    held = days.collect_days(record, {})["2026-12-02"]
+    held["notebooks"] = [["<i>x</i>", "updated"], ["B", "started"]]
+    html = days.render_day("2026-12-02", held, None, None)
+    assert "&lt;i&gt;x&lt;/i&gt; (updated)" in html and "<i>x" not in html
+
+
+def test_empty_record_still_builds(tmp_path):
+    make_site(tmp_path, {"through": "2026-12-02", "days": {}, "spans": []})
+    assert (build(tmp_path) / "index.html").exists()
+
+
+def test_approximate_dates_mark_no_day():
+    t = {"entries": [{"id": "z", "kind": "cards", "title": "Z", "date": {"year": 2026, "month": 5, "day": 2, "approx": True},
+                      "tags": ["learning"]}]}
+    r = days.normalize(t, [{"date": "2026-06-01", "questions": 1}])
+    assert set(days.collect_days(r, {})) == {"2026-06-01"}
+
+
+def test_chart_year_range_is_inclusive_of_last_year_only(record):
+    assert "2025 to 2026" in days.chart_spans(record)
+
+
+def test_stylesheet_has_fallbacks_for_no_script():
+    css = (ROOT / "themes" / "days.css").read_text()
+    assert "var(--days-mark)" not in css and "var(--days-mark, " in css

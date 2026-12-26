@@ -1,19 +1,19 @@
 /* themes/days.css: the days section. Colours come from each theme's --days-* variables. */
 
 .cal { width: 100%; border-collapse: separate; border-spacing: 3px; table-layout: fixed; margin: 1rem 0; }
-.cal th { font-size: 0.7rem; font-weight: normal; color: var(--days-ink); opacity: 0.7; padding-bottom: 0.25rem; }
+.cal th { font-size: 0.7rem; font-weight: normal; color: var(--days-ink, #444); opacity: 0.7; padding-bottom: 0.25rem; }
 .cal td {
   height: 2.75rem; text-align: center; vertical-align: middle; font-size: 0.85rem;
-  color: var(--days-ink); border: 1px var(--days-border, solid) var(--days-line);
+  color: var(--days-ink, #444); border: 1px var(--days-border, solid) var(--days-line, #ccc);
   border-radius: var(--days-radius, 4px);
 }
 .cal td:empty { border-color: transparent; }
-.cal td.on { background: var(--days-mark); border-color: var(--days-mark); padding: 0; }
+.cal td.on { background: var(--days-mark, #0066cc); border-color: var(--days-mark, #0066cc); padding: 0; }
 .cal td.on a {
   display: block; line-height: 2.75rem; height: 100%; border: 0;
-  color: var(--days-mark-ink); font-weight: bold; text-shadow: none;
+  color: var(--days-mark-ink, #fff); font-weight: bold; text-shadow: none;
 }
-.cal td.on a:focus-visible, .cal-months a:focus-visible { outline: 2px solid var(--days-ink); outline-offset: 2px; }
+.cal td.on a:focus-visible, .cal-months a:focus-visible { outline: 2px solid var(--days-ink, #444); outline-offset: 2px; }
 
 .cal-nav, .cal-months { display: flex; flex-wrap: wrap; gap: 0.25rem 1rem; }
 .cal-months b { min-width: 3rem; font-weight: normal; opacity: 0.7; }
@@ -25,13 +25,13 @@
 figure { margin: 2rem 0; }
 figcaption { font-size: 0.9rem; margin-bottom: 0.5rem; }
 .chart { display: block; width: 100%; max-width: 480px; height: auto; }
-.chart .mark { fill: var(--days-mark); }
-.chart .soft { fill: var(--days-soft); }
-.chart .ink { fill: var(--days-ink); font-family: inherit; }
-.chart .grid { stroke: var(--days-line); stroke-width: 1; }
+.chart .mark { fill: var(--days-mark, #0066cc); }
+.chart .soft { fill: var(--days-soft, #c9d9ec); }
+.chart .ink { fill: var(--days-ink, #444); font-family: inherit; }
+.chart .grid { stroke: var(--days-line, #ccc); stroke-width: 1; }
 .legend { font-size: 0.8rem; margin: 0.25rem 0 0; }
 .sw { display: inline-block; width: 0.8rem; height: 0.8rem; margin: 0 0.25rem 0 0.75rem; vertical-align: -0.1rem; border-radius: 2px; }
-.sw.mark { background: var(--days-mark); }
-.sw.soft { background: var(--days-soft); }
+.sw.mark { background: var(--days-mark, #0066cc); }
+.sw.soft { background: var(--days-soft, #c9d9ec); }
 .cal-months { display: grid; grid-template-columns: repeat(6, 1fr); }
 .cal-months b { grid-column: 1 / -1; min-width: 0; }

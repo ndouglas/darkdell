@@ -25,8 +25,8 @@ days:
 
 # Open (and create, if need be) the plain file for one day's own words.
 day:
-	@read -p "Day (YYYY-MM-DD, blank for today): " day; \
-	day=$${day:-$$(date +%F)}; \
+	@printf "Day (YYYY-MM-DD, blank for today): "; read day; \
+	day=$$(date -d "$${day:-today}" +%F) || exit 1; \
 	file="content/days/$$(echo $$day | tr - /).md"; \
 	mkdir -p "$$(dirname "$$file")"; \
 	touch "$$file"; \

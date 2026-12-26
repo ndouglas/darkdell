@@ -1,3 +1,5 @@
+# Boot Camp
+
 In the [previous post](https://darkdell.net/blog/a-better-engineer/), I recounted some of my attempts to **git gud**, and how essentially all of them failed... but taught me something along the way.
 
 This post is an introduction to "Boot Camp", my system of practice that started on October 22, 2026 [^1].

@@ -20,4 +20,4 @@ And the truth is that I like to see new things. I like to see videos, and flashy
 
 So Bottom-Up Labs is actually transforming into something a bit odder: an agentic software factory and a council of advisors that constantly try to improve my homeprod and homelab, build things, write journals, put on operas, publish a newspaper (and ask me for my takes), do research on one another, etc.
 
-If you're interested, check out [Bottom-Up Labs](https://bottomuplabs.ai/)
+If you're interested, check out [Bottom-Up Labs](https://bottomuplabs.ai/).
